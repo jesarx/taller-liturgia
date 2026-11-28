@@ -1,0 +1,643 @@
+# Kosmopoiia, versión B (PGM XIII.472–566) — análisis palabra por palabra
+# Formato: «forma | lema; análisis | glosa». «## n» = bloque (línea del papiro donde empieza).
+# Una fila por palabra del griego, en orden; las voces mágicas largas van en una sola fila.
+# extraer.py lo añade a datos/analisis.json y enlaza cada palabra del texto con su fila.
+
+## 472
+εἰπὼν | λέγω (εἶπον); part. aor. act. m. nom. sg. | habiendo dicho
+ἐκρότησε | κροτέω; ind. aor. act. 3 sg. | dio palmadas
+γʹ | τρεῖς; num. (γʹ = 3) | tres (veces)
+καὶ | καί; conj. | y
+ἐγέλασεν | γελάω; ind. aor. act. 3 sg. | rió
+ὁ | ὁ, ἡ, τό; art. m. nom. sg. | el
+θεὸς | θεός; sust. m. nom. sg. | dios
+ἑπτάκις | ἑπτάκις; adv. num. | siete veces
+χα χα χα χα χα χα χα | vox magica (risa ×7) | [CHA ×7]
+γελάσαντος | γελάω; part. aor. act. m. gen. sg. (gen. abs.) | al reír
+δὲ | δέ; partíc. | y
+αὐτοῦ | αὐτός; pron. m. gen. sg. | él
+ἐγεννήθησαν | γεννάω; ind. aor. pas. 3 pl. | nacieron
+θεοὶ | θεός; sust. m. nom. pl. | dioses
+ζʹ | ἑπτά; num. (ζʹ = 7) | siete
+οἵτινες | ὅστις; pron. rel. m. nom. pl. | los cuales
+τὰ | ὁ, ἡ, τό; art. n. ac. pl. | las
+πάντα | πᾶς; adj. n. ac. pl. | todas las cosas
+περιέχουσιν | περιέχω; ind. pres. act. 3 pl. | abarcan
+οὗτοι | οὗτος; pron. dem. m. nom. pl. | estos
+γάρ | γάρ; partíc. | pues, porque
+εἰσιν | εἰμί; ind. pres. 3 pl. | son
+οἱ | ὁ, ἡ, τό; art. m. nom. pl. | los
+προφανέντες | προφαίνω; part. aor. pas. m. nom. pl. | que aparecieron primero
+καχχάσαντος | καχάζω; part. aor. act. m. gen. sg. (gen. abs.) | al soltar la carcajada
+πρώτως | πρώτως; adv. | por primera vez
+αὐτοῦ | αὐτός; pron. m. gen. sg. | él
+ἐφάνη | φαίνω; ind. aor. pas. 3 sg. | apareció
+Φῶς | φῶς; sust. n. nom. sg. | Luz
+Αὐγή | αὐγή; sust. f. nom. sg. (glosa del copista) | Resplandor
+καὶ | καί; conj. | y
+διέστησεν | διΐστημι; ind. aor. act. 3 sg. | separó, distribuyó
+τὰ | ὁ, ἡ, τό; art. n. ac. pl. | las
+πάντα | πᾶς; adj. n. ac. pl. | todas las cosas
+
+## 477
+ἐγένετο | γίγνομαι; ind. aor. med. 3 sg. | se convirtió en, llegó a ser
+δὲ | δέ; partíc. | y
+θεὸς | θεός; sust. m. nom. sg. | dios
+ἐπὶ | ἐπί; prep. + gen. | sobre
+τοῦ | ὁ, ἡ, τό; art. m. gen. sg. | el
+κόσμου | κόσμος; sust. m. gen. sg. | mundo
+καὶ | καί; conj. | y
+τοῦ | ὁ, ἡ, τό; art. n. gen. sg. | el
+πυρός | πῦρ; sust. n. gen. sg. | fuego
+Βεσεν βερειθεν βεριο | vox magica | [BESEN BEREITHEN BERIO]
+ἐκάκχασε | καχάζω; ind. aor. act. 3 sg. | soltó la carcajada
+δὲ | δέ; partíc. | y
+δεύτερον | δεύτερος; adj. n. ac. sg. (adverbial) | por segunda vez
+ἦν | εἰμί; ind. impf. 3 sg. | era
+πάντα | πᾶς; adj. n. nom. pl. | todo
+ὕδωρ | ὕδωρ; sust. n. nom. sg. | agua
+καὶ | καί; conj. | y
+ἡ | ὁ, ἡ, τό; art. f. nom. sg. | la
+Γῆ | γῆ; sust. f. nom. sg. | Tierra
+ἀκούσασα | ἀκούω; part. aor. act. f. nom. sg. | al oír
+ἤχους | ἦχος; sust. m. gen. sg. (ἀκούω + gen.) | la resonancia
+καὶ | καί; conj. | y
+ἰδοῦσα | ὁράω (εἶδον); part. aor. act. f. nom. sg. | al ver
+Αὐγὴν | αὐγή; sust. f. ac. sg. | el Resplandor
+ἐθαμβήθη | θαμβέω; ind. aor. pas. 3 sg. | se asombró
+καὶ | καί; conj. | y
+ἐκύρτανε | κυρταίνω; ind. aor. act. 3 sg. | se encorvó
+καὶ | καί; conj. | y
+τὸ | ὁ, ἡ, τό; art. n. nom. sg. | lo
+ὑγρὸν | ὑγρός; adj. n. nom. sg. (sustantivado) | húmedo
+τριμερὲς | τριμερής; adj. n. nom. sg. | tripartito
+ἐγένετο | γίγνομαι; ind. aor. med. 3 sg. | se hizo
+καὶ | καί; conj. | y
+ἐφάνη | φαίνω; ind. aor. pas. 3 sg. | apareció
+θεὸς | θεός; sust. m. nom. sg. | un dios
+καὶ | καί; conj. | y
+ἐτάγη | τάσσω; ind. aor. pas. 3 sg. | fue puesto, asignado
+ἐπὶ | ἐπί; prep. + gen. | sobre
+τῆς | ὁ, ἡ, τό; art. f. gen. sg. | el
+ἀβύσσου | ἄβυσσος; sust. f. gen. sg. | abismo
+καὶ | καί; conj. | y
+διὰ | διά; prep. + ac. | por
+τοῦτο | οὗτος; pron. dem. n. ac. sg. | esto
+τὸ | ὁ, ἡ, τό; art. n. nom. sg. | lo
+ὑγρὸν | ὑγρός; adj. n. nom. sg. (sustantivado) | húmedo
+χωρὶς | χωρίς; prep. + gen. | sin
+αὐτοῦ | αὐτός; pron. m. gen. sg. | él
+οὔτε | οὔτε; conj. | ni
+αὔξει | αὔξω; ind. pres. act. 3 sg. | crece
+οὔτε | οὔτε; conj. | ni
+ἀπολήγει | ἀπολήγω; ind. pres. act. 3 sg. | mengua, cesa
+ἔστιν | εἰμί; ind. pres. 3 sg. | es
+δὲ | δέ; partíc. | y
+αὐτοῦ | αὐτός; pron. m. gen. sg. | su (de él)
+τὸ | ὁ, ἡ, τό; art. n. nom. sg. | el
+ὄνομα | ὄνομα; sust. n. nom. sg. | nombre
+Προμσαχα Ἀλεεϊω | vox magica | [PROMSACHA ALEEIŌ]
+σὺ | σύ; pron. nom. sg. | tú
+γὰρ | γάρ; partíc. | porque
+εἶ | εἰμί; ind. pres. 2 sg. | eres
+Ωηαϊ βεθε<λλε> | vox magica | [ŌĒAI BETHE(LLE)]
+
+## 485
+βουλ{ευ}ομένου | βούλομαι; part. pres. m. gen. sg. (gen. abs.; el papiro: βουλευομένου) | disponiéndose, queriendo
+δὲ | δέ; partíc. | y
+τὸ | ὁ, ἡ, τό; art. n. ac. sg. (adverbial) | la
+τρίτον | τρίτος; adj. n. ac. sg. (adverbial) | tercera vez
+καχχάσαι | καχάζω; inf. aor. act. | soltar la carcajada
+ἐφάνη | φαίνω; ind. aor. pas. 3 sg. | apareció
+διὰ | διά; prep. + gen. | por, a través de
+τῆς | ὁ, ἡ, τό; art. f. gen. sg. | la
+πικρίας | πικρία; sust. f. gen. sg. | amargura
+τοῦ | ὁ, ἡ, τό; art. m. gen. sg. | del
+θεοῦ | θεός; sust. m. gen. sg. | dios
+Νοῦς | νοῦς; sust. m. nom. sg. | Mente
+καὶ | καί; conj. | y
+Φρένες | φρήν; sust. f. nom. pl. | Entendimiento (lit. «diafragma, mientes»)
+κατέχων | κατέχω; part. pres. act. m. nom. sg. | sosteniendo
+καρδίαν | καρδία; sust. f. ac. sg. | un corazón
+καὶ | καί; conj. | y
+ἐκλήθη | καλέω; ind. aor. pas. 3 sg. | fue llamado
+Ἑρμῆς | Ἑρμῆς; sust. m. nom. sg. | Hermes
+δι' | διά; prep. + gen. | por medio de
+οὗ | ὅς, ἥ, ὅ; pron. rel. m. gen. sg. | quien
+τὰ | ὁ, ἡ, τό; art. n. nom. pl. | las
+πάντα | πᾶς; adj. n. nom. pl. | todas las cosas
+μεθηρμήνευσται | μεθερμηνεύω; ind. pf. med.-pas. 3 sg. (sujeto n. pl.) | han sido interpretadas, traducidas
+ἔστιν | εἰμί; ind. pres. 3 sg. | está
+δὲ | δέ; partíc. | y
+ἐπὶ | ἐπί; prep. + gen. | sobre, a cargo de
+τῶν | ὁ, ἡ, τό; art. f. gen. pl. | el
+φρενῶν | φρήν; sust. f. gen. pl. | entendimiento
+δι' | διά; prep. + gen. | por medio de
+οὗ | ὅς, ἥ, ὅ; pron. rel. m. gen. sg. (ad sensum) | el cual
+οἰκονομήθη | οἰκονομέω; ind. aor. pas. 3 sg. (sin aumento) | fue administrado
+τὸ | ὁ, ἡ, τό; art. n. nom. sg. | el
+πᾶν | πᾶς; adj. n. nom. sg. (sustantivado) | todo
+ἔστιν | εἰμί; ind. pres. 3 sg. | es
+δὲ | δέ; partíc. | y
+Σεμεσιλαμψ | vox magica (hebr. šemeš ʿôlām «sol eterno») | [SEMESILAMPS]
+
+## 490
+ἐπεκάκχασε | ἐπικαχάζω; ind. aor. act. 3 sg. | soltó otra carcajada
+τὸ | ὁ, ἡ, τό; art. n. ac. sg. (adverbial) | la
+δʹ | τέταρτος; num. ord. (δʹ = 4.º) | cuarta (vez)
+ὁ | ὁ, ἡ, τό; art. m. nom. sg. | el
+θεός | θεός; sust. m. nom. sg. | dios
+καὶ | καί; conj. | y
+ἐφάνη | φαίνω; ind. aor. pas. 3 sg. | apareció
+Γέννα | γέννα; sust. f. nom. sg. | Generación
+πάντων | πᾶς; adj. n. gen. pl. | de todas las cosas
+κρατοῦσα | κρατέω; part. pres. act. f. nom. sg. | que domina
+σποράν | σπορά; sust. f. ac. sg. | la siembra, la semilla
+δι' | διά; prep. + gen. | por medio de
+ἧς | ὅς, ἥ, ὅ; pron. rel. f. gen. sg. | la cual
+τὰ | ὁ, ἡ, τό; art. n. nom. pl. | las
+πάντα | πᾶς; adj. n. nom. pl. | todas las cosas
+ἐσπάρη | σπείρω; ind. aor. pas. 3 sg. | fue sembrado
+ἐκλήθη | καλέω; ind. aor. pas. 3 sg. | fue llamada
+δέ | δέ; partíc. | y
+Βαδητοφωθ Ζωθαξαθωζω | vox magica (Ζωθαξαθωζω es palíndromo) | [BADĒTOPHŌTH ZŌTHAXATHŌZŌ]
+
+## 495
+ἐγέλασε | γελάω; ind. aor. act. 3 sg. | rió
+τὸ | ὁ, ἡ, τό; art. n. ac. sg. (adverbial) | la
+εʹ | πέμπτος; num. ord. (εʹ = 5.º) | quinta (vez)
+καὶ | καί; conj. | y
+γελῶν | γελάω; part. pres. act. m. nom. sg. | riendo
+ἐστύγνασε | στυγνάζω; ind. aor. act. 3 sg. | se ensombreció
+καὶ | καί; conj. | y
+ἐφάνη | φαίνω; ind. aor. pas. 3 sg. | apareció
+Μοῖρα | μοῖρα; sust. f. nom. sg. | Destino
+κατέχουσα | κατέχω; part. pres. act. f. nom. sg. | sosteniendo
+ζυγόν | ζυγόν; sust. n. ac. sg. | una balanza
+μηνύουσα | μηνύω; part. pres. act. f. nom. sg. | indicando
+ἐν | ἐν; prep. + dat. | en
+ἑαυτῇ | ἑαυτοῦ; pron. refl. f. dat. sg. | sí misma
+τὸ | ὁ, ἡ, τό; art. n. ac. sg. | lo
+δίκαιον | δίκαιος; adj. n. ac. sg. (sustantivado) | justo
+εἶναι | εἰμί; inf. pres. | estar
+ὁ | ὁ, ἡ, τό; art. m. nom. sg. | el
+δὲ | δέ; partíc. | pero
+Ἑρμῆς | Ἑρμῆς; sust. m. nom. sg. | Hermes
+συνηρίσθη | συνερίζω; ind. aor. pas. 3 sg. (+ dat.) | disputó con
+αὐτῇ | αὐτός; pron. f. dat. sg. | ella
+λέγων | λέγω; part. pres. act. m. nom. sg. | diciendo
+ἐν | ἐν; prep. + dat. | en
+ἐμοί | ἐγώ; pron. dat. sg. | mí
+ἐστι | εἰμί; ind. pres. 3 sg. | está
+τὸ | ὁ, ἡ, τό; art. n. nom. sg. | lo
+δίκαιον | δίκαιος; adj. n. nom. sg. (sustantivado) | justo
+τῶν | ὁ, ἡ, τό; art. m. gen. pl. | los
+δὲ | δέ; partíc. | y
+μαχομένων | μάχομαι; part. pres. m. gen. pl. (gen. abs.) | mientras peleaban
+ὁ | ὁ, ἡ, τό; art. m. nom. sg. | el
+θεὸς | θεός; sust. m. nom. sg. | dios
+ἔφη | φημί; ind. impf. act. 3 sg. | dijo
+αὐτοῖς | αὐτός; pron. m. dat. pl. | les
+ἐξ | ἐκ; prep. + gen. | de
+ἀμφοτέρων | ἀμφότεροι; adj. m. gen. pl. | ambos
+τὸ | ὁ, ἡ, τό; art. n. nom. sg. | lo
+δίκαιον | δίκαιος; adj. n. nom. sg. (sustantivado) | justo
+φανήσεται | φαίνω; ind. fut. pas. 3 sg. | aparecerá
+πάντα | πᾶς; adj. n. nom. pl. | todo
+δὲ | δέ; partíc. | pero
+ὑπό | ὑπό; prep. + ac. | bajo
+σε | σύ; pron. ac. sg. | ti
+ἔσται | εἰμί; ind. fut. 3 sg. | estará
+τὰ | ὁ, ἡ, τό; art. n. nom. pl. | lo
+ἐν | ἐν; prep. + dat. | en
+κόσμῳ | κόσμος; sust. m. dat. sg. | el mundo
+καὶ | καί; conj. | y
+πρώτη | πρῶτος; adj. f. nom. sg. | (ella) la primera
+τὸ | ὁ, ἡ, τό; art. n. ac. sg. | el
+σκῆπτρον | σκῆπτρον; sust. n. ac. sg. | cetro
+ἔλαβε | λαμβάνω; ind. aor. act. 3 sg. | recibió
+τοῦ | ὁ, ἡ, τό; art. m. gen. sg. | del
+κόσμου | κόσμος; sust. m. gen. sg. | mundo
+ἐκλήθη | καλέω; ind. aor. pas. 3 sg. | fue llamada
+δὲ | δέ; partíc. | y
+ὀνόματι | ὄνομα; sust. n. dat. sg. | con un nombre
+ἁγίῳ | ἅγιος; adj. n. dat. sg. | santo
+ἀναγραμματιζομένῳ | ἀναγραμματίζω; part. pres. pas. n. dat. sg. | que se lee al derecho y al revés
+φοβερῷ | φοβερός; adj. n. dat. sg. | temible
+καὶ | καί; conj. | y
+φρικτῷ | φρικτός; adj. n. dat. sg. | que hace temblar
+ἔστιν | εἰμί; ind. pres. 3 sg. | es
+δὲ | δέ; partíc. | y
+τοῦτο | οὗτος; pron. dem. n. nom. sg. | este
+θοριοβριτι | vox magica (comienzo del palíndromo) | [THORIOBRITI]
+καὶ | καί; conj. | y
+τὰ | ὁ, ἡ, τό; art. n. ac. pl. | lo
+ἑξῆς | ἑξῆς; adv. (τὰ ἑξῆς «lo que sigue») | siguiente, etcétera
+ἧς | ὅς, ἥ, ὅ; pron. rel. f. gen. sg. | cuyo (de ella)
+τὸ | ὁ, ἡ, τό; art. n. nom. sg. | el
+ὄνομα | ὄνομα; sust. n. nom. sg. | nombre
+ἀναγραμματιζόμενον | ἀναγραμματίζω; part. pres. pas. n. nom. sg. | que se lee al derecho y al revés
+μέγα | μέγας; adj. n. nom. sg. | grande
+ἐστὶν | εἰμί; ind. pres. 3 sg. | es
+καὶ | καί; conj. | y
+ἅγιον | ἅγιος; adj. n. nom. sg. | santo
+καὶ | καί; conj. | y
+ἔνδοξον | ἔνδοξος; adj. n. nom. sg. | glorioso
+ἔστιν | εἰμί; ind. pres. 3 sg. | es
+δὲ | δέ; partíc. | y
+τοῦτο | οὗτος; pron. dem. n. nom. sg. | este
+πολ<λ>οῦ | πολύς; adj. n. gen. sg. (gen. de precio) | de mucho (valor)
+ὄνομα | ὄνομα; sust. n. nom. sg. | nombre
+ἰ<σ>χυρόν | ἰσχυρός; adj. n. nom. sg. | poderoso
+θοριοβριτιταμμαωρραγγαδωιωδαγγαρρωαμματιτιρβοιροθ | vox magica (palíndromo, 49 letras) | [THORIOBRITITAMMAŌRRAGGADŌIŌDAGGARRŌAMMATITIRBOIROTH]
+γράμματα | γράμμα; sust. n. nom. pl. | letras
+μθʹ | num. (μθʹ = 49) | cuarenta y nueve
+
+## 509
+ἐκάκχασε | καχάζω; ind. aor. act. 3 sg. | soltó la carcajada
+τὸ | ὁ, ἡ, τό; art. n. ac. sg. (adverbial) | la
+ϛʹ | ἕκτος; num. ord. (ϛʹ = 6.º) | sexta (vez)
+καὶ | καί; conj. | y
+ἱλαρύνθη | ἱλαρύνω; ind. aor. pas. 3 sg. (sin aumento) | se regocijó
+πολύ | πολύς; adj. n. ac. sg. (adverbial) | mucho
+καὶ | καί; conj. | y
+ἐφάνη | φαίνω; ind. aor. pas. 3 sg. | apareció
+Καιρός | καιρός; sust. m. nom. sg. | Tiempo oportuno
+κατέχων | κατέχω; part. pres. act. m. nom. sg. | sosteniendo
+σκῆπτρον | σκῆπτρον; sust. n. ac. sg. | un cetro
+μηνύον | μηνύω; part. pres. act. n. ac. sg. | que indica
+βασιλείαν | βασιλεία; sust. f. ac. sg. | la realeza
+καὶ | καί; conj. | y
+ἐπέδωκεν | ἐπιδίδωμι; ind. aor. act. 3 sg. | entregó
+τῷ | ὁ, ἡ, τό; art. m. dat. sg. | al
+θεῷ | θεός; sust. m. dat. sg. | dios
+τῷ | ὁ, ἡ, τό; art. m. dat. sg. | el
+πρωτοκτίστῳ | πρωτόκτιστος; adj. m. dat. sg. | creado primero
+τὸ | ὁ, ἡ, τό; art. n. ac. sg. | el
+σκῆπτρον | σκῆπτρον; sust. n. ac. sg. | cetro
+καὶ | καί; conj. | y
+λαβὼν | λαμβάνω; part. aor. act. m. nom. sg. | tomándolo
+ἔφη | φημί; ind. impf. act. 3 sg. | dijo
+σὺ | σύ; pron. nom. sg. | tú
+τὴν | ὁ, ἡ, τό; art. f. ac. sg. | la
+δόξαν | δόξα; sust. f. ac. sg. | gloria
+τοῦ | ὁ, ἡ, τό; art. n. gen. sg. | de la
+Φωτὸς | φῶς; sust. n. gen. sg. | Luz
+περιθέμενος | περιτίθημι; part. aor. med. m. nom. sg. | revestido de
+ἔσῃ | εἰμί; ind. fut. 2 sg. | estarás
+μετ' | μετά; prep. (+ ac., por + gen.) | con
+ἐμέ | ἐγώ; pron. ac. sg. | conmigo
+ὡς | ὡς; conj. (causal) | porque, como
+πρῶτος | πρῶτος; adj. m. nom. sg. | el primero
+ἐπιδούς | ἐπιδίδωμι; part. aor. act. m. nom. sg. | en dar
+μοι | ἐγώ; pron. dat. sg. | me
+σκῆπτρον | σκῆπτρον; sust. n. ac. sg. | un cetro
+πάντα | πᾶς; adj. n. nom. pl. | todo
+δὲ | δέ; partíc. | y
+ὑπὸ | ὑπό; prep. + ac. | bajo
+σὲ | σύ; pron. ac. sg. | ti
+ἔσται | εἰμί; ind. fut. 3 sg. | estará
+τὰ | ὁ, ἡ, τό; art. n. nom. pl. | lo
+προόντα | πρόειμι (εἰμί); part. pres. n. nom. pl. | que existía antes
+καὶ | καί; conj. | y
+τὰ | ὁ, ἡ, τό; art. n. nom. pl. | lo
+μέλλοντα | μέλλω; part. pres. act. n. nom. pl. | que ha de ser
+ἔν | ἐν; prep. + dat. | en
+σοι | σύ; pron. dat. sg. | ti
+
+## 514
+πᾶσα | πᾶς; adj. f. nom. sg. | todo
+δύναμις | δύναμις; sust. f. nom. sg. | poder
+ἔσται | εἰμί; ind. fut. 3 sg. | estará
+τοῦ | ὁ, ἡ, τό; art. m. gen. sg. | (él)
+δὲ | δέ; partíc. | y
+περιθεμένου | περιτίθημι; part. aor. med. m. gen. sg. (gen. abs.) | al revestirse
+τοῦ | ὁ, ἡ, τό; art. n. gen. sg. | de la
+Φωτὸς | φῶς; sust. n. gen. sg. | Luz
+τὴν | ὁ, ἡ, τό; art. f. ac. sg. | la
+δόξα<ν> | δόξα; sust. f. ac. sg. | gloria
+ὁ | ὁ, ἡ, τό; art. m. nom. sg. | el
+δίσκος | δίσκος; sust. m. nom. sg. | disco
+ἐ<ν>τροπος | ἔντροπος; adj. m. nom. sg. (+ gen.) | vuelto hacia
+τοῦ | ὁ, ἡ, τό; art. n. gen. sg. | la
+Φωτὸς | φῶς; sust. n. gen. sg. | Luz
+ἔδειξέν | δείκνυμι; ind. aor. act. 3 sg. | mostró
+τινα | τις; pron. indef. f. ac. sg. | un cierto
+αὔραν | αὔρα; sust. f. ac. sg. | resplandor (lit. «brisa, aura»)
+ἔφη | φημί; ind. impf. act. 3 sg. | dijo
+ὁ | ὁ, ἡ, τό; art. m. nom. sg. | el
+θεὸς | θεός; sust. m. nom. sg. | dios
+τῇ | ὁ, ἡ, τό; art. f. dat. sg. | a la
+Βασιλίσσῃ | βασίλισσα; sust. f. dat. sg. | Reina
+σὺ | σύ; pron. nom. sg. | tú
+περιθεμένη | περιτίθημι; part. aor. med. f. nom. sg. | revestida de
+τὴν | ὁ, ἡ, τό; art. f. ac. sg. | el
+αὔραν | αὔρα; sust. f. ac. sg. | resplandor
+τοῦ | ὁ, ἡ, τό; art. n. gen. sg. | de la
+Φωτὸς | φῶς; sust. n. gen. sg. | Luz
+ἔσῃ | εἰμί; ind. fut. 2 sg. | estarás
+μετ' | μετά; prep. (+ ac., por + gen.) | con
+αὐτόν | αὐτός; pron. m. ac. sg. | él
+περιέχουσα | περιέχω; part. pres. act. f. nom. sg. | abarcando
+τὰ | ὁ, ἡ, τό; art. n. ac. pl. | las
+πάντα | πᾶς; adj. n. ac. pl. | todas las cosas
+αὐξήσεις | αὔξω; ind. fut. act. 2 sg. | crecerás
+
+## 519
+τῷ | ὁ, ἡ, τό; art. n. dat. sg. | por la
+Φωτὶ | φῶς; sust. n. dat. sg. (instr.) | Luz
+ἀπ' | ἀπό; prep. + gen. | de
+αὐτοῦ | αὐτός; pron. n. gen. sg. | ella (la Luz)
+λαμβάνουσα | λαμβάνω; part. pres. act. f. nom. sg. | recibiendo
+καὶ | καί; conj. | y
+πάλι | πάλιν; adv. | de nuevo
+ἀπολήξεις | ἀπολήγω; ind. fut. act. 2 sg. | menguarás
+δι' | διά; prep. + ac. | por causa de
+αὐτόν | αὐτός; pron. m. ac. sg. (ad sensum) | él
+σύν | σύν; prep. + dat. | con
+σοι | σύ; pron. dat. sg. | contigo
+πάντα | πᾶς; adj. n. nom. pl. | todo
+αὐξήσει | αὔξω; ind. fut. act. 3 sg. | crecerá
+καὶ | καί; conj. | y
+μειωθήσεται | μειόω; ind. fut. pas. 3 sg. | disminuirá
+ἔστι | εἰμί; ind. pres. 3 sg. | es
+δὲ | δέ; partíc. | y
+τὸ | ὁ, ἡ, τό; art. n. nom. sg. | el
+ὄνομα | ὄνομα; sust. n. nom. sg. | nombre
+μέγα | μέγας; adj. n. nom. sg. | grande
+καὶ | καί; conj. | y
+θαυμαστόν | θαυμαστός; adj. n. nom. sg. | admirable
+ἀναγ Βιαθιαρβαρ βερβιχιλα τουρ βουφρουντωρμ | vox magica (ἀναγ ≈ copto anok «yo soy»; cf. XIII.81) | [ANAG BIATHIARBAR BERBICHILA TOUR BOUPHROUNTŌRM]
+γράμματα | γράμμα; sust. n. nom. pl. | letras
+λςʹ | num. (λςʹ = 36) | treinta y seis
+ἐκάκχασεν | καχάζω; ind. aor. act. 3 sg. | soltó la carcajada
+τὸ | ὁ, ἡ, τό; art. n. ac. sg. (adverbial) | la
+ζʹ | ἕβδομος; num. ord. (ζʹ = 7.º) | séptima (vez)
+ἀσθμησάμενος | ἀσθμαίνω; part. aor. med. m. nom. sg. | jadeando
+καὶ | καί; conj. | y
+ἐγένετο | γίγνομαι; ind. aor. med. 3 sg. | nació, se produjo
+Ψυχή | ψυχή; sust. f. nom. sg. | Alma
+καὶ | καί; conj. | y
+πάντα | πᾶς; adj. n. nom. pl. | todo
+ἐκινήθη | κινέω; ind. aor. pas. 3 sg. | se puso en movimiento
+ὁ | ὁ, ἡ, τό; art. m. nom. sg. | el
+δὲ | δέ; partíc. | y
+
+## 524
+θεὸς | θεός; sust. m. nom. sg. | dios
+ἔφη | φημί; ind. impf. act. 3 sg. | dijo
+πάντα | πᾶς; adj. n. ac. pl. | todo
+κινήσεις | κινέω; ind. fut. act. 2 sg. | moverás
+καὶ | καί; conj. | y
+πάντα | πᾶς; adj. n. nom. pl. | todo
+ἱλαρυνθήσεται | ἱλαρύνω; ind. fut. pas. 3 sg. | se alegrará
+Ἑρμοῦ | Ἑρμῆς; sust. m. gen. sg. (gen. abs.) | Hermes
+σε | σύ; pron. ac. sg. | te
+ὁδηγοῦντος | ὁδηγέω; part. pres. act. m. gen. sg. (gen. abs.) | si (Hermes te) guía
+τοῦτ' | οὗτος; pron. dem. n. ac. sg. | esto
+εἰπόντος | λέγω (εἶπον); part. aor. act. m. gen. sg. (gen. abs.) | al decir
+τοῦ | ὁ, ἡ, τό; art. m. gen. sg. | el
+θεοῦ | θεός; sust. m. gen. sg. | dios
+πάντα | πᾶς; adj. n. nom. pl. | todo
+ἐκινήθη | κινέω; ind. aor. pas. 3 sg. | se movió
+καὶ | καί; conj. | y
+ἐπνευματώθη | πνευματόω; ind. aor. pas. 3 sg. | se llenó de aliento (πνεῦμα)
+ἀκατα<σ>χέτως | ἀκατασχέτως; adv. | sin contención
+ὁ | ὁ, ἡ, τό; art. m. nom. sg. | el
+δὲ | δέ; partíc. | y
+θεὸς | θεός; sust. m. nom. sg. | dios
+ἰδὼν | ὁράω (εἶδον); part. aor. act. m. nom. sg. | al ver(lo)
+ἐπόππυσεν | ποππύζω; ind. aor. act. 3 sg. | chasqueó
+καὶ | καί; conj. | y
+πάντα | πᾶς; adj. n. nom. pl. | todo
+ἐθαμβήθη | θαμβέω; ind. aor. pas. 3 sg. | se espantó
+καὶ | καί; conj. | y
+ἐφάνη | φαίνω; ind. aor. pas. 3 sg. | apareció
+διὰ | διά; prep. + gen. | por
+τοῦ | ὁ, ἡ, τό; art. m. gen. sg. | el
+ποππυσμοῦ | ποππυσμός; sust. m. gen. sg. | chasquido
+Φόβος | φόβος; sust. m. nom. sg. | Miedo
+καθωπλισμένος | καθοπλίζω; part. pf. med.-pas. m. nom. sg. | armado
+καλεῖται | καλέω; ind. pres. pas. 3 sg. | se llama
+δέ | δέ; partíc. | y
+Δανουπ Χρατωρ Βερβαλι Βαλβιθι | vox magica (26 letras) | [DANOUP CHRATŌR BERBALI BALBITHI]
+γράμματα | γράμμα; sust. n. nom. pl. | letras
+κϛʹ | num. (κϛʹ = 26) | veintiséis
+
+## 530
+εἶτα | εἶτα; adv. | luego
+νεύσας | νεύω; part. aor. act. m. nom. sg. | inclinándose
+εἰς | εἰς; prep. + ac. | hacia
+τὴν | ὁ, ἡ, τό; art. f. ac. sg. | la
+γῆν | γῆ; sust. f. ac. sg. | tierra
+ἐσύρισε | συρίζω; ind. aor. act. 3 sg. | siseó
+μέγα | μέγας; adj. n. ac. sg. (adverbial) | con fuerza
+καὶ | καί; conj. | y
+ἡ | ὁ, ἡ, τό; art. f. nom. sg. | la
+γῆ | γῆ; sust. f. nom. sg. | tierra
+ἠνύγη | ἀνοίγω; ind. aor. pas. 3 sg. | se abrió
+λαβοῦσα | λαμβάνω; part. aor. act. f. nom. sg. | al recibir
+τὸν | ὁ, ἡ, τό; art. m. ac. sg. | la
+ἦχον | ἦχος; sust. m. ac. sg. | resonancia
+ἐγέννησεν | γεννάω; ind. aor. act. 3 sg. | dio a luz
+ἴδιον | ἴδιος; adj. n. ac. sg. | propia
+ζῷον | ζῷον; sust. n. ac. sg. | una criatura
+δράκοντα | δράκων; sust. m. ac. sg. | serpiente
+Πύθινον | πύθινος (= Πύθιος); adj. m. ac. sg. | pitia (de Pitón)
+ὃς | ὅς, ἥ, ὅ; pron. rel. m. nom. sg. | que
+προῄδει | πρόοιδα; ind. plpf. (= impf.) act. 3 sg. | sabía de antemano
+τὰ | ὁ, ἡ, τό; art. n. ac. pl. | las
+πάντα | πᾶς; adj. n. ac. pl. | todas las cosas
+διὰ | διά; prep. + ac. | gracias a
+τὸν | ὁ, ἡ, τό; art. m. ac. sg. | el
+φθόγγον | φθόγγος; sust. m. ac. sg. | sonido (articulado)
+τοῦ | ὁ, ἡ, τό; art. m. gen. sg. | del
+θεοῦ | θεός; sust. m. gen. sg. | dios
+ἔστιν | εἰμί; ind. pres. 3 sg. | es
+δὲ | δέ; partíc. | y
+τὸ | ὁ, ἡ, τό; art. n. nom. sg. | el
+ὄνομα | ὄνομα; sust. n. nom. sg. | nombre
+μέγα | μέγας; adj. n. nom. sg. | grande
+καὶ | καί; conj. | y
+ἅγιον | ἅγιος; adj. n. nom. sg. | santo
+Ἰλλιλουϊ ἰλλιλουϊ ἰλλιλουϊ ἰθωρ μαρμαραυγή φωχω φωβωχ | vox magica (μαρμαραυγή, cf. μαρμαρυγή «centelleo») | [ILLILOUI ×3 ITHŌR MARMARAUGĒ PHŌCHŌ PHŌBŌCH]
+
+## 536
+τοῦ | ὁ, ἡ, τό; art. m. gen. sg. | (él)
+δὲ | δέ; partíc. | y
+φανέντος | φαίνω; part. aor. pas. m. gen. sg. (gen. abs.) | cuando apareció
+ἐκύρτανεν | κυρταίνω; ind. aor. act. 3 sg. | se encorvó
+ἡ | ὁ, ἡ, τό; art. f. nom. sg. | la
+γῆ | γῆ; sust. f. nom. sg. | tierra
+καὶ | καί; conj. | y
+ὑψώθη | ὑψόω; ind. aor. pas. 3 sg. | se levantó
+πολύ | πολύς; adj. n. ac. sg. (adverbial) | mucho
+ὁ | ὁ, ἡ, τό; art. m. nom. sg. | el
+δὲ | δέ; partíc. | pero
+πόλος | πόλος; sust. m. nom. sg. | polo, bóveda celeste
+ηὐστάθησεν | εὐσταθέω; ind. aor. act. 3 sg. | se mantuvo firme
+καὶ | καί; conj. | y
+μέλλων | μέλλω; part. pres. act. m. nom. sg. | a punto de
+συνέρχεσθαι | συνέρχομαι; inf. pres. | chocar, juntarse
+ὁ | ὁ, ἡ, τό; art. m. nom. sg. | el
+δὲ | δέ; partíc. | y
+θεὸς | θεός; sust. m. nom. sg. | dios
+ἔφη | φημί; ind. impf. act. 3 sg. | dijo
+ΙΑΩ | vox magica (nombre divino) | [IAŌ]
+καὶ | καί; conj. | y
+πάντα | πᾶς; adj. n. nom. pl. | todo
+ἐστάθη | ἵστημι; ind. aor. pas. 3 sg. | quedó fijo
+καὶ | καί; conj. | y
+ἐφάνη | φαίνω; ind. aor. pas. 3 sg. | apareció
+μέγας | μέγας; adj. m. nom. sg. | un gran
+θεὸς | θεός; sust. m. nom. sg. | dios
+μέγιστος | μέγας; adj. superl. m. nom. sg. | el más grande
+ὅς | ὅς, ἥ, ὅ; pron. rel. m. nom. sg. | que
+τε | τε; partíc. | (enlace)
+τὰ | ὁ, ἡ, τό; art. n. ac. pl. | lo
+προόντα | πρόειμι (εἰμί); part. pres. n. ac. pl. | que había antes
+ἐν | ἐν; prep. + dat. | en
+τῷ | ὁ, ἡ, τό; art. m. dat. sg. | el
+κόσμῳ | κόσμος; sust. m. dat. sg. | mundo
+καὶ | καί; conj. | y
+τὰ | ὁ, ἡ, τό; art. n. ac. pl. | lo
+μέλλοντα | μέλλω; part. pres. act. n. ac. pl. | que ha de venir
+ἔστησε | ἵστημι; ind. aor. act. 3 sg. | estableció
+καὶ | καί; conj. | y
+οὐκέτι | οὐκέτι; adv. | ya no
+οὐδὲν | οὐδείς; pron. n. nom. sg. | nada
+ἠτάκτησεν | ἀτακτέω; ind. aor. act. 3 sg. | se desordenó
+τῶν | ὁ, ἡ, τό; art. n. gen. pl. | de lo
+ἀερ<ί>ων | ἀέριος; adj. n. gen. pl. (partitivo) | aéreo
+
+## 542
+ἰδὼν | ὁράω (εἶδον); part. aor. act. m. nom. sg. | al ver
+δὲ | δέ; partíc. | y
+ὁ | ὁ, ἡ, τό; art. m. nom. sg. | el
+Φόβος | φόβος; sust. m. nom. sg. | Miedo
+αὐτοῦ | αὐτός; pron. m. gen. sg. (obj. de ἰδών o gen. de comparación) | lo / que él
+ἰσχυρότερον | ἰσχυρός; adj. compar. m. ac. sg. | más fuerte
+ἀντέστη | ἀνθίστημι; ind. aor. act. 3 sg. (+ dat.) | se opuso
+αὐτῷ | αὐτός; pron. m. dat. sg. | a él
+λέγων | λέγω; part. pres. act. m. nom. sg. | diciendo
+σοῦ | σύ; pron. gen. sg. (gen. de comparación) | que tú
+πρῶτός | πρῶτος; adj. m. nom. sg. | primero, anterior
+εἰμι | εἰμί; ind. pres. 1 sg. | soy
+ὁ | ὁ, ἡ, τό; art. m. nom. sg. | él (ὁ δέ «y él»)
+δ' | δέ; partíc. | y
+ἔφη | φημί; ind. impf. act. 3 sg. | dijo
+ἀλλ' | ἀλλά; conj. | pero
+ἐγὼ | ἐγώ; pron. nom. sg. | yo
+πάντα | πᾶς; adj. n. ac. pl. | todo
+ἔστησα | ἵστημι; ind. aor. act. 1 sg. | fijé
+ὁ | ὁ, ἡ, τό; art. m. nom. sg. | el
+δὲ | δέ; partíc. | y
+θεὸς | θεός; sust. m. nom. sg. | dios
+ἔφη | φημί; ind. impf. act. 3 sg. | dijo
+σὺ | σύ; pron. nom. sg. | tú
+μὲν | μέν; partíc. | (por un lado)
+ἐξ | ἐκ; prep. + gen. | de
+ἤχους | ἦχος; sust. m. gen. sg. | la resonancia
+εἶ | εἰμί; ind. pres. 2 sg. | provienes (lit. eres)
+οὗτος | οὗτος; pron. dem. m. nom. sg. | este
+δὲ | δέ; partíc. | (por el otro)
+ἐκ | ἐκ; prep. + gen. | de
+φθόγγου | φθόγγος; sust. m. gen. sg. | el sonido
+βέλτιον | βελτίων; adj. compar. n. nom. sg. | mejor
+οὖν | οὖν; partíc. | pues
+ὁ | ὁ, ἡ, τό; art. m. nom. sg. | el
+φθόγγος | φθόγγος; sust. m. nom. sg. | sonido
+τοῦ | ὁ, ἡ, τό; art. m. gen. sg. | que la
+ἤχους | ἦχος; sust. m. gen. sg. (gen. de comparación) | resonancia
+ἔσται | εἰμί; ind. fut. 3 sg. | será, vendrá
+δὲ | δέ; partíc. | pero
+ἐξ | ἐκ; prep. + gen. | de
+ἀμφοτέρων | ἀμφότεροι; adj. m. gen. pl. | ambos
+ἡ | ὁ, ἡ, τό; art. f. nom. sg. | el
+δύναμίς | δύναμις; sust. f. nom. sg. | poder
+σου | σύ; pron. gen. sg. | de ti
+ὕστερον | ὕστερος; adj. n. ac. sg. (adverbial) | el último, después
+φαινομένου | φαίνω; part. pres. med.-pas. m. gen. sg. (con σου) | que apareces
+ὡς | ὡς; conj. | de modo
+ἵνα | ἵνα; conj. | que, para que
+πάντα | πᾶς; adj. n. nom. pl. | todo
+σταθῇ | ἵστημι; subj. aor. pas. 3 sg. | quede fijo
+καὶ | καί; conj. | y
+ἐκλήθη | καλέω; ind. aor. pas. 3 sg. | se llamó
+ἔκτοτε | ἔκτοτε; adv. | desde entonces
+τὸ | ὁ, ἡ, τό; art. n. ac. sg. | el
+ὄνομα | ὄνομα; sust. n. ac. sg. (ac. de relación) | (con el) nombre
+μέγα | μέγας; adj. n. ac. sg. | grande
+καὶ | καί; conj. | y
+θαυμαστόν | θαυμαστός; adj. n. ac. sg. | admirable
+Δανουπ Χρατωρ Βερβαλι Βαλβιθ Ἰάω | vox magica (el nombre de Miedo + ΙΑΩ) | [DANOUP CHRATŌR BERBALI BALBITH IAŌ]
+
+## 551
+βουλόμενος | βούλομαι; part. pres. m. nom. sg. | queriendo
+δὲ | δέ; partíc. | y
+καὶ | καί; adv. | también
+τῷ | ὁ, ἡ, τό; art. m. dat. sg. | al
+συμπαρεστῶτι | συμπαρίστημι; part. pf. act. m. dat. sg. | que estaba a su lado
+τιμὴν | τιμή; sust. f. ac. sg. | honor
+παρασχέσθαι | παρέχω; inf. aor. med. | conceder, otorgar
+ὡς | ὡς; conj. (causal) | por haber
+αὐτῷ | αὐτός; pron. m. dat. sg. | con él
+συμφανέντι | συμφαίνω; part. aor. pas. m. dat. sg. | aparecido junto
+ἔδωκε | δίδωμι; ind. aor. act. 3 sg. | concedió
+αὐτῷ | αὐτός; pron. m. dat. sg. | le
+τῶν | ὁ, ἡ, τό; art. m. gen. pl. | a los
+θʹ | ἐννέα; num. (θʹ = 9) | nueve
+θεῶν | θεός; sust. m. gen. pl. (con προάγειν) | dioses
+καὶ | καί; conj. | (tanto)
+προάγειν | προάγω; inf. pres. act. (+ gen.) | ir delante
+καὶ | καί; conj. | como
+τὴν | ὁ, ἡ, τό; art. f. ac. sg. | el
+ἴσην | ἴσος; adj. f. ac. sg. | mismo, igual
+δύναμιν | δύναμις; sust. f. ac. sg. | poder
+αὐτοῖς | αὐτός; pron. m. dat. pl. | que ellos
+ἔχειν | ἔχω; inf. pres. act. | tener
+καὶ | καί; conj. | y
+τὴν | ὁ, ἡ, τό; art. f. ac. sg. | la
+δόξαν | δόξα; sust. f. ac. sg. | gloria
+ἐκλήθη | καλέω; ind. aor. pas. 3 sg. | fue llamado
+δὲ | δέ; partíc. | y
+τῶν | ὁ, ἡ, τό; art. m. gen. pl. | de los
+θʹ | ἐννέα; num. (θʹ = 9) | nueve
+θεῶν | θεός; sust. m. gen. pl. | dioses
+ἀποσπάσας | ἀποσπάω; part. aor. act. m. nom. sg. | tomando, arrancando
+σὺν | σύν; prep. + dat. | junto con
+τῇ | ὁ, ἡ, τό; art. f. dat. sg. | el
+δυνάμει | δύναμις; sust. f. dat. sg. | poder
+καὶ | καί; adv. | también
+τὰς | ὁ, ἡ, τό; art. f. ac. pl. | los
+κεραίας | κεραία; sust. f. ac. pl. | trazos (iniciales)
+τῶν | ὁ, ἡ, τό; art. n. gen. pl. | de los
+ὀνομάτων | ὄνομα; sust. n. gen. pl. | nombres
+Βοσβεαδιι | vox magica (acróstico de las iniciales de los nueve dioses) | [BOSBEADII]
+καὶ | καί; conj. | y
+τῶν | ὁ, ἡ, τό; art. m. gen. pl. | de los
+ζʹ | ἑπτά; num. (ζʹ = 7) | siete
+ἀστέρων | ἀστήρ; sust. m. gen. pl. | astros
+αεηιουω εηιουω ηιουω ιουω ουω υω ω ωυοιηεα υοιηεα οιηεα ιηεα ηεα εα α | vox magica (serie vocálica en ala: 7→1 y vuelta invertida) | [AEĒIOUŌ … Ō ŌUOIĒEA … A]
+ἀναγραμ<μ>ατιζόμενον | ἀναγραμματίζω; part. pres. pas. n. nom. sg. | que se lee al derecho y al revés
+μέγα | μέγας; adj. n. nom. sg. | grande
+καὶ | καί; conj. | y
+θαυμαστόν | θαυμαστός; adj. n. nom. sg. | admirable
+
+## 561
+τὸ | ὁ, ἡ, τό; art. n. nom. sg. | el
+δὲ | δέ; partíc. | pero
+μέγιστον | μέγας; adj. superl. n. nom. sg. | más grande
+αὐτοῦ | αὐτός; pron. m. gen. sg. | su
+ὄνομα | ὄνομα; sust. n. nom. sg. | nombre
+ὅ | ὅς, ἥ, ὅ; pron. rel. n. nom. sg. | que
+ἐστι | εἰμί; ind. pres. 3 sg. | es
+τοῦτο | οὗτος; pron. dem. n. nom. sg. | este
+μέγα | μέγας; adj. n. nom. sg. | grande
+καὶ | καί; conj. | y
+ἅγιον | ἅγιος; adj. n. nom. sg. | santo
+γραμμάτων | γράμμα; sust. n. gen. pl. (gen. de cualidad) | de letras
+κζʹ | num. (κζʹ = 27) | veintisiete
+Αβωρχ βραωχ χραμμαωθ πρωαρβαθω Ἰάω | vox magica (27 letras) | [ABŌRCH BRAŌCH CHRAMMAŌTH PRŌARBATHŌ IAŌ]
+ἄλλως | ἄλλως; adv. | de otro modo (variante)
+Αβρωχ βραωχ χραμμαωθ πρωαρβαθω Ἰάω ου αεηιουω | vox magica (variante) | [ABRŌCH BRAŌCH CHRAMMAŌTH PRŌARBATHŌ IAŌ OU AEĒIOUŌ]

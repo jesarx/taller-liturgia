@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taller de traducción · Liturgia de Mithra</title>
+<link rel="stylesheet" href="estilo.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☉</text></svg>">
+</head>
+<body>
+<header id="barra">
+  <div class="fila">
+    <div class="marca"><span class="sol">☉</span> <b>Taller de traducción</b> <span class="sub" id="subtitulo"></span></div>
+    <div class="nav">
+      <select id="selTexto" title="Texto"></select>
+      <select id="selSeccion" title="Ir a sección"></select>
+      <input id="irLinea" type="text" inputmode="numeric" placeholder="línea" title="Ir a la línea del papiro (Enter)" size="5">
+      <input id="buscar" type="search" placeholder="Buscar ( / )" title="Sin acentos ni mayúsculas. Enter: siguiente coincidencia">
+      <span id="contador" class="tenue"></span>
+    </div>
+    <div class="acciones">
+      <span id="estadoGuardado" class="estado" title="Dónde se guardan tus cambios"></span>
+      <button id="bInterlineal" class="conmutador" title="Glosa debajo de cada palabra griega (i)">Interlineal</button>
+      <button id="bLectura" class="conmutador" title="Ver la traducción como texto de lectura (l)">Lectura</button>
+      <button id="bLexico" title="Léxico comentado y glosario propio">Léxico</button>
+      <button id="bExportar" title="Exportar la traducción">Exportar</button>
+      <button id="bMenu" title="Más opciones">⋯</button>
+    </div>
+  </div>
+  <div id="progreso" title="Bloques revisados"><span></span></div>
+</header>
+
+<div id="menu" class="menu" hidden>
+  <button data-acc="carpeta">Conectar la carpeta del repo (guardar en disco)…</button>
+  <button data-acc="respaldo">Descargar respaldo de todos los .md (.zip)</button>
+  <button data-acc="tema">Cambiar tema (claro / sepia / oscuro)</button>
+  <button data-acc="letra+">Letra más grande</button>
+  <button data-acc="letra-">Letra más pequeña</button>
+  <button data-acc="notas">Abrir / cerrar todas las notas</button>
+  <button data-acc="ayuda">Ayuda y atajos</button>
+</div>
+
+<main id="bloques" aria-live="polite"></main>
+
+<aside id="inspector" hidden>
+  <button class="cerrar" id="cerrarInspector" title="Cerrar (Esc)">×</button>
+  <div id="inspectorCuerpo"></div>
+</aside>
+
+<dialog id="dlgExportar">
+  <h2>Exportar</h2>
+  <p class="tenue">Se exporta lo que ves ahora, con todos tus cambios. Elige el texto:</p>
+  <p><label><input type="radio" name="expTexto" value="actual" checked> Sólo el texto actual</label>
+     <label><input type="radio" name="expTexto" value="todos"> Kosmopoiia + Liturgia</label></p>
+  <div class="botonera">
+    <button data-exp="html">Edición enfrentada para imprimir / PDF<br><small>griego · español · capa sonora al margen</small></button>
+    <button data-exp="md">Markdown bilingüe<br><small>griego, español y capa sonora por bloque</small></button>
+    <button data-exp="json">JSON estructurado<br><small>para maquetar o programar la partitura</small></button>
+    <button data-exp="tsv">Tabla TSV<br><small>para InDesign (combinar datos) o una hoja de cálculo</small></button>
+    <button data-exp="es">Sólo el español<br><small>texto de lectura en Markdown</small></button>
+    <button data-exp="zip">Respaldo de los .md<br><small>todo lo editable, en un .zip</small></button>
+  </div>
+  <p class="tenue">En las exportaciones, lo musical queda marcado: las voces mágicas (palabras transliteradas en mayúsculas), tus marcas <code>{♪ …}</code> dentro del texto y la capa sonora de cada bloque.</p>
+  <form method="dialog"><button>Cerrar</button></form>
+</dialog>
+
+<dialog id="dlgLexico" class="ancho">
+  <div class="cabeza"><h2>Léxico</h2>
+    <input id="buscarLexico" type="search" placeholder="Filtrar lemas o glosas">
+    <label><input type="checkbox" id="soloPropio"> sólo mi glosario</label>
+    <form method="dialog"><button>Cerrar</button></form></div>
+  <div id="listaLexico"></div>
+</dialog>
+
+<dialog id="dlgAyuda" class="ancho">
+  <h2>Cómo usar el taller</h2>
+  <ul>
+    <li><b>Haz clic en una palabra griega</b> para ver su análisis, su glosa, la entrada del léxico, todas sus apariciones en los dos textos y tu decisión de traducción para ese lema.</li>
+    <li><b>Escribe directamente en la traducción.</b> Se guarda sola. El indicador de arriba dice dónde: en el servidor (y en git), en la carpeta del repo o, si no hay ninguno, en este navegador.</li>
+    <li><b>Estado del bloque:</b> el botón ○ / ◐ / ● marca cada bloque como sin revisar, en curso o revisado. La barra superior muestra el avance.</li>
+    <li><b>Marcas musicales:</b> escribe <code>{♪ siseo largo}</code> (o usa el botón ♪) en el punto exacto del texto donde ocurre algo sonoro. Las palabras transliteradas en MAYÚSCULAS se reconocen como voces mágicas. La <b>capa sonora</b> de cada bloque es una lista editable: <code>- SON 561 · siseo largo, luego chasquido</code>.</li>
+    <li><b>Títulos de sección:</b> una línea que empieza con <code>### </code>.</li>
+    <li><b>Original:</b> muestra la traducción de la edición de trabajo y resalta lo que has cambiado.</li>
+  </ul>
+  <h3>Atajos</h3>
+  <table class="atajos">
+    <tr><td><kbd>/</kbd></td><td>buscar</td></tr>
+    <tr><td><kbd>Alt</kbd> + <kbd>↓</kbd> / <kbd>↑</kbd></td><td>bloque siguiente / anterior (dentro de la traducción)</td></tr>
+    <tr><td><kbd>Ctrl</kbd> + <kbd>S</kbd></td><td>guardar ya</td></tr>
+    <tr><td><kbd>Alt</kbd> + <kbd>M</kbd></td><td>insertar marca musical <code>{♪ }</code></td></tr>
+    <tr><td><kbd>i</kbd> · <kbd>l</kbd></td><td>interlineal · modo lectura (fuera de un campo de texto)</td></tr>
+    <tr><td><kbd>Esc</kbd></td><td>cerrar el panel</td></tr>
+  </table>
+  <form method="dialog"><button>Cerrar</button></form>
+</dialog>
+
+<div id="aviso" class="aviso" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

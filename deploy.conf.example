@@ -1,0 +1,23 @@
+# Copia este archivo como deploy.conf (no se sube a git) y ajusta los valores.
+
+# Cómo entras por ssh a tu VPS (usuario@host, o un alias de ~/.ssh/config)
+VPS="eduardo@mi-vps"
+
+# Carpeta del taller en el VPS
+DIR="/home/eduardo/taller-liturgia"
+
+# Puerto interno (nginx hace de proxy hacia él)
+PORT=8017
+
+# Dominio o subdominio para nginx/certbot (sólo lo usa «./deploy.sh nginx»)
+DOMINIO="taller.tudominio.mx"
+
+# Usuario para entrar al taller (la contraseña te la pide «./deploy.sh setup»)
+USUARIO="eduardo"
+
+# Cada cuántos segundos hace commit el servidor de tus ediciones en línea
+COMMIT_CADA=300
+
+# Nombre del servicio systemd y rama de git
+SERVICIO="taller-liturgia"
+RAMA="main"

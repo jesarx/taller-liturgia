@@ -1,0 +1,167 @@
+# Taller de traducción · Liturgia de Mithra y Kosmopoiia de Leiden
+
+Sitio para traducir PGM IV.475–834 (la Liturgia de Mithra) y PGM XIII (la Kosmopoiia de Leiden). Para cada bloque de cinco líneas del papiro muestra el griego y, debajo, la traducción editable.
+
+**Haz clic en una palabra griega** y se abre un panel con:
+
+- su análisis, su glosa y la entrada del léxico comentado;
+- todas las apariciones del mismo lema en los dos textos, cada una con su traducción actual;
+- un campo para escribir **tu decisión de traducción** para ese lema;
+- enlaces a Logeion, Perseus y Wiktionary.
+
+Lo que editas son archivos **Markdown**. No hay base de datos ni dependencias: el sitio es HTML, CSS y JavaScript, y para guardar basta un servidor en Go (`main.go`, unas 370 líneas, sólo biblioteca estándar) que se compila en un único binario estático.
+
+---
+
+## 1. Empezar en tu computadora
+
+```bash
+cd taller-liturgia
+go run .                  # abre http://127.0.0.1:8017   (o: ./deploy.sh local)
+```
+
+O compílalo una vez y úsalo como binario:
+
+```bash
+go build -o taller . && ./taller             # sirve la carpeta actual
+./taller -dir ~/repos/taller-liturgia -port 9000
+go test ./...                                # pruebas del servidor
+```
+
+Lo que escribas se guarda en los `.md` de la carpeta, con escritura atómica (temporal + renombrar). Si la carpeta es un repo de git, el servidor hace commit de lo que editaste cada 5 minutos y al cerrarlo (Ctrl+C o `systemctl stop`). Sólo puede escribir en `traduccion/`, `capa-sonora/`, `lexico.md` y `glosario-propio.md`; nunca sirve `.git`, `.bin`, ni `deploy.conf`.
+
+Opciones: `-port` (o `PORT`, 8017), `-host` (o `HOST`, 127.0.0.1), `-dir`, `-commit` (o `COMMIT_CADA`, segundos; 0 = sin commits). Por entorno: `USUARIO` (taller) y `PASSWORD` (si existe, el sitio pide usuario y contraseña); `LOG=1` registra cada petición.
+
+Si abres el sitio sin el servidor (por ejemplo, servido por nginx como estático), los cambios se guardan en el navegador. Tienes dos maneras de pasarlos a los archivos:
+
+- **⋯ → Conectar la carpeta del repo**: en Chromium o Chrome, el sitio escribe directamente en los `.md`.
+- **⋯ → Descargar respaldo**: descarga un `.zip` con todos los `.md`; descomprímelo encima del repo.
+
+El indicador de arriba a la derecha dice siempre dónde se está guardando.
+
+## 2. Qué hay en el repo
+
+| Ruta | Qué es | ¿Se edita? |
+|---|---|---|
+| `traduccion/liturgia.md`, `traduccion/kosmopoiia.md` | **Tu traducción**, un bloque por cada `## número` | Sí: desde el sitio o a mano |
+| `capa-sonora/*.md` | Acontecimientos sonoros de cada bloque | Sí |
+| `glosario-propio.md` | Tus decisiones de traducción por lema | Sí (desde el panel de la palabra) |
+| `lexico.md` | Léxico comentado (207 entradas) | Sí (botón «Editar la entrada») |
+| `original/*.md` | La traducción tal como salió de la edición de trabajo, para comparar | No |
+| `datos/textos.json` | Griego por bloques, enlazado al análisis, y notas de la edición | No (se genera) |
+| `datos/analisis.json` | Análisis palabra por palabra | No (se genera) |
+| `tools/analisis_kosmopoiia_B.txt` | Análisis palabra por palabra de la versión B (XIII.472–566), que la edición no traía | Sí, y luego regenera `datos/` |
+| `index.html`, `app.js`, `estilo.css`, `fuentes/` | El sitio | Si quieres cambiarlo |
+| `main.go`, `main_test.go`, `go.mod` | El servidor: sirve el sitio y guarda los `.md` | — |
+| `deploy.sh`, `deploy.conf.example` | Despliegue al VPS | — |
+| `tools/extraer.py` | Regenera `datos/` desde el `.docx` (requiere `python-docx`) | Casi nunca |
+
+### Formato de la traducción
+
+```markdown
+## 485 · en curso
+
+y lo contemple todo desde lo alto.
+
+### II. Primera oración (485–537)
+
+«Génesis primera de mi génesis, AEĒIOYŌ;{♪ las siete vocales, una sola respiración}
+```
+
+- `## 485` es la línea del papiro donde empieza el bloque. **No cambies los números**: son lo que une el griego con el español.
+- `· en curso` o `· revisado` tras el número es el estado del bloque. Lo pone el botón ○ / ◐ / ●.
+- `### …` marca un título de sección.
+- `{♪ …}` es una **marca musical** en el punto exacto del texto. El botón ♪ o <kbd>Alt</kbd>+<kbd>M</kbd> la insertan.
+- Las palabras **transliteradas en MAYÚSCULAS** (ANOCH, PPP SSS…) se reconocen como voces mágicas.
+
+### Formato de la capa sonora
+
+```markdown
+## 555
+- SIL 558 · «¡Silencio, silencio, silencio!» — fórmula del silencio
+- SON 561 · sisea un largo siseo, luego chasquea
+- RESP 537 · aspira de los rayos tres veces
+```
+
+Los tipos son VM (voz mágica), VOC (serie vocálica), SON (sonido), RESP (respiración), GESTO, ESCUCHA, VOZ (modo de decir), SIL (silencio), RISA y ESCR (escritura). Puedes inventar los tuyos.
+
+## 3. Herramientas del sitio
+
+- **Interlineal** (<kbd>i</kbd>): pone la glosa debajo de cada palabra griega.
+- **Lectura** (<kbd>l</kbd>): muestra la traducción como texto corrido, con las voces mágicas y las marcas musicales resaltadas.
+- **Original**: compara tu versión de un bloque con la de la edición de trabajo, con los cambios resaltados, y permite volver a ella.
+- **Notas**: las 156 notas filológicas de la edición, cada una junto a su bloque. *⋯ → Abrir todas las notas* las despliega todas a la vez.
+- **Léxico**: busca en todas las entradas y en tu glosario propio, con el número de apariciones de cada lema.
+- **Búsqueda** (<kbd>/</kbd>): busca en el griego y en el español, sin importar acentos ni mayúsculas. <kbd>Enter</kbd> salta a la siguiente coincidencia.
+- **Ir a línea**: escribe el número de una línea del papiro, por ejemplo 612.
+- **Enlace a un bloque**: haz clic en el número del bloque y se copia un enlace del tipo `#612`.
+- **Progreso**: la barra superior muestra cuántos bloques están revisados.
+- **Tema** claro, sepia u oscuro, y tamaño de letra, en el menú ⋯.
+
+Todas las palabras de los dos textos tienen análisis, también la versión B de la Kosmopoiia (XIII.472–566), cuyo análisis está en `tools/analisis_kosmopoiia_B.txt` (una fila por palabra: `forma | lema; análisis | glosa`). Si corriges algo ahí, regenera los datos (§6).
+
+## 4. Exportar
+
+Botón **Exportar**. Puedes exportar sólo el texto actual o los dos juntos.
+
+| Formato | Para qué sirve |
+|---|---|
+| **Edición enfrentada (HTML / PDF)** | Tabla imprimible en horizontal: línea · griego · español · capa sonora al margen. Se abre lista para «Guardar como PDF». |
+| **Markdown bilingüe** | Griego, español y capa sonora por bloque, con las marcas ♪. |
+| **JSON estructurado** | Para maquetar o para programar la partitura. Cada bloque trae `griego`, `espanol`, `voces_magicas`, `marcas_musicales` y `capa_sonora` (tipo, línea, descripción). |
+| **TSV** | Una fila por bloque, para la combinación de datos de InDesign o Scribus, o para una hoja de cálculo. |
+| **Sólo el español** | Texto de lectura. |
+| **Respaldo .zip** | Todos los `.md` editables. |
+
+Lo musical queda marcado en todas las exportaciones de tres maneras: las voces mágicas detectadas, tus marcas `{♪ …}` y la capa sonora. Así, en la edición gráfica puedes sustituir cada marca por su fragmento de partitura.
+
+## 5. Publicarlo en tu VPS
+
+Necesitas acceso por ssh y sudo en el VPS (Debian, con `git`), además de nginx y certbot. En el VPS **no hace falta Go**: el binario se compila en tu computadora (`go build` cruzado para la arquitectura del VPS, que el script detecta con `uname -m`) y se sube por `scp` a `.bin/` dentro de la carpeta del taller.
+
+```bash
+cp deploy.conf.example deploy.conf     # pon tu host, carpeta y dominio
+./deploy.sh setup                      # la primera vez
+./deploy.sh nginx                      # imprime el bloque de nginx y los pasos de certbot
+```
+
+`setup` hace lo siguiente:
+
+1. Crea el repo en el VPS y lo configura para que se actualice al recibir un `git push` (`updateInstead`).
+2. Sube el código y el binario.
+3. Te pide una contraseña para el sitio.
+4. Instala el servicio `systemd` (`ExecStart=…/.bin/taller-liturgia -dir …`).
+
+Puedes volver a ejecutar `setup` sin miedo (por ejemplo, para cambiar la contraseña).
+
+El sitio queda escuchando en `127.0.0.1:8017`, y nginx lo publica con HTTPS.
+
+**El día a día**:
+
+```bash
+git add -A && git commit -m "lo que cambié"
+./deploy.sh            # trae lo que editaste en línea, lo combina con lo tuyo y sube todo
+./deploy.sh pull       # sólo traer a tu computadora lo editado en línea
+./deploy.sh estado     # ver el servicio y los últimos commits en el VPS
+./deploy.sh logs
+```
+
+Cómo viajan los cambios:
+
+- Lo que editas en línea se escribe en los `.md` del VPS, y el servidor hace commit cada 5 minutos.
+- `./deploy.sh` hace commit de lo pendiente en el VPS, lo trae a tu computadora con un merge y luego sube tu rama.
+- Los cambios en el sitio (`app.js`, `estilo.css`, `datos/`) se ven al instante, sin reiniciar: el servidor los lee del disco.
+- El binario se recompila en cada despliegue; como la compilación es reproducible, sólo se sube y se reinicia el servicio si cambiaste `main.go`.
+- Si además tienes un remoto `origin` (GitHub o Codeberg), también hace push ahí.
+- Si alguna vez un push falla porque editaste en línea en ese mismo instante, vuelve a ejecutarlo.
+
+## 6. Regenerar los datos desde la edición
+
+Sólo hace falta si cambias el `.docx` de la edición de trabajo (el griego, el análisis o las notas):
+
+```bash
+pip install python-docx
+python3 tools/extraer.py tools/Liturgia-de-Mithra-traduccion.docx tools/sonido_kosmopoiia.txt .
+```
+
+Esto regenera `datos/`, `original/` y `lexico.md` (este último sólo si no existe), y añade el análisis de `tools/analisis_kosmopoiia_B.txt`. **Nunca sobrescribe** `traduccion/` ni `capa-sonora/` si ya existen.

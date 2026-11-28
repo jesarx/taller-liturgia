@@ -1,0 +1,7 @@
+deploy.conf
+*.md.tmp
+.*.md.*.tmp
+.bin/
+/taller
+__pycache__/
+.DS_Store
