@@ -8,7 +8,7 @@
 
 ### I. Exordio (475–485)
 
-Sé propicia {♪ {♪ {♪ {♪ {♪ }}}}}conmigo, Providencia, y tú, Alma, a mí, que pongo por escrito estos misterios que no se venden y que se transmiten; y para un único hijo pido la inmortalidad: para un iniciado en este poder nuestro. (Por eso es preciso que tú, hija, tomes
+Sé propicia conmigo, Providencia, y tú, Alma, a mí, que pongo por escrito estos misterios que no se venden y que se transmiten; y para un único hijo pido la inmortalidad: para un iniciado en este poder nuestro. (Por eso es preciso que tú, hija, tomes
 
 ## 480
 
