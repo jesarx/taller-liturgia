@@ -62,22 +62,56 @@ body.conInspector main{margin-right:min(430px,40vw);margin-left:max(1em,calc((10
 .w.vm{color:var(--vm)}
 .w.con{box-shadow:inset 0 -2px 0 var(--acento2)}
 .w.sinA{cursor:help;color:color-mix(in srgb,var(--tinta) 80%,var(--tenue))}
-.w.hit,.hit{background:var(--marca)}
+.w.hit,.hit,.editor.hit{background:var(--marca)}
 body.interlineal .griego{line-height:1.2}
 body.interlineal .griego .lin{display:flex;flex-wrap:wrap;gap:.15em .5em;margin-bottom:.5em}
 body.interlineal .w{display:inline-flex;flex-direction:column;align-items:flex-start}
 body.interlineal .w::after{content:attr(data-gl);font-size:.56em;color:var(--tenue);font-style:italic;max-width:11em;line-height:1.15;white-space:normal}
 body.interlineal .w.sel::after{color:#fff}
 
-.trad{width:100%;border:1px dashed transparent;border-radius:6px;background:transparent;resize:none;overflow:hidden;line-height:1.55;padding:.25em .35em;margin:0 -.35em;font-size:1rem;min-height:2.4em;display:block}
+/* editor: el textarea va encima de una capa con el mismo texto que colorea notas y marcas ♪.
+   Ambos tienen exactamente la misma caja y tipografía para que el texto coincida letra por letra. */
+.editor{position:relative;margin:0 -.35em;border-radius:6px}
+.editor:focus-within{background:color-mix(in srgb,var(--tarjeta) 70%,var(--sel))}
+.trad,.resalte{width:100%;border:1px dashed transparent;border-radius:6px;line-height:1.55;padding:.25em .35em;margin:0;font-size:1rem;
+  font-family:inherit;letter-spacing:normal;word-spacing:normal;white-space:pre-wrap;overflow-wrap:break-word;word-break:normal;tab-size:4}
+.trad{position:relative;background:transparent;resize:none;overflow:hidden;min-height:2.4em;display:block}
+.resalte{position:absolute;inset:0;pointer-events:none;color:transparent;overflow:hidden}
+body.conResalte .trad{color:transparent;caret-color:var(--tinta)}
+body.conResalte .resalte{color:var(--tinta)}
+.trad::selection{background:color-mix(in srgb,var(--acento2) 32%,transparent);color:transparent}
 .trad:hover{border-color:var(--linea)}
-.trad:focus{outline:none;border:1px solid var(--acento2);background:color-mix(in srgb,var(--tarjeta) 70%,var(--sel))}
+.trad:focus{outline:none;border:1px solid var(--acento2)}
+.resalte .rn{color:var(--acento2);background:color-mix(in srgb,var(--acento2) 11%,transparent);border-radius:3px}
+.resalte .ra{text-decoration:underline 2px var(--acento);text-underline-offset:.2em;text-decoration-skip-ink:none}
+.resalte .rm{color:var(--sonido)}
+.resalte .rn .rm{color:inherit}
 .lectura{display:none;font-size:1rem}
-body.modoLectura .trad{display:none}
+body.modoLectura .editor{display:none}
 body.modoLectura .lectura{display:block}
 .lectura p{margin:.25em 0}
 .lectura h4,.h4{font-variant:small-caps;letter-spacing:.05em;color:var(--acento);margin:.6em 0 .2em;font-size:.95rem;font-weight:400}
 .vmtxt{font-variant:small-caps;letter-spacing:.04em;color:var(--vm)}
+/* notas al pie: lista bajo el editor y vista de lectura */
+.notasEd{margin:.3em 0 0;padding:0;list-style:none;font-size:.8rem;border-top:1px dotted var(--linea)}
+.notasEd li{display:flex;gap:.45em;align-items:baseline;padding:.15em .3em;border-radius:4px;cursor:pointer}
+.notasEd li:hover{background:var(--sel)}
+.numN{color:var(--acento);font-variant-numeric:oldstyle-nums;min-width:1em;text-align:right;font-weight:700}
+.anclaTxt{font-style:italic;text-decoration:underline 1px var(--acento);text-underline-offset:.15em;white-space:nowrap}
+.notasEd .txtN{color:var(--acento2)}
+body.modoLectura .notasEd{display:none}
+.lectura .ancla{text-decoration:underline 1px color-mix(in srgb,var(--acento) 55%,transparent);text-underline-offset:.2em}
+.llamada{color:var(--acento);font-size:.7em;line-height:0;cursor:pointer;padding:0 .1em;font-weight:700}
+.lectura .notasPie{margin:.5em 0 0;padding:.35em 0 0 1.6em;border-top:1px solid var(--linea);font-size:.8rem;max-width:36em}
+.lectura .notasPie li{margin:.1em 0;padding:0 .2em;border-radius:3px}
+.lectura .notasPie li::marker{color:var(--acento)}
+.lectura .notasPie .anclaTxt{margin-right:.3em}
+.destelloN{animation:destelloN 1.6s}
+@keyframes destelloN{0%{background:var(--marca)}100%{background:transparent}}
+.todasNotas{list-style:none;padding:0;margin:0}
+.todasNotas li{display:grid;grid-template-columns:2em 3.2em 1fr;gap:.4em;padding:.35em .3em;border-bottom:1px solid var(--linea);cursor:pointer;align-items:baseline}
+.todasNotas li:hover{background:var(--sel)}
+.todasNotas .l{color:var(--tenue);font-variant-numeric:oldstyle-nums}
 .mus{display:inline-block;background:color-mix(in srgb,var(--sonido) 14%,transparent);color:var(--sonido);border-radius:4px;padding:0 .3em;font-size:.86em}
 
 .pestanas{display:flex;gap:.35em;margin-top:.35em;flex-wrap:wrap}

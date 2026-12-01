@@ -2,6 +2,10 @@
 //
 //   - Sirve el sitio (index.html, app.js, datos/…) desde la carpeta del repo.
 //   - Recibe los .md editados (PUT /api/archivo?ruta=…) y los escribe en disco.
+//     Cada .md editable se sirve con su versión (cabecera X-Version); si el sitio manda
+//     la versión en la que basó sus cambios (X-Base) y el archivo cambió desde entonces
+//     (otra pestaña u otro dispositivo), responde 409 con la versión actual para que el
+//     sitio combine los cambios bloque por bloque en vez de pisarlos.
 //   - Si la carpeta es un repo de git, hace commit de lo editado cada pocos minutos
 //     y al cerrarse (Ctrl+C o «systemctl stop»).
 //   - Si hay contraseña, todo el sitio pide usuario y contraseña (HTTP Basic).
@@ -17,9 +21,11 @@
 package main
 
 import (
+	"bytes"
 	"context"
 	"crypto/sha256"
 	"crypto/subtle"
+	"encoding/hex"
 	"encoding/json"
 	"errors"
 	"flag"
@@ -151,6 +157,8 @@ func (t *taller) rutas() http.Handler {
 			t.json(w, 405, map[string]any{"error": "método no permitido"})
 		case prohibido(p):
 			http.NotFound(w, r)
+		case editable(strings.TrimPrefix(path.Clean(p), "/")):
+			t.servirEditable(w, r, strings.TrimPrefix(path.Clean(p), "/"))
 		default:
 			if p == "/" || strings.HasSuffix(p, "/") || conExt(p, ".md", ".json", ".js", ".css", ".html") {
 				w.Header().Set("Cache-Control", "no-cache")
@@ -247,6 +255,43 @@ func editable(rel string) bool {
 	return false
 }
 
+// version identifica el contenido de un archivo editable ("0" si no existe).
+func version(datos []byte, existe bool) string {
+	if !existe {
+		return "0"
+	}
+	h := sha256.Sum256(datos)
+	return hex.EncodeToString(h[:12])
+}
+
+// leerEditable devuelve el contenido actual y su versión.
+func (t *taller) leerEditable(rel string) ([]byte, string, error) {
+	b, err := os.ReadFile(filepath.Join(t.raiz, filepath.FromSlash(rel)))
+	if errors.Is(err, os.ErrNotExist) {
+		return nil, version(nil, false), nil
+	}
+	return b, version(b, true), err
+}
+
+// servirEditable sirve un .md editable con su versión en la cabecera X-Version.
+func (t *taller) servirEditable(w http.ResponseWriter, r *http.Request, rel string) {
+	t.mu.Lock()
+	b, v, err := t.leerEditable(rel)
+	t.mu.Unlock()
+	if err != nil {
+		http.Error(w, err.Error(), 500)
+		return
+	}
+	w.Header().Set("X-Version", v)
+	w.Header().Set("Cache-Control", "no-cache")
+	if v == "0" {
+		http.NotFound(w, r)
+		return
+	}
+	w.Header().Set("Content-Type", "text/markdown; charset=utf-8")
+	http.ServeContent(w, r, path.Base(rel), time.Time{}, bytes.NewReader(b))
+}
+
 func (t *taller) guardar(w http.ResponseWriter, r *http.Request) {
 	rel := r.URL.Query().Get("ruta")
 	if !editable(rel) {
@@ -272,12 +317,23 @@ func (t *taller) guardar(w http.ResponseWriter, r *http.Request) {
 
 	t.mu.Lock()
 	defer t.mu.Unlock()
+	actual, v, err := t.leerEditable(rel)
+	if err != nil {
+		t.json(w, 500, map[string]any{"error": err.Error()})
+		return
+	}
+	// El sitio dice en qué versión basó sus cambios; si el archivo cambió desde entonces
+	// (otra pestaña u otro dispositivo), no lo pisamos: devolvemos lo actual para combinar.
+	if base := r.Header.Get("X-Base"); base != "" && base != v {
+		t.json(w, 409, map[string]any{"error": "el archivo cambió", "version": v, "contenido": string(actual)})
+		return
+	}
 	if err := escribirAtomico(destino, cuerpo); err != nil {
 		t.json(w, 500, map[string]any{"error": err.Error()})
 		return
 	}
 	t.sucios[rel] = true
-	t.json(w, 200, map[string]any{"ok": true, "ruta": rel, "bytes": len(cuerpo)})
+	t.json(w, 200, map[string]any{"ok": true, "ruta": rel, "bytes": len(cuerpo), "version": version(cuerpo, true)})
 }
 
 // escribirAtomico escribe en un temporal de la misma carpeta y lo renombra:

@@ -1,6 +1,8 @@
 package main
 
 import (
+	"encoding/json"
+	"io"
 	"net/http"
 	"net/http/httptest"
 	"os"
@@ -127,5 +129,64 @@ func TestCommit(t *testing.T) {
 	tl.commit("vacío") // sin cambios: no hace nada
 	if n := strings.Count(g("log", "--oneline"), "\n"); n != 1 {
 		t.Fatalf("commits de más: %d", n+1)
+	}
+}
+
+func TestVersiones(t *testing.T) {
+	_, s := nuevo(t, "")
+	put := func(cuerpo, base string) (int, map[string]any) {
+		t.Helper()
+		req, _ := http.NewRequest("PUT", s.URL+"/api/archivo?ruta=traduccion/liturgia.md", strings.NewReader(cuerpo))
+		if base != "" {
+			req.Header.Set("X-Base", base)
+		}
+		r, err := http.DefaultClient.Do(req)
+		if err != nil {
+			t.Fatal(err)
+		}
+		defer r.Body.Close()
+		var m map[string]any
+		json.NewDecoder(r.Body).Decode(&m)
+		return r.StatusCode, m
+	}
+	get := func() (int, string, string) {
+		t.Helper()
+		r, err := http.Get(s.URL + "/traduccion/liturgia.md")
+		if err != nil {
+			t.Fatal(err)
+		}
+		defer r.Body.Close()
+		b, _ := io.ReadAll(r.Body)
+		return r.StatusCode, r.Header.Get("X-Version"), string(b)
+	}
+
+	// todavía no existe: 404 con versión "0"
+	if c, v, _ := get(); c != 404 || v != "0" {
+		t.Fatalf("sin archivo: %d %q", c, v)
+	}
+	c, m := put("## 475\n\nuno\n", "0")
+	if c != 200 {
+		t.Fatalf("primer PUT: %d %v", c, m)
+	}
+	v1 := m["version"].(string)
+	if c, v, cuerpo := get(); c != 200 || v != v1 || cuerpo != "## 475\n\nuno\n" {
+		t.Fatalf("GET: %d %q %q (esperaba %q)", c, v, cuerpo, v1)
+	}
+	// otro dispositivo guarda sobre v1
+	c, m = put("## 475\n\ndos\n", v1)
+	if c != 200 {
+		t.Fatalf("segundo PUT: %d %v", c, m)
+	}
+	// esta pestaña sigue creyendo que el archivo está en v1: conflicto, y no se pisa
+	c, m = put("## 475\n\ntres\n", v1)
+	if c != 409 || m["contenido"] != "## 475\n\ndos\n" || m["version"] == v1 {
+		t.Fatalf("conflicto: %d %v", c, m)
+	}
+	if _, _, cuerpo := get(); cuerpo != "## 475\n\ndos\n" {
+		t.Fatalf("se pisó el archivo: %q", cuerpo)
+	}
+	// sin X-Base (versiones anteriores del sitio, o guardado forzado): se escribe
+	if c, _ := put("## 475\n\ncuatro\n", ""); c != 200 {
+		t.Fatalf("PUT sin base: %d", c)
 	}
 }

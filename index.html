@@ -36,7 +36,8 @@
   <button data-acc="tema">Cambiar tema (claro / sepia / oscuro)</button>
   <button data-acc="letra+">Letra más grande</button>
   <button data-acc="letra-">Letra más pequeña</button>
-  <button data-acc="notas">Abrir / cerrar todas las notas</button>
+  <button data-acc="notasPie">Ver todas mis notas al pie</button>
+  <button data-acc="notas">Abrir / cerrar todas las notas de la edición</button>
   <button data-acc="ayuda">Ayuda y atajos</button>
 </div>
 
@@ -53,14 +54,16 @@
   <p><label><input type="radio" name="expTexto" value="actual" checked> Sólo el texto actual</label>
      <label><input type="radio" name="expTexto" value="todos"> Kosmopoiia + Liturgia</label></p>
   <div class="botonera">
+    <button data-exp="docx">Documento Word (.docx)<br><small>texto de lectura con notas al pie de página</small></button>
     <button data-exp="html">Edición enfrentada para imprimir / PDF<br><small>griego · español · capa sonora al margen</small></button>
     <button data-exp="md">Markdown bilingüe<br><small>griego, español y capa sonora por bloque</small></button>
     <button data-exp="json">JSON estructurado<br><small>para maquetar o programar la partitura</small></button>
     <button data-exp="tsv">Tabla TSV<br><small>para InDesign (combinar datos) o una hoja de cálculo</small></button>
-    <button data-exp="es">Sólo el español<br><small>texto de lectura en Markdown</small></button>
+    <button data-exp="es">Sólo el español<br><small>texto de lectura en Markdown, notas [^n]</small></button>
     <button data-exp="zip">Respaldo de los .md<br><small>todo lo editable, en un .zip</small></button>
   </div>
   <p class="tenue">En las exportaciones, lo musical queda marcado: las voces mágicas (palabras transliteradas en mayúsculas), tus marcas <code>{♪ …}</code> dentro del texto y la capa sonora de cada bloque.</p>
+  <p class="tenue">Las notas al pie se numeran seguidas en toda la exportación. En Word son notas al pie de página de verdad; en la edición enfrentada van al pie de cada fila; en Markdown son notas de Pandoc (<code>[^1]</code>), así que <code>pandoc espanol.md -o libro.docx</code> o <code>-o libro.pdf</code> también las pone al pie de página.</p>
   <form method="dialog"><button>Cerrar</button></form>
 </dialog>
 
@@ -72,6 +75,11 @@
   <div id="listaLexico"></div>
 </dialog>
 
+<dialog id="dlgNotasPie" class="ancho">
+  <div class="cabeza"><h2>Notas al pie</h2><form method="dialog"><button>Cerrar</button></form></div>
+  <div id="listaNotasPie"></div>
+</dialog>
+
 <dialog id="dlgAyuda" class="ancho">
   <h2>Cómo usar el taller</h2>
   <ul>
@@ -79,6 +87,7 @@
     <li><b>Escribe directamente en la traducción.</b> Se guarda sola. El indicador de arriba dice dónde: en el servidor (y en git), en la carpeta del repo o, si no hay ninguno, en este navegador.</li>
     <li><b>Estado del bloque:</b> el botón ○ / ◐ / ● marca cada bloque como sin revisar, en curso o revisado. La barra superior muestra el avance.</li>
     <li><b>Marcas musicales:</b> escribe <code>{♪ siseo largo}</code> (o usa el botón ♪) en el punto exacto del texto donde ocurre algo sonoro. Las palabras transliteradas en MAYÚSCULAS se reconocen como voces mágicas. La <b>capa sonora</b> de cada bloque es una lista editable: <code>- SON 561 · siseo largo, luego chasquido</code>.</li>
+    <li><b>Notas al pie:</b> selecciona una palabra (o una frase) de la traducción y pulsa <b>nota¹</b> o <kbd>Alt</kbd>+<kbd>N</kbd>; escribe la nota donde queda el cursor. En el texto se ven así: <code>palabra^[por qué la traduzco así]</code>, o <code>{varias palabras}^[nota]</code> para anclarla a una frase. La palabra queda subrayada, la nota se ve en otro color, y debajo del bloque aparece la lista de sus notas (clic para editarla). En <b>Lectura</b> se ven como en el libro, con su número volado, y en las exportaciones salen como notas al pie. <i>⋯ → Ver todas mis notas al pie</i> las reúne.</li>
     <li><b>Títulos de sección:</b> una línea que empieza con <code>### </code>.</li>
     <li><b>Original:</b> muestra la traducción de la edición de trabajo y resalta lo que has cambiado.</li>
   </ul>
@@ -88,6 +97,7 @@
     <tr><td><kbd>Alt</kbd> + <kbd>↓</kbd> / <kbd>↑</kbd></td><td>bloque siguiente / anterior (dentro de la traducción)</td></tr>
     <tr><td><kbd>Ctrl</kbd> + <kbd>S</kbd></td><td>guardar ya</td></tr>
     <tr><td><kbd>Alt</kbd> + <kbd>M</kbd></td><td>insertar marca musical <code>{♪ }</code></td></tr>
+    <tr><td><kbd>Alt</kbd> + <kbd>N</kbd></td><td>nota al pie en la palabra seleccionada <code>^[ ]</code></td></tr>
     <tr><td><kbd>i</kbd> · <kbd>l</kbd></td><td>interlineal · modo lectura (fuera de un campo de texto)</td></tr>
     <tr><td><kbd>Esc</kbd></td><td>cerrar el panel</td></tr>
   </table>

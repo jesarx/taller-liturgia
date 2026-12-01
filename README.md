@@ -9,7 +9,7 @@ Sitio para traducir PGM IV.475–834 (la Liturgia de Mithra) y PGM XIII (la Kosm
 - un campo para escribir **tu decisión de traducción** para ese lema;
 - enlaces a Logeion, Perseus y Wiktionary.
 
-Lo que editas son archivos **Markdown**. No hay base de datos ni dependencias: el sitio es HTML, CSS y JavaScript, y para guardar basta un servidor en Go (`main.go`, unas 370 líneas, sólo biblioteca estándar) que se compila en un único binario estático.
+Lo que editas son archivos **Markdown**. No hay base de datos ni dependencias: el sitio es HTML, CSS y JavaScript, y para guardar basta un servidor en Go (`main.go`, unas 420 líneas, sólo biblioteca estándar) que se compila en un único binario estático.
 
 ---
 
@@ -28,7 +28,7 @@ go build -o taller . && ./taller             # sirve la carpeta actual
 go test ./...                                # pruebas del servidor
 ```
 
-Lo que escribas se guarda en los `.md` de la carpeta, con escritura atómica (temporal + renombrar). Si la carpeta es un repo de git, el servidor hace commit de lo que editaste cada 5 minutos y al cerrarlo (Ctrl+C o `systemctl stop`). Sólo puede escribir en `traduccion/`, `capa-sonora/`, `lexico.md` y `glosario-propio.md`; nunca sirve `.git`, `.bin`, ni `deploy.conf`.
+Lo que escribas se guarda en los `.md` de la carpeta, con escritura atómica (temporal + renombrar). Si editas a la vez desde dos pestañas o dos dispositivos, no se pisan: el servidor detecta que el archivo cambió desde que lo abriste y el sitio combina los cambios bloque por bloque (si los dos tocaron el mismo bloque, se queda el que está guardando y te avisa). Si la carpeta es un repo de git, el servidor hace commit de lo que editaste cada 5 minutos y al cerrarlo (Ctrl+C o `systemctl stop`). Sólo puede escribir en `traduccion/`, `capa-sonora/`, `lexico.md` y `glosario-propio.md`; nunca sirve `.git`, `.bin`, ni `deploy.conf`.
 
 Opciones: `-port` (o `PORT`, 8017), `-host` (o `HOST`, 127.0.0.1), `-dir`, `-commit` (o `COMMIT_CADA`, segundos; 0 = sin commits). Por entorno: `USUARIO` (taller) y `PASSWORD` (si existe, el sitio pide usuario y contraseña); `LOG=1` registra cada petición.
 
@@ -66,12 +66,15 @@ y lo contemple todo desde lo alto.
 ### II. Primera oración (485–537)
 
 «Génesis primera de mi génesis, AEĒIOYŌ;{♪ las siete vocales, una sola respiración}
+
+Esta es la invocación^[λόγος: aquí «fórmula», no «palabra».] de la fórmula:
 ```
 
 - `## 485` es la línea del papiro donde empieza el bloque. **No cambies los números**: son lo que une el griego con el español.
 - `· en curso` o `· revisado` tras el número es el estado del bloque. Lo pone el botón ○ / ◐ / ●.
 - `### …` marca un título de sección.
 - `{♪ …}` es una **marca musical** en el punto exacto del texto. El botón ♪ o <kbd>Alt</kbd>+<kbd>M</kbd> la insertan.
+- `palabra^[nota]` es una **nota al pie** anclada a esa palabra; `{varias palabras}^[nota]` la ancla a toda la frase (las llaves no se imprimen). Es la sintaxis de notas en línea de Pandoc. La nota admite `*cursiva*`, `**negrita**` y `[corchetes]`. El botón **nota¹** o <kbd>Alt</kbd>+<kbd>N</kbd> la insertan en la palabra seleccionada.
 - Las palabras **transliteradas en MAYÚSCULAS** (ANOCH, PPP SSS…) se reconocen como voces mágicas.
 
 ### Formato de la capa sonora
@@ -89,12 +92,13 @@ Los tipos son VM (voz mágica), VOC (serie vocálica), SON (sonido), RESP (respi
 
 - **Interlineal** (<kbd>i</kbd>): pone la glosa debajo de cada palabra griega.
 - **Lectura** (<kbd>l</kbd>): muestra la traducción como texto corrido, con las voces mágicas y las marcas musicales resaltadas.
+- **Notas al pie**: selecciona una palabra o una frase de tu traducción y pulsa **nota¹** (o <kbd>Alt</kbd>+<kbd>N</kbd>); el cursor queda dentro de la nota para que escribas por qué traduces así. En el editor la palabra anclada queda subrayada y la nota se ve en otro color; debajo del bloque aparece la lista de sus notas (clic en una para editarla). En **Lectura** se ven como en el libro: número volado, la palabra subrayada y las notas al pie del bloque. *⋯ → Ver todas mis notas al pie* las reúne y lleva a cada una.
 - **Original**: compara tu versión de un bloque con la de la edición de trabajo, con los cambios resaltados, y permite volver a ella.
-- **Notas**: las 156 notas filológicas de la edición, cada una junto a su bloque. *⋯ → Abrir todas las notas* las despliega todas a la vez.
+- **Notas de la edición**: las 156 notas filológicas de la edición, cada una junto a su bloque. *⋯ → Abrir todas las notas de la edición* las despliega todas a la vez.
 - **Léxico**: busca en todas las entradas y en tu glosario propio, con el número de apariciones de cada lema.
 - **Búsqueda** (<kbd>/</kbd>): busca en el griego y en el español, sin importar acentos ni mayúsculas. <kbd>Enter</kbd> salta a la siguiente coincidencia.
 - **Ir a línea**: escribe el número de una línea del papiro, por ejemplo 612.
-- **Enlace a un bloque**: haz clic en el número del bloque y se copia un enlace del tipo `#612`.
+- **Enlace a un bloque**: haz clic en el número del bloque y se copia un enlace del tipo `#liturgia-612` (o `#kosmopoiia-150`), que abre el texto correcto.
 - **Progreso**: la barra superior muestra cuántos bloques están revisados.
 - **Tema** claro, sepia u oscuro, y tamaño de letra, en el menú ⋯.
 
@@ -106,12 +110,15 @@ Botón **Exportar**. Puedes exportar sólo el texto actual o los dos juntos.
 
 | Formato | Para qué sirve |
 |---|---|
-| **Edición enfrentada (HTML / PDF)** | Tabla imprimible en horizontal: línea · griego · español · capa sonora al margen. Se abre lista para «Guardar como PDF». |
-| **Markdown bilingüe** | Griego, español y capa sonora por bloque, con las marcas ♪. |
-| **JSON estructurado** | Para maquetar o para programar la partitura. Cada bloque trae `griego`, `espanol`, `voces_magicas`, `marcas_musicales` y `capa_sonora` (tipo, línea, descripción). |
-| **TSV** | Una fila por bloque, para la combinación de datos de InDesign o Scribus, o para una hoja de cálculo. |
-| **Sólo el español** | Texto de lectura. |
+| **Documento Word (.docx)** | Texto de lectura en español con **notas al pie de página** de verdad (las numera Word). Títulos con estilos *Título 1/2*; las voces mágicas y las marcas ♪ con los estilos de carácter «Voz mágica» y «Marca musical», para cambiarlas o buscarlas todas de una vez. Se abre también en LibreOffice y se importa en InDesign. |
+| **Edición enfrentada (HTML / PDF)** | Tabla imprimible en horizontal: línea · griego · español · capa sonora al margen. Las notas al pie van al pie de cada fila (una fila nunca se parte entre páginas). Se abre lista para «Guardar como PDF». |
+| **Markdown bilingüe** | Griego, español y capa sonora por bloque, con las marcas ♪ y las notas `[^n]` con su texto debajo del bloque. |
+| **JSON estructurado** | Para maquetar o para programar la partitura. Cada bloque trae `griego`, `espanol` (con las llamadas `[^n]`), `notas_al_pie` (número, ancla y nota), `voces_magicas`, `marcas_musicales` y `capa_sonora` (tipo, línea, descripción). |
+| **TSV** | Una fila por bloque, para la combinación de datos de InDesign o Scribus, o para una hoja de cálculo. La última columna es `notas_al_pie`. |
+| **Sólo el español** | Texto de lectura corrido (los bloques del papiro se unen sin cortar las frases), con notas de Pandoc `[^n]`: `pandoc liturgia-espanol.md -o libro.docx` (o `-o libro.pdf`) las pone al pie de página. |
 | **Respaldo .zip** | Todos los `.md` editables. |
+
+Las notas al pie se numeran seguidas en toda la exportación (si exportas los dos textos, la numeración continúa del primero al segundo).
 
 Lo musical queda marcado en todas las exportaciones de tres maneras: las voces mágicas detectadas, tus marcas `{♪ …}` y la capa sonora. Así, en la edición gráfica puedes sustituir cada marca por su fragmento de partitura.
 
