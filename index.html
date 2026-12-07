@@ -23,6 +23,7 @@
       <button id="bInterlineal" class="conmutador" title="Glosa debajo de cada palabra griega (i)">Interlineal</button>
       <button id="bLectura" class="conmutador" title="Ver la traducción como texto de lectura (l)">Lectura</button>
       <button id="bLexico" title="Léxico comentado y glosario propio">Léxico</button>
+      <button id="bEstudiar" title="Repasar vocabulario y practicar el análisis">Estudiar</button>
       <button id="bExportar" title="Exportar la traducción">Exportar</button>
       <button id="bMenu" title="Más opciones">⋯</button>
     </div>
@@ -80,6 +81,8 @@
   <div id="listaNotasPie"></div>
 </dialog>
 
+<dialog id="dlgEstudio" class="ancho"></dialog>
+
 <dialog id="dlgAyuda" class="ancho">
   <h2>Cómo usar el taller</h2>
   <ul>
@@ -91,6 +94,13 @@
     <li><b>Títulos de sección:</b> una línea que empieza con <code>### </code>.</li>
     <li><b>Original:</b> muestra la traducción de la edición de trabajo y resalta lo que has cambiado.</li>
   </ul>
+  <h3>Aprender griego</h3>
+  <ul>
+    <li><b>En el panel de cada palabra:</b> <i>Pronunciación</i> (sílabas, acento, transliteración y cómo sonaba en la pronunciación erasmiana, en la koiné de la época de los papiros y en griego moderno; ▶ la lee con la voz griega de tu sistema), <i>Análisis explicado</i> (qué significa cada rasgo —aoristo, voz media, genitivo…— y cómo se reconoce en la forma), <i>Paradigma modelo</i> (la tabla del modelo con esta forma marcada) y <i>Formas en los textos</i> (todas las formas de ese lema que aparecen en los papiros).</li>
+    <li><b>Modo estudio:</b> en el panel de la palabra, marca «modo estudio» y el análisis, la glosa y las traducciones se ocultan hasta que pulses «Mostrar el análisis». Analiza tú primero.</li>
+    <li><b>☆ a mi vocabulario</b> añade el lema a <code>vocabulario.md</code>, con la palabra en su contexto.</li>
+    <li><b>Estudiar</b> (arriba): repaso espaciado de tu vocabulario (el número indica cuántas tocan hoy), ejercicios de análisis con palabras reales de los textos y la lista de tu vocabulario con las palabras más frecuentes que aún no tienes.</li>
+  </ul>
   <h3>Atajos</h3>
   <table class="atajos">
     <tr><td><kbd>/</kbd></td><td>buscar</td></tr>
@@ -100,11 +110,15 @@
     <tr><td><kbd>Alt</kbd> + <kbd>N</kbd></td><td>nota al pie en la palabra seleccionada <code>^[ ]</code></td></tr>
     <tr><td><kbd>i</kbd> · <kbd>l</kbd></td><td>interlineal · modo lectura (fuera de un campo de texto)</td></tr>
     <tr><td><kbd>Esc</kbd></td><td>cerrar el panel</td></tr>
+    <tr><td><kbd>espacio</kbd> · <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd></td><td>repaso: mostrar la respuesta · otra vez / difícil / la sabía</td></tr>
+    <tr><td><kbd>Enter</kbd></td><td>ejercicios: comprobar · siguiente</td></tr>
   </table>
   <form method="dialog"><button>Cerrar</button></form>
 </dialog>
 
 <div id="aviso" class="aviso" hidden></div>
+<script src="griego.js"></script>
+<script src="aprender.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

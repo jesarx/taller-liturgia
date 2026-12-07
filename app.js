@@ -9,6 +9,7 @@ const ARCH = {
   orig: id => `original/${id}.md`,
   lexico: 'lexico.md',
   glosario: 'glosario-propio.md',
+  vocab: 'vocabulario.md',
 };
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -292,6 +293,7 @@ function docDe(ruta) {
   }
   if (ruta === ARCH.lexico) return { parse: r => parseEntradas(r), ser: serEntradas, get: () => E.lexico, set: d => { E.lexico = d; E.aliasLex = null; }, tipo: 'lexico' };
   if (ruta === ARCH.glosario) return { parse: r => parseEntradas(r, true), ser: serEntradas, get: () => E.glosario, set: d => { E.glosario = d; }, tipo: 'glosario' };
+  if (ruta === ARCH.vocab) return { parse: r => parseEntradas(r, true), ser: serEntradas, get: () => E.vocab, set: d => { E.vocab = d; }, tipo: 'vocab' };
   return null;
 }
 // combinación a tres bandas: base (lo que leímos), mio (lo de esta pestaña), otro (lo que hay ahora en el servidor)
@@ -314,7 +316,7 @@ function fusionar(base, mio, otro, numerico) {
 
 // ------------------------------------------------------------ estado
 const E = {
-  textos: [], analisis: {}, trad: {}, capa: {}, orig: {}, lexico: null, glosario: null,
+  textos: [], analisis: {}, trad: {}, capa: {}, orig: {}, lexico: null, glosario: null, vocab: null,
   actual: prefs.texto || 'liturgia', sel: null, indiceLema: new Map(), indiceForma: new Map(),
 };
 const texto = id => E.textos.find(t => t.id === (id || E.actual));
@@ -332,8 +334,12 @@ async function cargar() {
   let g = await Almacen.leer(ARCH.glosario);
   if (!g.trim() || g.trim().startsWith('<')) g = '# Glosario propio\n\n<!-- Tus decisiones de traducción por lema: «## lema» y debajo el texto. -->\n';
   E.glosario = parseEntradas(g, true);
+  let v = await Almacen.leer(ARCH.vocab);
+  if (!v.trim() || v.trim().startsWith('<')) v = '# Mi vocabulario\n\n<!-- Palabras que estoy aprendiendo. Las escribe el botón «☆ a mi vocabulario» y el repaso de «Estudiar»:\n     caja (1–6) y fecha del próximo repaso, forma y lugar del ejemplo. Debajo de esas líneas puedes escribir tus notas. -->\n';
+  E.vocab = parseEntradas(v, true);
   indexar();
   montarControles();
+  Aprender.iniciar();
   pintarTexto();
   irAHash();
   window.addEventListener('hashchange', irAHash);
@@ -577,11 +583,13 @@ function diferencias(a, b) {     // diff por palabras (LCS), con marcas que text
   return out;
 }
 // ------------------------------------------------------------ inspector
+// Lo que revela el análisis (lema, glosa, léxico, traducciones) va en .rv: en «modo estudio» se oculta hasta pedirlo.
 function inspeccionar(span) {
   $$('.w.sel').forEach(x => x.classList.remove('sel'));
   span.classList.add('sel');
   const t = texto(), filas = E.analisis[t.id] || [];
-  let f = span.dataset.w !== undefined ? filas[+span.dataset.w] : null, prestado = false;
+  const w = span.dataset.w !== undefined ? +span.dataset.w : null;
+  let f = w !== null ? filas[w] : null, prestado = false;
   if (!f) {
     const k = normG(span.dataset.f || span.textContent), r = E.indiceForma.get(k);
     if (r) { f = E.analisis[r.t][r.w]; prestado = true; }
@@ -589,48 +597,64 @@ function inspeccionar(span) {
   const forma = span.textContent.replace(/[.,·;:’‘«»()\[\]]/g, '');
   const n = +span.closest('.bloque').dataset.n;
   let h = `<h2 lang="grc">${esc(forma)}</h2><div class="tenue">${esc(t.titulo)}, bloque ${n}</div>`;
+  const vm = f && /vox magica/.test(f.an);
+  if (!vm) h += Aprender.barra(f, forma, { t: t.id, n, w });
   if (!f) {
     h += `<p class="tenue">Esta palabra no tiene análisis palabra por palabra.</p>`;
+    h += Aprender.seccion(null, forma);
     const lx = buscarLexicoPorForma(forma);
     if (lx) h += entradaLexicoHtml(lx);
     h += enlacesHtml(forma, forma);
   } else {
-    const vm = /vox magica/.test(f.an);
-    h += `<p class="lema" lang="grc"><b>${esc(f.lemma)}</b></p><p class="analisis">${esc(f.an)}</p><p class="glosa">${esc(f.gl)}</p>`;
-    if (prestado) h += `<p class="tenue"><small>Análisis tomado de otra aparición de la misma forma.</small></p>`;
+    let rv = `<p class="lema" lang="grc"><b>${esc(f.lemma)}</b></p><p class="analisis">${esc(f.an)}</p><p class="glosa">${esc(f.gl)}</p>`;
+    if (prestado) rv += `<p class="tenue"><small>Análisis tomado de otra aparición de la misma forma.</small></p>`;
     if (vm) {
       const s = f.form.replace(/[«»‘’\[\]<>.]/g, '');
-      h += `<p><span class="chip">${normG(s).length} letras</span><span class="chip">≈ ${silabas(s)} sílabas</span></p>`;
+      rv += `<p><span class="chip">${normG(s).length} letras</span><span class="chip">≈ ${silabas(s)} sílabas</span></p>`;
     }
+    h += `<div class="rv">${rv}</div>`;
     const lx = lexDe(f.lemma);
-    if (lx) h += entradaLexicoHtml(lx);
+    if (!vm) h += Aprender.seccion(f, forma, lx ? lx.head : '');
+    let rv2 = lx ? entradaLexicoHtml(lx) : '';
     const g = E.glosario.e[f.lemma];
-    h += `<h3>Mi decisión para ${esc(f.lemma)}</h3>
+    rv2 += `<h3>Mi decisión para ${esc(f.lemma)}</h3>
       <textarea id="decision" placeholder="Cómo lo traduces y por qué (se guarda en glosario-propio.md)">${esc(g ? g.cuerpo : '')}</textarea>`;
     const ap = E.indiceLema.get(f.lemma) || [];
-    h += `<h3>Apariciones de ${esc(f.lemma)} · ${ap.length}</h3><ul class="conc">` + ap.slice(0, 200).map(a => {
+    rv2 += `<h3>Apariciones de ${esc(f.lemma)} · ${ap.length}</h3><ul class="conc">` + ap.slice(0, 200).map(a => {
       const tx = E.trad[a.t].b[a.n]; const tt = texto(a.t);
       return `<li data-t="${a.t}" data-n="${a.n}" data-w="${a.w}"><span class="l">${tt.id === 'kosmopoiia' ? 'XIII.' : ''}${a.n}</span><span><span lang="grc">${esc(a.tok)}</span> <span class="es">${esc(quitarNotas(tx ? tx.texto : '').replace(/^### .*$/gm, '').trim().slice(0, 90))}…</span></span></li>`;
     }).join('') + '</ul>';
-    h += enlacesHtml(f.lemma, forma);
+    h += `<div class="rv">${rv2}</div>` + enlacesHtml(f.lemma, forma);
   }
-  $('#inspectorCuerpo').innerHTML = h;
+  const cuerpo = $('#inspectorCuerpo');
+  cuerpo.innerHTML = h; cuerpo.scrollTop = 0; $('#inspector').scrollTop = 0;
   $('#inspector').hidden = false; document.body.classList.add('conInspector');
+  Aprender.montar(cuerpo);
   const d = $('#decision');
   if (d) d.oninput = () => guardarDecision(f.lemma, d.value);
-  $$('#inspector .conc li').forEach(li => li.onclick = () => {
-    if (li.dataset.t !== E.actual) { E.actual = li.dataset.t; $('#selTexto').value = E.actual; pintarTexto(); }
-    irA(+li.dataset.n);
-    const w = $(`#b${li.dataset.n} .w[data-w="${li.dataset.w}"]`); if (w) { $$('.w.sel').forEach(x => x.classList.remove('sel')); w.classList.add('sel'); }
-  });
+  $$('#inspector .conc li').forEach(li => li.onclick = () => irAPalabra(li.dataset.t, +li.dataset.n, +li.dataset.w, false));
   const ed = $('#editarLexico');
   if (ed) ed.onclick = () => editarEntradaLexico(ed.dataset.k);
+}
+// va a una palabra concreta (texto, bloque, índice de palabra); la selecciona y, si se pide, la inspecciona
+function irAPalabra(tid, n, w, inspeccionarla) {
+  if (tid !== E.actual) { E.actual = tid; $('#selTexto').value = tid; pintarTexto(); }
+  irA(n);
+  const span = $(`#b${n} .w[data-w="${w}"]`);
+  if (!span) return;
+  if (inspeccionarla) inspeccionar(span);
+  else { $$('.w.sel').forEach(x => x.classList.remove('sel')); span.classList.add('sel'); }
 }
 function lexDe(lema) {          // entrada del léxico para un lema (acepta variantes y entradas múltiples)
   if (E.lexico.e[lema]) return E.lexico.e[lema];
   if (!E.aliasLex) {
     E.aliasLex = new Map();
-    for (const k of E.lexico.orden) for (const w of (E.lexico.e[k].head.match(/[\u0370-\u03ff\u1f00-\u1fff]+/g) || [])) if (!E.aliasLex.has(normG(w))) E.aliasLex.set(normG(w), k);
+    // cada forma griega del encabezado es un alias («ἀήρ, ἀέρος, ὁ» → ἀήρ, ἀέρος), salvo el artículo que indica el género
+    const ART = new Set(['ο', 'η', 'το', 'οι', 'αι', 'τα', 'του', 'τησ']);
+    for (const k of E.lexico.orden) for (const w of (E.lexico.e[k].head.match(/[\u0370-\u03ff\u1f00-\u1fff]+/g) || [])) {
+      const nw = normG(w);
+      if (nw && (!ART.has(nw) || nw === normG(k)) && !E.aliasLex.has(nw)) E.aliasLex.set(nw, k);
+    }
   }
   for (const w of (lema.match(/[\u0370-\u03ff\u1f00-\u1fff]+/g) || [])) { const k = E.aliasLex.get(normG(w)); if (k) return E.lexico.e[k]; }
   return null;
@@ -728,6 +752,7 @@ function siguienteCoincidencia(d) {
 function teclas(e) {
   const enCampo = /INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName);
   if ((e.ctrlKey || e.metaKey) && e.key === 's') { e.preventDefault(); Almacen.todo(); return; }
+  if ($('#dlgEstudio').open) { Aprender.teclas(e); return; }
   if (e.key === 'Escape') { cerrarInspector(); return; }
   if (e.altKey && (e.key === 'ArrowDown' || e.key === 'ArrowUp')) {
     const s = document.activeElement?.closest?.('.bloque'); if (!s) return;
@@ -771,6 +796,7 @@ async function accionMenu(a) {
       // si había cambios sólo en el navegador, escribirlos ahora en la carpeta
       for (const t of E.textos) { Almacen.programar(ARCH.trad(t.id), () => serBloques(E.trad[t.id]), 10); Almacen.programar(ARCH.capa(t.id), () => serBloques(E.capa[t.id]), 10); }
       Almacen.programar(ARCH.glosario, () => serEntradas(E.glosario), 10);
+      Almacen.programar(ARCH.vocab, () => serEntradas(E.vocab), 10);
       avisar('Carpeta conectada: los cambios se escriben en los .md del repo.');
     }
   }
@@ -1054,7 +1080,7 @@ function zip(files) {
 function respaldoZip() {
   const f = [];
   for (const t of E.textos) { f.push([ARCH.trad(t.id), serBloques(E.trad[t.id])]); f.push([ARCH.capa(t.id), serBloques(E.capa[t.id])]); }
-  f.push([ARCH.lexico, serEntradas(E.lexico)], [ARCH.glosario, serEntradas(E.glosario)]);
+  f.push([ARCH.lexico, serEntradas(E.lexico)], [ARCH.glosario, serEntradas(E.glosario)], [ARCH.vocab, serEntradas(E.vocab)]);
   descargar('respaldo-taller-' + fecha() + '.zip', zip(f));
 }
 
