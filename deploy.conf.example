@@ -18,6 +18,9 @@ USUARIO="eduardo"
 # Cada cuántos segundos hace commit el servidor de tus ediciones en línea
 COMMIT_CADA=300
 
+# Cuánto tiempo queda abierta la conexión ssh después de desplegar (para no repetir la contraseña)
+MANTENER_CONEXION=15m
+
 # Nombre del servicio systemd y rama de git
 SERVICIO="taller-liturgia"
 RAMA="main"

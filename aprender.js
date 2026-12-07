@@ -12,13 +12,22 @@ const Aprender = (() => {
   const limpiaForma = s => String(s).replace(/[^\p{L}\p{M}’'᾿]/gu, '');
 
   // ================================================================ voz
-  function hablar(texto) {
+  // voces griegas: por idioma («el», «el-GR») o, en Linux (speech-dispatcher), a veces sólo por el nombre
+  const vocesGriegas = () => (window.speechSynthesis?.getVoices() || [])
+    .filter(v => /^el(\b|-|_)/i.test(v.lang) || /greek|ελλην/i.test(v.name))
+    .sort((a, b) => /espeak/i.test(a.name) - /espeak/i.test(b.name));   // eSpeak, la más robótica, al final
+  function hablar(texto, reintento) {
     const ss = window.speechSynthesis;
     if (!ss) return avisar('Este navegador no puede leer en voz alta.');
-    const voces = ss.getVoices().filter(v => /^el(\b|-|_)/i.test(v.lang));
-    if (!voces.length) return avisar('No hay una voz griega instalada en tu sistema. Puedes añadirla en la configuración de voz de Windows, macOS, Android o iOS («Griego»). Mientras, guíate por la transcripción.', 7000);
+    const voces = vocesGriegas();
+    if (!voces.length && !reintento && !ss.getVoices().length) {     // la lista de voces llega tarde en algunos navegadores
+      let hecho = false; const otraVez = () => { if (!hecho) { hecho = true; hablar(texto, true); } };
+      ss.addEventListener('voiceschanged', otraVez, { once: true });
+      return setTimeout(otraVez, 1200);
+    }
+    if (!voces.length) return avisar('No hay una voz griega disponible en el navegador. Windows, macOS, Android o iOS: añade «Griego» en la configuración de voz. Linux: instala speech-dispatcher y espeak-ng (en Chrome o Chromium, ábrelo además con --enable-speech-dispatcher). Mientras, guíate por la transcripción.', 9000);
     const u = new SpeechSynthesisUtterance(texto);
-    u.voice = voces[0]; u.lang = voces[0].lang; u.rate = 0.75;
+    u.voice = voces[0]; u.lang = voces[0].lang || 'el-GR'; u.rate = 0.75;
     ss.cancel(); ss.speak(u);
   }
 
