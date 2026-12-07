@@ -110,7 +110,7 @@ Todas las palabras de los dos textos tienen análisis, también la versión B de
 
 El panel que se abre al hacer clic en una palabra griega tiene, además del análisis, secciones para estudiar:
 
-- **Pronunciación**: la palabra dividida en sílabas con la tónica marcada, el tipo de acento (oxítona, paroxítona, properispómena…) y por qué, la transliteración, y la transcripción fonética (AFI) en tres sistemas: **erasmiana** (la de las gramáticas escolares), **koiné de los siglos III–IV d. C.** (la época de estos papiros: ya con itacismo, sin cantidad vocálica y con β, γ, δ, φ, θ, χ fricativas) y **griego moderno**. El botón ▶ la lee con la voz griega del sistema (si está instalada). Explica también lo que tenga de particular: espíritus, iota suscrita, diéresis, γγ = [ŋg], segundo acento por enclítica…
+- **Pronunciación**: la palabra dividida en sílabas con la tónica marcada, el tipo de acento (oxítona, paroxítona, properispómena…) y por qué, la transliteración, y la transcripción fonética (AFI) en tres sistemas: **erasmiana** (la de las gramáticas escolares), **koiné de los siglos III–IV d. C.** (la época de estos papiros: ya con itacismo, sin cantidad vocálica y con β, γ, δ, φ, θ, χ fricativas) y **griego moderno**. El botón ▶ la lee con la voz griega del sistema (si está instalada; en Linux, con `speech-dispatcher` y `espeak-ng`, ver abajo). Explica también lo que tenga de particular: espíritus, iota suscrita, diéresis, γγ = [ŋg], segundo acento por enclítica…
 - **Análisis explicado**: cada rasgo (aoristo, subjuntivo, voz media, genitivo…) con su nombre completo; clic en ⓘ para una explicación breve de qué es y para qué se usa. Las notas del análisis (*pap.*, *crasis*, *sin aumento*, *genitivo absoluto*…) también se explican. En **Cómo se reconoce** dice qué marcas de la forma delatan el análisis: aumento, -σα- del aoristo, -θη- del pasivo, reduplicación, -ντ- del participio, la terminación de caso, etc.
 - **Paradigma modelo**: la tabla del modelo que sigue la palabra (λύω, εἰμί, verbos contractos y en -μι; las declinaciones de λόγος, ὁδός, δῶρον, χώρα, δόξα, τιμή, νεανίας, πολίτης, φύλαξ, σῶμα, πόλις, γένος, βασιλεύς, πατήρ; el artículo, los pronombres y los adjetivos; los participios) con la celda de esta forma marcada y las terminaciones en negrita.
 - **Formas en los textos**: todas las formas de ese lema en los dos papiros, con su análisis y cuántas veces aparece cada una; clic para ir a ella. Debajo, su **frecuencia** (y si está entre las 60 más usadas, para aprenderla de memoria).
@@ -122,6 +122,15 @@ El botón **Estudiar** (arriba; el número dice cuántas palabras tocan hoy) abr
 - **Repasar vocabulario**: tarjetas con repaso espaciado (sistema Leitner de 6 cajas: 1, 2, 4, 8, 16 y 32 días). Ves el lema y la frase del papiro donde lo encontraste; <kbd>espacio</kbd> muestra el significado, la forma, la pronunciación y tu traducción del bloque; califica con <kbd>1</kbd> otra vez, <kbd>2</kbd> difícil o <kbd>3</kbd> la sabía.
 - **Practicar el análisis**: una palabra real de los textos, en su contexto, y tú eliges tiempo, modo, voz, persona, caso, género y número (y, si quieres, escribes el lema). Puedes practicar sólo verbos conjugados, participios, infinitivos, sustantivos y adjetivos, artículos y pronombres, o de todo; en uno de los textos o en los dos. Al comprobar te corrige campo por campo, te da la explicación y lleva la cuenta de tus aciertos por rasgo, para que veas dónde fallas más.
 - **Mi vocabulario**: la lista, con su caja y la fecha del próximo repaso, y las palabras más frecuentes de los textos que aún no tienes, para añadirlas de una vez.
+
+**Voz griega en Linux.** El navegador habla a través de `speech-dispatcher`; `espeak-ng` trae griego:
+
+```bash
+sudo pacman -S speech-dispatcher espeak-ng     # Arch (en Debian/Ubuntu: apt install speech-dispatcher espeak-ng)
+spd-say -l el "Καλημέρα"                        # prueba: debe oírse
+```
+
+Firefox lo usa directamente (reinícialo). Chrome y Chromium necesitan arrancar con `--enable-speech-dispatcher` (por ejemplo, en `~/.config/chromium-flags.conf` o `~/.config/chrome-flags.conf`). La voz de eSpeak es robótica pero útil para la acentuación y los sonidos; las voces de Windows, macOS, Android o iOS suenan más naturales.
 
 `vocabulario.md` es Markdown legible (`## lema` y debajo `- glosa:`, `- caja:`, `- repasar:`, `- forma:`, `- ejemplo:`); puedes escribir tus propias notas debajo de esas líneas y aparecerán en la tarjeta. La pronunciación, la morfología y los paradigmas los calcula `griego.js` en el navegador, sin conexión; la interfaz de estudio está en `aprender.js`.
 
@@ -182,6 +191,15 @@ Cómo viajan los cambios:
 - El binario se recompila en cada despliegue; como la compilación es reproducible, sólo se sube y se reinicia el servicio si cambiaste `main.go`.
 - Si además tienes un remoto `origin` (GitHub o Codeberg), también hace push ahí.
 - Si alguna vez un push falla porque editaste en línea en ese mismo instante, vuelve a ejecutarlo.
+
+**Sin escribir contraseñas.** Todo el despliegue va por **una sola conexión ssh**, que `deploy.sh` reutiliza para `ssh`, `scp` y `git`: la contraseña se pide una vez, y la conexión queda abierta 15 minutos (`MANTENER_CONEXION` en `deploy.conf`) por si vuelves a desplegar; `./deploy.sh salir` la cierra antes. Para no escribirla nunca, haz esto una sola vez:
+
+```bash
+./deploy.sh llave      # crea una llave ssh (si no tienes) y la instala en el VPS: ssh ya no pide contraseña
+./deploy.sh permisos   # regla de sudo que sólo permite iniciar, detener y reiniciar el servicio del taller
+```
+
+La contraseña no se guarda en ningún archivo: con `llave` entras con tu llave ssh (que puede tener su propia frase de paso, recordada por el agente ssh de tu sesión), y `permisos` instala `/etc/sudoers.d/taller-liturgia` (validado con `visudo`) para que el reinicio no pida sudo. Ninguna otra cosa con sudo cambia.
 
 ## 6. Regenerar los datos desde la edición
 
