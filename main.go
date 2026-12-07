@@ -53,7 +53,7 @@ const maxCuerpo = 5 << 20 // 5 MB por archivo
 // Lo único que se puede escribir desde el sitio.
 var (
 	carpetasEditables   = []string{"traduccion/", "capa-sonora/"}
-	archivosEditables   = []string{"lexico.md", "glosario-propio.md"}
+	archivosEditables   = []string{"lexico.md", "glosario-propio.md", "vocabulario.md"}
 	segmentosProhibidos = []string{"deploy.conf", "go.mod", "go.sum"}
 )
 

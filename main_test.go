@@ -40,7 +40,7 @@ func pedir(t *testing.T, s *httptest.Server, metodo, url, cuerpo string, auth bo
 }
 
 func TestEditable(t *testing.T) {
-	si := []string{"traduccion/liturgia.md", "capa-sonora/kosmopoiia.md", "lexico.md", "glosario-propio.md", "traduccion/sub/x.md"}
+	si := []string{"traduccion/liturgia.md", "capa-sonora/kosmopoiia.md", "lexico.md", "glosario-propio.md", "vocabulario.md", "traduccion/sub/x.md"}
 	no := []string{"", "index.html", "traduccion/x.txt", "../x.md", "traduccion/../lexico.md", "/lexico.md",
 		"traduccion/.x.md", "datos/x.md", "lexico.md.md", "traduccion/", "traduccion//x.md", "original/liturgia.md"}
 	for _, r := range si {

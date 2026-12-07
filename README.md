@@ -28,7 +28,7 @@ go build -o taller . && ./taller             # sirve la carpeta actual
 go test ./...                                # pruebas del servidor
 ```
 
-Lo que escribas se guarda en los `.md` de la carpeta, con escritura atómica (temporal + renombrar). Si editas a la vez desde dos pestañas o dos dispositivos, no se pisan: el servidor detecta que el archivo cambió desde que lo abriste y el sitio combina los cambios bloque por bloque (si los dos tocaron el mismo bloque, se queda el que está guardando y te avisa). Si la carpeta es un repo de git, el servidor hace commit de lo que editaste cada 5 minutos y al cerrarlo (Ctrl+C o `systemctl stop`). Sólo puede escribir en `traduccion/`, `capa-sonora/`, `lexico.md` y `glosario-propio.md`; nunca sirve `.git`, `.bin`, ni `deploy.conf`.
+Lo que escribas se guarda en los `.md` de la carpeta, con escritura atómica (temporal + renombrar). Si editas a la vez desde dos pestañas o dos dispositivos, no se pisan: el servidor detecta que el archivo cambió desde que lo abriste y el sitio combina los cambios bloque por bloque (si los dos tocaron el mismo bloque, se queda el que está guardando y te avisa). Si la carpeta es un repo de git, el servidor hace commit de lo que editaste cada 5 minutos y al cerrarlo (Ctrl+C o `systemctl stop`). Sólo puede escribir en `traduccion/`, `capa-sonora/`, `lexico.md`, `glosario-propio.md` y `vocabulario.md`; nunca sirve `.git`, `.bin`, ni `deploy.conf`.
 
 Opciones: `-port` (o `PORT`, 8017), `-host` (o `HOST`, 127.0.0.1), `-dir`, `-commit` (o `COMMIT_CADA`, segundos; 0 = sin commits). Por entorno: `USUARIO` (taller) y `PASSWORD` (si existe, el sitio pide usuario y contraseña); `LOG=1` registra cada petición.
 
@@ -46,12 +46,14 @@ El indicador de arriba a la derecha dice siempre dónde se está guardando.
 | `traduccion/liturgia.md`, `traduccion/kosmopoiia.md` | **Tu traducción**, un bloque por cada `## número` | Sí: desde el sitio o a mano |
 | `capa-sonora/*.md` | Acontecimientos sonoros de cada bloque | Sí |
 | `glosario-propio.md` | Tus decisiones de traducción por lema | Sí (desde el panel de la palabra) |
+| `vocabulario.md` | Tu vocabulario de estudio, con su repaso espaciado | Sí (☆ en el panel de la palabra y «Estudiar») |
 | `lexico.md` | Léxico comentado (207 entradas) | Sí (botón «Editar la entrada») |
 | `original/*.md` | La traducción tal como salió de la edición de trabajo, para comparar | No |
 | `datos/textos.json` | Griego por bloques, enlazado al análisis, y notas de la edición | No (se genera) |
 | `datos/analisis.json` | Análisis palabra por palabra | No (se genera) |
 | `tools/analisis_kosmopoiia_B.txt` | Análisis palabra por palabra de la versión B (XIII.472–566), que la edición no traía | Sí, y luego regenera `datos/` |
 | `index.html`, `app.js`, `estilo.css`, `fuentes/` | El sitio | Si quieres cambiarlo |
+| `griego.js`, `aprender.js` | Pronunciación, morfología y paradigmas; la sección «Aprender» y el diálogo «Estudiar» | Si quieres cambiarlo |
 | `main.go`, `main_test.go`, `go.mod` | El servidor: sirve el sitio y guarda los `.md` | — |
 | `deploy.sh`, `deploy.conf.example` | Despliegue al VPS | — |
 | `tools/extraer.py` | Regenera `datos/` desde el `.docx` (requiere `python-docx`) | Casi nunca |
@@ -103,6 +105,25 @@ Los tipos son VM (voz mágica), VOC (serie vocálica), SON (sonido), RESP (respi
 - **Tema** claro, sepia u oscuro, y tamaño de letra, en el menú ⋯.
 
 Todas las palabras de los dos textos tienen análisis, también la versión B de la Kosmopoiia (XIII.472–566), cuyo análisis está en `tools/analisis_kosmopoiia_B.txt` (una fila por palabra: `forma | lema; análisis | glosa`). Si corriges algo ahí, regenera los datos (§6).
+
+### Aprender griego con el texto
+
+El panel que se abre al hacer clic en una palabra griega tiene, además del análisis, secciones para estudiar:
+
+- **Pronunciación**: la palabra dividida en sílabas con la tónica marcada, el tipo de acento (oxítona, paroxítona, properispómena…) y por qué, la transliteración, y la transcripción fonética (AFI) en tres sistemas: **erasmiana** (la de las gramáticas escolares), **koiné de los siglos III–IV d. C.** (la época de estos papiros: ya con itacismo, sin cantidad vocálica y con β, γ, δ, φ, θ, χ fricativas) y **griego moderno**. El botón ▶ la lee con la voz griega del sistema (si está instalada). Explica también lo que tenga de particular: espíritus, iota suscrita, diéresis, γγ = [ŋg], segundo acento por enclítica…
+- **Análisis explicado**: cada rasgo (aoristo, subjuntivo, voz media, genitivo…) con su nombre completo; clic en ⓘ para una explicación breve de qué es y para qué se usa. Las notas del análisis (*pap.*, *crasis*, *sin aumento*, *genitivo absoluto*…) también se explican. En **Cómo se reconoce** dice qué marcas de la forma delatan el análisis: aumento, -σα- del aoristo, -θη- del pasivo, reduplicación, -ντ- del participio, la terminación de caso, etc.
+- **Paradigma modelo**: la tabla del modelo que sigue la palabra (λύω, εἰμί, verbos contractos y en -μι; las declinaciones de λόγος, ὁδός, δῶρον, χώρα, δόξα, τιμή, νεανίας, πολίτης, φύλαξ, σῶμα, πόλις, γένος, βασιλεύς, πατήρ; el artículo, los pronombres y los adjetivos; los participios) con la celda de esta forma marcada y las terminaciones en negrita.
+- **Formas en los textos**: todas las formas de ese lema en los dos papiros, con su análisis y cuántas veces aparece cada una; clic para ir a ella. Debajo, su **frecuencia** (y si está entre las 60 más usadas, para aprenderla de memoria).
+- **Modo estudio**: oculta el análisis, la glosa, el léxico y las traducciones hasta que pulses *Mostrar el análisis*. Lees la palabra, la analizas tú, y luego compruebas.
+- **☆ a mi vocabulario**: guarda el lema en `vocabulario.md` con la forma y el lugar donde lo encontraste.
+
+El botón **Estudiar** (arriba; el número dice cuántas palabras tocan hoy) abre:
+
+- **Repasar vocabulario**: tarjetas con repaso espaciado (sistema Leitner de 6 cajas: 1, 2, 4, 8, 16 y 32 días). Ves el lema y la frase del papiro donde lo encontraste; <kbd>espacio</kbd> muestra el significado, la forma, la pronunciación y tu traducción del bloque; califica con <kbd>1</kbd> otra vez, <kbd>2</kbd> difícil o <kbd>3</kbd> la sabía.
+- **Practicar el análisis**: una palabra real de los textos, en su contexto, y tú eliges tiempo, modo, voz, persona, caso, género y número (y, si quieres, escribes el lema). Puedes practicar sólo verbos conjugados, participios, infinitivos, sustantivos y adjetivos, artículos y pronombres, o de todo; en uno de los textos o en los dos. Al comprobar te corrige campo por campo, te da la explicación y lleva la cuenta de tus aciertos por rasgo, para que veas dónde fallas más.
+- **Mi vocabulario**: la lista, con su caja y la fecha del próximo repaso, y las palabras más frecuentes de los textos que aún no tienes, para añadirlas de una vez.
+
+`vocabulario.md` es Markdown legible (`## lema` y debajo `- glosa:`, `- caja:`, `- repasar:`, `- forma:`, `- ejemplo:`); puedes escribir tus propias notas debajo de esas líneas y aparecerán en la tarjeta. La pronunciación, la morfología y los paradigmas los calcula `griego.js` en el navegador, sin conexión; la interfaz de estudio está en `aprender.js`.
 
 ## 4. Exportar
 

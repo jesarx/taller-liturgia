@@ -59,7 +59,7 @@ subir_binario() {   # sube el binario si cambió; deja BIN_CAMBIO=1 en ese caso
   fi
 }
 commit_remoto() {   # deja limpio el árbol del VPS (commit de ediciones en línea pendientes)
-  rssh "cd '$DIR' && git add -A traduccion capa-sonora lexico.md glosario-propio.md 2>/dev/null; \
+  rssh "cd '$DIR' && git add -A traduccion capa-sonora lexico.md glosario-propio.md vocabulario.md 2>/dev/null; \
         git diff --cached --quiet || git commit -qm 'Ediciones en línea (antes de sincronizar)'; true"
 }
 asegurar_limpio() {
