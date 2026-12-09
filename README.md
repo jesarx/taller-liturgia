@@ -51,15 +51,16 @@ El indicador de arriba a la derecha dice siempre dónde se está guardando.
 | `original/*.md` | La traducción tal como salió de la edición de trabajo, para comparar | No |
 | `datos/textos.json` | Griego por bloques, enlazado al análisis, y notas de la edición | No (se genera) |
 | `datos/analisis.json` | Análisis palabra por palabra | No (se genera) |
-| `datos/usos.json` | Historia de cada palabra del léxico en el griego antiguo (de Homero a Plotino), sacada del corpus GLAUx | No (se genera con `tools/usos.py`) |
+| `datos/usos.json.gz` | Historia de cada palabra de los textos en el griego antiguo (de Homero a Plotino), sacada del corpus GLAUx; comprimido | No (se genera con `tools/usos.py`) |
 | `tools/analisis_kosmopoiia_B.txt` | Análisis palabra por palabra de la versión B (XIII.472–566), que la edición no traía | Sí, y luego regenera `datos/` |
 | `index.html`, `app.js`, `estilo.css`, `fuentes/` | El sitio | Si quieres cambiarlo |
 | `griego.js`, `aprender.js` | Pronunciación, morfología y paradigmas; la sección «Aprender» y el diálogo «Estudiar» | Si quieres cambiarlo |
 | `historia.js` | La «Historia de la palabra» (tabla por etapas y pasajes) | Si quieres cambiarlo |
 | `main.go`, `main_test.go`, `go.mod` | El servidor: sirve el sitio y guarda los `.md` | — |
+| `usos.go`, `usos_test.go` | El servidor: entrega la historia de cada palabra (`api/usos`) | — |
 | `deploy.sh`, `deploy.conf.example` | Despliegue al VPS | — |
 | `tools/extraer.py` | Regenera `datos/` desde el `.docx` (requiere `python-docx`) | Casi nunca |
-| `tools/usos.py` | Regenera `datos/usos.json` desde el corpus GLAUx | Cuando añadas entradas al léxico |
+| `tools/usos.py` | Regenera `datos/usos.json.gz` desde el corpus GLAUx | Cuando añadas entradas al léxico o cambies lemas del análisis |
 
 ### Formato de la traducción
 
@@ -139,7 +140,7 @@ Firefox lo usa directamente (reinícialo). Chrome y Chromium necesitan arrancar 
 
 ### Historia de la palabra: de Homero a Plotino
 
-Cada entrada del léxico (en el panel de la palabra y en el diálogo **Léxico**) trae la historia de esa palabra en el griego antiguo, en nueve etapas:
+Cada palabra de los dos textos (unos 820 lemas: las 207 entradas del léxico y todos los lemas del análisis, salvo las voces mágicas) trae, en el panel de la palabra y en el diálogo **Léxico**, su historia en el griego antiguo, en nueve etapas:
 
 | Etapa | Qué entra |
 |---|---|
@@ -153,11 +154,13 @@ Cada entrada del léxico (en el panel de la palabra y en el diálogo **Léxico**
 | Filosofía y religión imperiales | Plutarco (sus tratados filosóficos), Epicteto, Marco Aurelio, Sexto Empírico, *Corpus Hermeticum*, Oráculos caldeos, Plotino, Porfirio, Jámblico |
 | Otra prosa y poesía imperial | Historiadores (y las *Vidas* de Plutarco), médicos (Galeno), novelistas, Luciano, Dión de Prusa, astrólogos… |
 
-Para cada etapa: cuántas veces aparece, la frecuencia por cada 10 000 palabras (la barra, para poder comparar corpus de tamaños muy distintos: el Nuevo Testamento tiene unas 140 000 palabras y la prosa imperial más de 7 millones), los autores que más la usan y pasajes de ejemplo en griego con la palabra resaltada. Para la Septuaginta y el Nuevo Testamento sale además la lista de citas (hasta 80). Arriba se indica la primera aparición en el corpus y, si el corpus registra la palabra con otro lema (νόος por νοῦς, φάος por φῶς), cuál.
+Para cada etapa: cuántas veces aparece, la frecuencia por cada 10 000 palabras (la barra, para poder comparar corpus de tamaños muy distintos: el Nuevo Testamento tiene unas 140 000 palabras y la prosa imperial más de 7 millones), los autores que más la usan y pasajes de ejemplo en griego con la palabra resaltada (hasta 14 por etapa: una muestra al azar, uno por autor, o por libro en la Biblia). Para la Septuaginta y el Nuevo Testamento sale además la lista de citas (hasta 400); las del Nuevo Testamento abren el pasaje en el texto griego de la SBL (SBLGNT) en Bible Gateway. Arriba se indica la primera aparición en el corpus y, si el corpus registra la palabra con otro lema (νόος por νοῦς, φάος por φῶς), cuál.
 
 En unas 45 palabras clave (Αἰών, πνεῦμα, ψυχή, νοῦς, λόγος, φῶς, ζωή, ἀθανασία, γένεσις, ἀνάγκη, κόσμος, μυστήριον, σιγή, ἔκστασις, ὄνομα, σύμβολον…), la entrada de `lexico.md` tiene además un párrafo **Historia de la palabra** que comenta las etapas (Homero, época clásica, Septuaginta, Nuevo Testamento, Filón y hermetismo, Plotino, cristianismo antiguo) con citas comprobadas en el corpus, y una **Bibliografía** específica. La bibliografía general (LSJ, DGE, Muraoka, BDAG, Lampe, ThWNT, Festugière, *Lexicon Plotinianum*…) está al principio del diálogo **Léxico**, en «Cómo leer la historia de la palabra».
 
-Los datos salen de [GLAUx](https://glaux.be) (*the GreekLanguage AUtomated eXtraction corpus*, A. Keersmaekers, KU Leuven): unos 20 millones de palabras del siglo VIII a. C. al IV d. C., lematizadas automáticamente. Por eso puede haber errores de lema (χράομαι, por ejemplo, incluye a veces χράω, «dar un oráculo»). Faltan además autores importantes para estos papiros: Proclo, Damascio y los propios PGM; 19 palabras del léxico que sólo existen en los papiros mágicos no aparecen. Para un trabajo de publicación, contrasta con el TLG. GLAUx se distribuye en general con licencia CC BY-SA 4.0, aunque algunos textos o anotaciones tienen una más restrictiva (por ejemplo, CC BY-NC); `datos/usos.json` sólo reproduce fragmentos breves, con su referencia y la fuente.
+Los datos salen de [GLAUx](https://glaux.be) (*the GreekLanguage AUtomated eXtraction corpus*, A. Keersmaekers, KU Leuven): unos 20 millones de palabras del siglo VIII a. C. al IV d. C., lematizadas automáticamente. Por eso puede haber errores de lema (χράομαι, por ejemplo, incluye a veces χράω, «dar un oráculo»). Además, GLAUx registra los adverbios en -ως bajo su adjetivo (εὐθέως bajo εὐθύς) y algunos verbos bajo otra forma (δεῖ bajo δέω, πορεύομαι bajo πορεύω); el panel lo indica. Faltan además autores importantes para estos papiros: Proclo, Damascio y los propios PGM; 57 palabras que sólo existen en los papiros mágicos no aparecen. Para un trabajo de publicación, contrasta con el TLG. GLAUx se distribuye en general con licencia CC BY-SA 4.0, aunque algunos textos o anotaciones tienen una más restrictiva (por ejemplo, CC BY-NC); `datos/usos.json.gz` sólo reproduce fragmentos breves, con su referencia y la fuente.
+
+La historia la sirve el servidor del taller palabra por palabra (`api/usos?l=lema`, unos 10 KB comprimidos por palabra), así que el navegador no descarga los 12 MB de datos; sólo se pide al abrir la sección. Necesita el servidor (no funciona abriendo `index.html` como sitio estático). Si regeneras `datos/usos.json.gz` en el VPS, el servidor lo relee solo, sin reiniciar.
 
 ## 4. Exportar
 
@@ -237,11 +240,11 @@ python3 tools/extraer.py tools/Liturgia-de-Mithra-traduccion.docx tools/sonido_k
 
 Esto regenera `datos/`, `original/` y `lexico.md` (este último sólo si no existe), y añade el análisis de `tools/analisis_kosmopoiia_B.txt`. **Nunca sobrescribe** `traduccion/` ni `capa-sonora/` si ya existen.
 
-**La historia de las palabras** (`datos/usos.json`) se regenera aparte, por ejemplo si añades entradas a `lexico.md`. Hace falta una copia del corpus GLAUx (unos 3,6 GB) y Python 3, sin otras dependencias:
+**La historia de las palabras** (`datos/usos.json.gz`) se regenera aparte, por ejemplo si añades entradas a `lexico.md` o corriges lemas del análisis. Hace falta una copia del corpus GLAUx (unos 3,6 GB) y Python 3, sin otras dependencias:
 
 ```bash
 git clone --depth 1 https://github.com/alekkeersmaekers/glaux.git ../glaux
 python3 tools/usos.py ../glaux
 ```
 
-Tarda un par de minutos. Toma los lemas de las cabeceras de `lexico.md` (todas las palabras griegas antes de la glosa) y busca el lema exacto en GLAUx; si no lo encuentra, lo busca sin acentos. Si una palabra sale con 0 apariciones porque el corpus la escribe de otro modo, añádela al diccionario `ALIAS` al principio del script. Los párrafos «Historia de la palabra» de `lexico.md` no se generan: son texto normal y se editan como el resto de la entrada.
+Tarda un minuto y medio. Toma los lemas de las cabeceras de `lexico.md` (todas las palabras griegas antes de la glosa) y los de `datos/analisis.json`, y busca el lema exacto en GLAUx; si no lo encuentra, lo busca sin acentos. Si una palabra sale con 0 apariciones porque el corpus la escribe de otro modo, añádela al diccionario `ALIAS` al principio del script. Los párrafos «Historia de la palabra» de `lexico.md` no se generan: son texto normal y se editan como el resto de la entrada.

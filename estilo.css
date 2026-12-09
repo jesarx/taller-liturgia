@@ -230,6 +230,8 @@ details.pasajes li{margin:.25em 0;line-height:1.45}
 details.pasajes .ref{display:inline-block;min-width:7em;color:var(--tenue);font-size:.75rem;font-variant-numeric:oldstyle-nums}
 details.pasajes mark{background:var(--marca);color:inherit;padding:0 .1em;border-radius:2px}
 .refs{font-size:.75rem;color:var(--tenue);line-height:1.5}
+.refs summary{cursor:pointer;color:var(--acento2)}
+.refs a,details.pasajes .ref a{color:inherit;text-decoration-color:var(--linea)}
 .conHistoria .historia{margin:.3em 0 .6em}
 .guiaHist{margin:.2em 0 .8em;padding:.4em .7em;border:1px solid var(--linea, #ccc);border-radius:6px;font-size:.92em}
 .guiaHist summary{cursor:pointer;font-weight:600}

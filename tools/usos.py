@@ -1,23 +1,25 @@
 #!/usr/bin/env python3
-"""Historia de cada palabra del léxico en el griego antiguo, a partir del corpus GLAUx.
+"""Historia de cada palabra de los textos en el griego antiguo, a partir del corpus GLAUx.
 
 GLAUx (Keersmaekers, KU Leuven) es un corpus lematizado automáticamente de unos 20 millones de
 palabras, de Homero al siglo IV d. C., con la Septuaginta, el Nuevo Testamento, Filón, el Corpus
 Hermeticum, los Oráculos caldeos, Plotino, Porfirio, Jámblico, Clemente y Orígenes, entre otros.
 https://github.com/alekkeersmaekers/glaux · https://glaux.be
 
-Para cada lema de lexico.md calcula cuántas veces aparece en cada etapa (y por cada 10 000 palabras),
-en qué autores, la primera atestiguación del corpus, y elige pasajes con su referencia exacta.
-Escribe datos/usos.json, que el sitio carga al abrir el léxico de una palabra.
+Para cada lema de lexico.md y cada lema del análisis de los dos textos (datos/analisis.json)
+calcula cuántas veces aparece en cada etapa (y por cada 10 000 palabras), en qué autores, la primera
+atestiguación del corpus, y elige pasajes con su referencia exacta (una muestra al azar, reproducible,
+por autor). Escribe datos/usos.json.gz, que el servidor (main.go) sirve palabra por palabra en
+/api/usos.
 
     git clone --depth 1 https://github.com/alekkeersmaekers/glaux ../glaux
-    python3 tools/usos.py ../glaux                # → datos/usos.json  (tarda unos minutos)
+    python3 tools/usos.py ../glaux                # → datos/usos.json.gz  (tarda unos minutos)
 """
-import html, json, re, sys, unicodedata, collections, pathlib
+import gzip, html, json, random, re, sys, unicodedata, collections, pathlib
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 GLAUX = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else RAIZ.parent / 'glaux')
-SALIDA = RAIZ / 'datos' / 'usos.json'
+SALIDA = RAIZ / 'datos' / 'usos.json.gz'
 
 # ------------------------------------------------------------------ etapas
 ETAPAS = [
@@ -116,11 +118,23 @@ def referencia(at, tid):
     if tid.startswith(('0031-', '0527-')) and r.count('.') == 1: r = r.replace('.', ':')
     return r
 
-# ------------------------------------------------------------------ lemas del léxico
+# ------------------------------------------------------------------ lemas del léxico y de los textos
 def nfc(s): return unicodedata.normalize('NFC', s)
 def llano(s): return ''.join(c for c in unicodedata.normalize('NFD', s.lower()) if not unicodedata.combining(c)).replace('ς', 'σ')
+def normG(s): return re.sub('[^α-ω]', '', llano(s))          # igual que normG() de app.js
 ARTICULOS = {'ὁ', 'ἡ', 'τό', 'οἱ', 'αἱ', 'τά'}
 GRIEGO = re.compile(r'[Ͱ-Ͽἀ-῿]+')
+SIN_LEMA = ('vox', 'voces', 'abreviatura', 'glosa', 'nombre divino')
+
+# GLAUx lematiza algunas palabras con otra forma (la no contracta, la ática…): se suman.
+ALIAS = {'νοῦς': ['νόος'], 'φῶς': ['φάος', 'φόως'], 'χράομαι': ['χράω'], 'ζωογόνος': ['ζῳογόνος'],
+         'ὡρονόμος': ['ὡρόνομος'], 'αἰετός': ['ἀετός'], 'κορκόδειλος': ['κροκόδειλος'], 'πνοή': ['πνόη'],
+         # GLAUx pone los adverbios en -ως bajo su adjetivo, y algunos verbos bajo la forma activa
+         'αὐτομάτως': ['αὐτόματος'], 'εὐθέως': ['εὐθύς'], 'εὐμενῶς': ['εὐμενής'], 'πρώτως': ['πρῶτος'], 'τελείως': ['τέλειος'],
+         'ἀκριβῶς': ['ἀκριβής'], 'ἀσφαλῶς': ['ἀσφαλής'], 'ἀπαραβάτως': ['ἀπαράβατος'], 'ἀκατασχέτως': ['ἀκατάσχετος'],
+         'κερατοειδῶς': ['κερατοειδής'], 'δεύτερον': ['δεύτερος'], 'δεῖ': ['δέω'], 'πορεύομαι': ['πορεύω'],
+         'κρέμαμαι': ['κρεμάννυμι'], 'χρυσοῦς': ['χρύσεος'], 'ἀμφότεροι': ['ἀμφότερος'], 'ἀσπάραγος': ['ἀσφάραγος'],
+         'ἐνδοξάζω': ['ἐνδοξάζομαι']}
 
 def lemas_lexico():
     out = collections.OrderedDict()
@@ -130,14 +144,52 @@ def lemas_lexico():
         clave = head.split(',')[0].split('(')[0].split()[0]
         cand = [w for w in GRIEGO.findall(head) if w not in ARTICULOS and not re.search(r'-\s*' + re.escape(w), head)]
         cand += ALIAS.get(clave, [])
-        out[clave] = {'head': head, 'cand': [nfc(w).lower() for w in dict.fromkeys(cand)]}
+        out[clave] = [nfc(w).lower() for w in dict.fromkeys(cand)]
     return out
 
-# GLAUx lematiza algunas palabras con otra forma (la no contracta, la ática…): se suman.
-ALIAS = {'νοῦς': ['νόος'], 'φῶς': ['φάος', 'φόως'], 'χράομαι': ['χράω'], 'ζωογόνος': ['ζῳογόνος'],
-         'ὡρονόμος': ['ὡρόνομος'], 'αἰετός': ['ἀετός'], 'κορκόδειλος': ['κροκόδειλος'], 'πνοή': ['πνόη']}
+def palabras_de_lema(l):
+    """Las palabras griegas que nombra un lema del análisis: «ὁράω (εἶδον)» → ὁράω; «ψυχόω / ἐμψυχόω» → las dos;
+    «ὁ, ἡ, τό» → ὁ; «ὁ δεῖνα» → δεῖνα; «numeral (τρίς)» → τρίς; las voces mágicas, nada."""
+    if l.lower().startswith(SIN_LEMA): return []
+    if l.startswith('numeral'): return GRIEGO.findall(l)[:1]
+    base = l.split('(')[0]
+    ws = GRIEGO.findall(base)
+    if not ws: return []
+    if ' / ' in base: return ws
+    if ',' in base: return ws[:1]
+    if len(ws) > 1 and ws[0] in ARTICULOS: return ws[1:2]
+    return ws[:1]
+
+def lemas():
+    """clave → candidatos (formas de lema de GLAUx) y alias (cualquier forma que el sitio pueda preguntar → clave)."""
+    grupos = lemas_lexico()
+    alias = {}
+    for k, cand in grupos.items():
+        alias[k] = k
+        for c in cand: alias.setdefault(c, k)
+    a = json.loads((RAIZ / 'datos' / 'analisis.json').read_text(encoding='utf-8'))
+    for l in sorted({f['lemma'] for filas in a.values() for f in filas if f.get('lemma')}):
+        ws = [nfc(w).lower() for w in palabras_de_lema(l)]
+        if not ws: continue
+        ws += [nfc(w) for w in ALIAS.get(ws[0], []) if nfc(w) not in ws]
+        k = next((alias[w] for w in ws if w in alias), None)
+        if k is None:
+            k = ws[0]; grupos[k] = ws
+            for w in ws: alias.setdefault(w, k)
+        alias[l] = k
+    return grupos, alias
 
 # ------------------------------------------------------------------ recorrido del corpus
+MUESTRA = 3            # pasajes guardados por autor y etapa (muestreo de reservorio)
+MAX_REFS = 400         # citas guardadas por etapa (LXX y NT)
+
+class Acumulado:
+    __slots__ = ('total', 'et', 'aut', 'uni', 'lemas', 'primera', 'res', 'refs', 'nrefs')
+    def __init__(self):
+        self.total = 0; self.et = collections.Counter(); self.aut = collections.defaultdict(collections.Counter)
+        self.uni = collections.defaultdict(collections.Counter)   # unidad de muestreo: el autor, o el libro en la LXX y el NT
+        self.lemas = set(); self.primera = None; self.res = {}; self.refs = collections.defaultdict(list); self.nrefs = collections.defaultdict(set)
+
 def main():
     meta = {}
     filas = (GLAUX / 'metadata.txt').read_text(encoding='utf-8').splitlines()
@@ -148,72 +200,96 @@ def main():
         except ValueError: continue
         meta[d['TLG']] = {'tlg': d['TLG'], 'autor': d['AUTHOR_STANDARD'], 'titulo': d['TITLE_STANDARD'], 'fecha': fecha,
                           'etapa': etapa(d['AUTHOR_STANDARD'], fecha, d['GENRE_STANDARD'])}
-    lex = lemas_lexico()
+    grupos, alias = lemas()
     exactos, llanos = {}, {}
-    for k, v in lex.items():
-        for c in v['cand']:
+    for k, cand in grupos.items():
+        for c in cand:
             exactos.setdefault(c, set()).add(k); llanos.setdefault(llano(c), set()).add(k)
+    print(f'{len(grupos)} lemas ({len(alias)} formas de consulta)', file=sys.stderr)
 
     tokens = collections.Counter()                # palabras por etapa
-    hall = collections.defaultdict(list)          # (clave, exacto?) → ocurrencias
+    acu = collections.defaultdict(Acumulado)      # (clave, exacto?) → Acumulado
+    rnd = random.Random(20261209)
+    cache = {}                                    # lema de GLAUx → [(clave, exacto?)]
     archivos = sorted((GLAUX / 'xml').glob('*.xml'))
     for n, ruta in enumerate(archivos):
         tid = ruta.stem
         m = meta.get(tid)
         if not m: continue
+        m['obra'] = nombre_obra(m)
         if n % 100 == 0: print(f'  {n}/{len(archivos)} {m["autor"]}', file=sys.stderr)
         frase = []
         with open(ruta, encoding='utf-8') as fh:
             for linea in fh:
                 if '<word ' in linea and 'artificial=' not in linea:
-                    at = dict(ATRIBS.findall(linea))
-                    frase.append(at)
+                    frase.append(dict(ATRIBS.findall(linea)))
                 elif '</sentence>' in linea:
-                    procesar(frase, m, tokens, hall, exactos, llanos)
+                    procesar(frase, m, tokens, acu, exactos, llanos, cache, rnd)
                     frase = []
-        procesar(frase, m, tokens, hall, exactos, llanos)
+        procesar(frase, m, tokens, acu, exactos, llanos, cache, rnd)
 
     total_et = {e: tokens[e] for e, _, _ in ETAPAS}
     datos = {'fuente': 'GLAUx (Keersmaekers, KU Leuven), https://glaux.be — lematización automática; CC BY-SA (algunos textos CC BY-NC)',
-             'etapas': [{'k': e, 'n': nom, 'd': des, 'palabras': total_et[e]} for e, nom, des in ETAPAS], 'lemas': {}}
-    for clave, v in lex.items():
-        oc = hall.get((clave, True)) or hall.get((clave, False)) or []
-        aprox = not hall.get((clave, True)) and bool(oc)
-        if not oc: datos['lemas'][clave] = {'total': 0}; continue
-        porEt = collections.defaultdict(list)
-        for o in oc: porEt[o['etapa']].append(o)
-        primera = min(oc, key=lambda o: (o['fecha'], PRIORIDAD.get(o['autor'], 9), o['tlg']))
-        ent = {'total': len(oc), 'lemaGlaux': sorted({o['lema'] for o in oc}), 'primera': f"{primera['obra']} {primera['ref']}".strip(),
-               'aprox': aprox, 'et': {}}
+             'etapas': [{'k': e, 'n': nom, 'd': des, 'palabras': total_et[e]} for e, nom, des in ETAPAS],
+             'lemas': {}, 'alias': alias, 'norm': {}}
+    for k in grupos:
+        a = acu.get((k, True)) or acu.get((k, False))
+        if not a: datos['lemas'][k] = {'total': 0}; continue
+        ent = {'total': a.total, 'lemaGlaux': sorted(a.lemas), 'primera': a.primera[-1], 'aprox': (k, True) not in acu, 'et': {}}
         for e, _, _ in ETAPAS:
-            lst = porEt.get(e)
-            if not lst: continue
-            autores = collections.Counter(o['autor'] for o in lst)
-            ent['et'][e] = {'c': len(lst), 'por10k': round(10000 * len(lst) / max(1, total_et[e]), 2),
-                            'autores': [[AUTORES.get(a, a), c] for a, c in autores.most_common(6)],
-                            'ej': ejemplos(lst, autores, 6 if e in ('lxx', 'nt', 'filosofia') else 4)}
+            c = a.et.get(e)
+            if not c: continue
+            autores = a.aut[e]
+            ent['et'][e] = {'c': c, 'por10k': round(10000 * c / max(1, total_et[e]), 2),
+                            'autores': [[AUTORES.get(x, x), y] for x, y in autores.most_common(12)],
+                            'ej': ejemplos(a.res, e, a.uni[e], 14 if e in ('lxx', 'nt', 'filosofia', 'cristianos') else 10)}
             if e in ('lxx', 'nt'):
-                refs = list(dict.fromkeys(f"{o['obra']} {o['ref']}" for o in lst))
-                ent['et'][e]['refs'] = refs[:80]; ent['et'][e]['masRefs'] = max(0, len(refs) - 80)
-        datos['lemas'][clave] = ent
-    SALIDA.write_text(json.dumps(datos, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
-    print(f'→ {SALIDA} ({SALIDA.stat().st_size // 1024} KB); palabras por etapa: {total_et}', file=sys.stderr)
+                ent['et'][e]['refs'] = a.refs[e]; ent['et'][e]['masRefs'] = max(0, len(a.nrefs[e]) - len(a.refs[e]))
+        datos['lemas'][k] = ent
+    for f, k in alias.items():
+        datos['norm'].setdefault(normG(f), k)
+    with gzip.open(SALIDA, 'wt', encoding='utf-8', compresslevel=9) as fh:
+        json.dump(datos, fh, ensure_ascii=False, separators=(',', ':'))
+    print(f'→ {SALIDA} ({SALIDA.stat().st_size // 1024} KB comprimido); palabras por etapa: {total_et}', file=sys.stderr)
     sin = [k for k, v in datos['lemas'].items() if not v['total']]
     print(f'   sin ninguna aparición en GLAUx ({len(sin)}): {" ".join(sin)}', file=sys.stderr)
 
-def procesar(frase, m, tokens, hall, exactos, llanos):
+def procesar(frase, m, tokens, acu, exactos, llanos, cache, rnd):
     if not frase: return
-    tokens[m['etapa']] += sum(1 for a in frase if not a.get('postag', '').startswith('u'))
+    e = m['etapa']
+    tokens[e] += sum(1 for a in frase if not a.get('postag', '').startswith('u'))
     for i, at in enumerate(frase):
-        lema = nfc(at.get('lemma', '')).lower()
+        lema = at.get('lemma', '')
         if not lema: continue
-        ks = [(k, True) for k in exactos.get(lema, ())] or [(k, False) for k in llanos.get(llano(lema), ())]
+        ks = cache.get(lema)
+        if ks is None:
+            l = nfc(lema).lower()
+            ks = cache[lema] = [(k, True) for k in exactos.get(l, ())] or [(k, False) for k in llanos.get(llano(l), ())]
         if not ks: continue
-        ini, fin = max(0, i - 8), min(len(frase), i + 9)
-        ctx = contexto(frase, ini, fin, i)
-        o = {'etapa': m['etapa'], 'autor': m['autor'], 'tlg': m['tlg'], 'fecha': m['fecha'], 'obra': nombre_obra(m), 'ref': referencia(at, m['tlg']),
-             'lema': nfc(at.get('lemma', '')), 'ctx': ('… ' if ini else '') + ctx + (' …' if fin < len(frase) else '')}
-        for k in ks: hall[k].append(o)
+        ref = None
+        for k in ks:
+            a = acu[k]
+            if ref is None: ref = f"{m['obra']} {referencia(at, m['tlg'])}".strip()
+            a.total += 1; a.et[e] += 1; a.aut[e][m['autor']] += 1; a.lemas.add(nfc(lema))
+            orden = (m['fecha'], PRIORIDAD.get(m['autor'], 9), m['tlg'])
+            if a.primera is None or orden < a.primera[:3]: a.primera = orden + (ref,)
+            if e in ('lxx', 'nt'):
+                if ref not in a.nrefs[e]:
+                    a.nrefs[e].add(ref)
+                    if len(a.refs[e]) < MAX_REFS: a.refs[e].append(ref)
+            unidad = m['obra'] if e in ('lxx', 'nt') else m['autor']
+            a.uni[e][unidad] += 1
+            r = a.res.get((e, unidad))
+            if r is None: r = a.res[(e, unidad)] = [0, []]
+            r[0] += 1
+            if len(r[1]) < MUESTRA: r[1].append([ref, pasaje(frase, i)])
+            else:
+                j = rnd.randrange(r[0])
+                if j < MUESTRA: r[1][j] = [ref, pasaje(frase, i)]
+
+def pasaje(frase, i):
+    ini, fin = max(0, i - 8), min(len(frase), i + 9)
+    return ('… ' if ini else '') + contexto(frase, ini, fin, i) + (' …' if fin < len(frase) else '')
 
 def contexto(frase, ini, fin, i):
     """El texto alrededor de la palabra, con la puntuación pegada y las partículas que GLAUx separa
@@ -229,18 +305,15 @@ def contexto(frase, ini, fin, i):
         out += ('' if pegado or not out or out.endswith(('«', '(', '[', '‘', '“')) else ' ') + f
     return out.replace('"', '')
 
-def ejemplos(lst, autores, n):
-    """Un pasaje por autor, empezando por los que más la usan; si sobran huecos, más del mismo."""
-    elegidos, usados = [], set()
-    for a, _ in autores.most_common():
-        cand = [o for o in lst if o['autor'] == a]
-        o = cand[len(cand) // 3] if len(cand) > 2 else cand[0]          # no siempre el primero del libro
-        elegidos.append(o); usados.add(id(o))
-        if len(elegidos) >= n: break
-    for o in lst[::max(1, len(lst) // n)]:
-        if len(elegidos) >= n: break
-        if id(o) not in usados: elegidos.append(o); usados.add(id(o))
-    return [[f"{o['obra']} {o['ref']}".strip(), o['ctx']] for o in elegidos]
+def ejemplos(res, e, unidades, n):
+    """Un pasaje por autor (o por libro bíblico), empezando por los que más la usan; si sobran huecos, otro de cada uno."""
+    filas = [res[(e, a)][1] for a, _ in unidades.most_common()]
+    out = []
+    for vuelta in range(MUESTRA):
+        for f in filas:
+            if len(out) >= n: return out
+            if vuelta < len(f): out.append(f[vuelta])
+    return out
 
 if __name__ == '__main__':
     main()

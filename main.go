@@ -66,6 +66,8 @@ type taller struct {
 	mu     sync.Mutex
 	sucios map[string]bool // rutas editadas desde el último commit
 	gitMu  sync.Mutex
+
+	usos *almacenUsos // historia de las palabras (usos.go)
 }
 
 func entorno(k, def string) string {
@@ -140,12 +142,17 @@ func (t *taller) rutas() http.Handler {
 	mime.AddExtensionType(".md", "text/markdown; charset=utf-8")
 	mime.AddExtensionType(".woff2", "font/woff2")
 	archivos := http.FileServer(http.Dir(t.raiz))
+	if t.usos == nil {
+		t.usos = nuevoAlmacenUsos(t.raiz)
+	}
 
 	h := http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		p := r.URL.Path
 		switch {
 		case strings.HasSuffix(p, "/api/estado"):
 			t.json(w, 200, map[string]any{"servidor": true, "git": t.esGit(), "commit_cada": int(t.commitCada.Seconds())})
+		case strings.HasSuffix(p, "/api/usos") && (r.Method == http.MethodGet || r.Method == http.MethodHead):
+			t.servirUsos(w, r)
 		case strings.HasSuffix(p, "/api/archivo"):
 			if r.Method != http.MethodPut {
 				w.Header().Set("Allow", "PUT")
