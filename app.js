@@ -615,7 +615,7 @@ function inspeccionar(span) {
     h += `<div class="rv">${rv}</div>`;
     const lx = lexDe(f.lemma);
     if (!vm) h += Aprender.seccion(f, forma, lx ? lx.head : '');
-    let rv2 = lx ? entradaLexicoHtml(lx) : '';
+    let rv2 = lx ? entradaLexicoHtml(lx) : (vm ? '' : historiaHtml(f.lemma));
     const g = E.glosario.e[f.lemma];
     rv2 += `<h3>Mi decisión para ${esc(f.lemma)}</h3>
       <textarea id="decision" placeholder="Cómo lo traduces y por qué (se guarda en glosario-propio.md)">${esc(g ? g.cuerpo : '')}</textarea>`;
@@ -630,6 +630,7 @@ function inspeccionar(span) {
   cuerpo.innerHTML = h; cuerpo.scrollTop = 0; $('#inspector').scrollTop = 0;
   $('#inspector').hidden = false; document.body.classList.add('conInspector');
   Aprender.montar(cuerpo);
+  Historia.pintar(cuerpo);
   const d = $('#decision');
   if (d) d.oninput = () => guardarDecision(f.lemma, d.value);
   $$('#inspector .conc li').forEach(li => li.onclick = () => irAPalabra(li.dataset.t, +li.dataset.n, +li.dataset.w, false));
@@ -665,7 +666,13 @@ function buscarLexicoPorForma(forma) {
 function entradaLexicoHtml(lx) {
   const k = E.lexico.orden.find(x => E.lexico.e[x] === lx);
   return `<h3>Léxico</h3><div class="lex"><p><b lang="grc">${esc(lx.head)}</b> — <i>${esc(lx.glosa)}</i></p>${md2html(lx.cuerpo)}
-    <p><button id="editarLexico" data-k="${esc(k)}">Editar la entrada</button></p></div>`;
+    <p><button id="editarLexico" data-k="${esc(k)}">Editar la entrada</button></p></div>` + historiaHtml(k);
+}
+// la historia de la palabra en el griego antiguo (historia.js; los datos los sirve el servidor)
+function historiaHtml(lema) {
+  const abierta = (prefs.aprender || {}).historia ?? true;
+  return `<details class="apr" data-k="historia"${abierta ? ' open' : ''}><summary>Historia de la palabra: de Homero a Plotino</summary>
+      <div class="cuerpoApr">${Historia.caja(lema)}</div></details>`;
 }
 function enlacesHtml(lema, forma) {
   const u = encodeURIComponent;
@@ -783,9 +790,11 @@ function pintarLexico() {
     h += `<div class="ent"><b lang="grc">${esc(lx ? lx.head : k)}</b> ${lx ? '— <i>' + esc(lx.glosa) + '</i>' : ''}
       <span class="chip">${(E.indiceLema.get(k) || []).length} apariciones</span>
       ${g ? `<div class="prop">Mi decisión: ${esc(g.cuerpo)}</div>` : ''}
-      ${lx ? `<details><summary class="tenue">entrada completa</summary>${md2html(lx.cuerpo)}</details>` : ''}</div>`;
+      ${lx ? `<details><summary class="tenue">entrada completa</summary>${md2html(lx.cuerpo)}</details>
+        <details class="conHistoria"><summary class="tenue">historia de la palabra</summary>${Historia.caja(k)}</details>` : ''}</div>`;
   }
   $('#listaLexico').innerHTML = h || '<p class="tenue">Nada que mostrar.</p>';
+  Historia.pintar($('#listaLexico'));     // cada historia se pide al abrir su sección
 }
 
 // ------------------------------------------------------------ menú

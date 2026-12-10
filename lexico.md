@@ -14,6 +14,10 @@ En la Septuaginta, en singular, es el «santuario» (Am 7:13; Éx 15:17). En plu
 
 Es raro en el griego clásico (se dice de los templos) y frecuentísimo en la Septuaginta, donde traduce qādôš. En 522: ἁγίοις ἁγιασθεὶς ἁγιάσμασι, figura etimológica de triple repetición (adjetivo, verbo, sustantivo de la misma raíz), y ἁγίας en 522 (texto dudoso). Merkelbach oye detrás el trisagio de Is 6:3 (ἅγιος ἅγιος ἅγιος). Traduzco «santo», y recomiendo conservar en español la triple repetición: «santificado por santas santificaciones».
 
+**Historia de la palabra.** Los pocos usos clásicos son de santuarios (Heródoto 2.41.5, de un templo de Afrodita). La Septuaginta lo convierte en el adjetivo de Dios: el trisagio (Is 6:3) y «sed santos, porque yo soy santo» (Lv 19:2). En el Nuevo Testamento, «los santos» son los cristianos (Rm 1:7), y el trisagio reaparece en el culto celeste (Ap 4:8). La curva de frecuencias es casi exclusivamente judía y cristiana.
+
+**Bibliografía.** R. Williger, *Hagios. Untersuchungen zur Terminologie des Heiligen in den hellenisch-hellenistischen Religionen* (Giessen, 1922); ThWNT, s.v. ἅγιος.
+
 ## ἀγλαομορφέομαι — tomar forma resplandeciente (PGM XIII)
 
 Compuesto poético rarísimo, de ἀγλαός, «brillante, espléndido» (epíteto homérico), y μορφή, «forma». En XIII.144 y 450 los astros «toman forma resplandeciente» cuando el dios los establece. Es típico del estilo de estas oraciones, que acumula compuestos inventados.
@@ -22,13 +26,32 @@ Compuesto poético rarísimo, de ἀγλαός, «brillante, espléndido» (epí
 
 En Homero es la bruma o niebla baja; después el elemento aire (Anaxímenes lo hace principio de todo). En la Liturgia: 507 (τῷ στερεωτάτῳ ἀέρι), 541 (μέσον τοῦ ἀέρος, «en medio del aire»: el lugar de la levitación), 581 (las estrellas llenan todo el aire) y 693 (mira fijamente al aire). Traduzco «aire».
 
+**Historia de la palabra.** El primer caso del corpus es Il. 3.381: Afrodita envuelve a Paris «en mucha bruma». Como elemento domina en los presocráticos, en Platón (Tim. 58d) y en los tratados médicos. En la Biblia griega es raro y nada filosófico, aunque el Nuevo Testamento le da un papel cósmico: el diablo es el «príncipe de la potestad del aire» (Ef 2:2), y los creyentes serán arrebatados «al encuentro del Señor en el aire» (1 Ts 4:17), región intermedia poblada de potencias, como en la Liturgia. En CH I 5 el aire sigue al πνεῦμα en la separación de los elementos.
+
+**Bibliografía.** ThWNT, s.v. ἀήρ.
+
 ## ἀθανασία, ἡ — inmortalidad
 
 De ἀ- privativa + θάνατος. Sólo aparece aquí (476) en todo el corpus de los PGM. Platón (Fedón 105e–107a), Aristóteles (EN 1177b33 ἐφ' ὅσον ἐνδέχεται ἀθανατίζειν, «inmortalizarse en la medida de lo posible»), Sab 3:4; 1 Co 15:53 (δεῖ τὸ θνητὸν τοῦτο ἐνδύσασθαι ἀθανασίαν). En la Liturgia la inmortalidad no es definitiva sino ritual y temporal (Nilsson; Betz): el rito se repite tres veces al año (747). Traduzco «inmortalidad».
 
+**Historia de la palabra.**
+*Época arcaica:* no aparece; se dice ἀθάνατος. El primer uso del sustantivo en el corpus es de Isócrates.
+*Época clásica:* Diotima: el amor es deseo de inmortalidad, que los mortales alcanzan sólo engendrando (Pl. Banquete 206e–208b); para Aristóteles, desearla es desear lo imposible (EN 1111b).
+*Septuaginta:* sólo en los libros griegos tardíos: Sabiduría (3:4; 8:13) y 4 Macabeos (14:5).
+*Nuevo Testamento:* tres veces: «lo mortal se reviste de ἀθανασία» (1 Co 15:53–54); sólo Dios «tiene ἀθανασία» (1 Tm 6:16).
+*Hermetismo:* el Poimandres termina invitando a «tomar parte en la inmortalidad» (CH I 28).
+*Plotino:* la usa poco (Enn. 5.1.2).
+*Cristianismo antiguo:* Ignacio llama a la eucaristía «fármaco de inmortalidad» (φάρμακον ἀθανασίας, Ef. 20.2), con un vocabulario muy cercano al de la Liturgia.
+
+**Bibliografía.** E. Rohde, *Psyche*; F. Cumont, *Lux perpetua* (París, 1949); W. Burkert, *Ancient Mystery Cults* (Cambridge, Mass., 1987).
+
 ## ἀθάνατος, -ον — inmortal
 
 Adjetivo de dos terminaciones (por eso τῇ ἀθανάτῳ γενέσει, 501, con forma masculina para un sustantivo femenino). Epíteto homérico por excelencia de los dioses (ἀθάνατοι = los dioses). Es la palabra más repetida de la Liturgia: nacimiento inmortal (501), principio inmortal (504), espíritu, agua (505–506), ojos (516), Aión (520), resplandor (531), cosas inmortales (544), nombres (609), dioses (620). La repetición es casi litúrgica; recomiendo conservarla sin variar el término en español.
+
+**Historia de la palabra.** Es homérico desde el primer canto (Il. 1.265), y su etapa de mayor frecuencia es la arcaica. Platón lo aplica al alma (Fedro 245c, ψυχὴ πᾶσα ἀθάνατος). Desaparece casi por completo en la Biblia griega: es raro en la Septuaginta y falta en el Nuevo Testamento, que dice ἄφθαρτος o ἀθανασία. Vuelve con fuerza en el hermetismo (el hombre es «inmortal por el hombre esencial» y mortal por el cuerpo, CH I 15) y en Plotino, que dedica un tratado a la inmortalidad del alma (Enn. 4.7).
+
+**Bibliografía.** Véase ἀθανασία.
 
 ## αἰετός (αἰητής), ὁ — águila
 
@@ -38,6 +61,10 @@ Pap. αιητης, enmendado por Dieterich en αἰ<τ>ητής, que en el grieg
 
 De αἴθω «arder, brillar». Es el aire superior, luminoso y puro, donde están los astros (Homero distingue el ἀήρ, bruma de abajo, del αἰθήρ, el cielo claro de arriba). Aristóteles lo convierte en el quinto elemento, de movimiento circular (De caelo I.2–3). En la Liturgia sólo en 515: ὁ ζωογόνος καὶ περικεχυμένος αἰθήρ, «el éter vivificante y derramado en torno». Traduzco «éter».
 
+**Historia de la palabra.** Es homérico (Il. 16.365) y, en Hesíodo, hijo de la Noche (Teog. 124). En Platón es «el más translúcido» de los aires (Tim. 58d); Aristóteles lo hace cuerpo primero, que «corre siempre» (De caelo 270b), y la Epinomis lo cuenta como quinto elemento (984b). La Biblia griega no lo usa en ningún caso del corpus: ni la Septuaginta ni el Nuevo Testamento. Reaparece en Filón y en los filósofos del Imperio, y es rarísimo en Plotino.
+
+**Bibliografía.** P. Moraux, «Quinta essentia», en Pauly–Wissowa, RE XXIV (1963).
+
 ## αἴσθησις, -εως, ἡ — sensación, sentido
 
 De αἰσθάνομαι «percibir». Las «cinco sensaciones» (τὰς πέντε αἰσθήσεις) en 706: el mugido largo debe «poner en movimiento a la vez» los cinco sentidos. CH X.5: la visión del bien es καταργία πασῶν τῶν αἰσθήσεων («suspensión de todos los sentidos»). La Liturgia dice lo contrario, excitarlos, y conviene señalar el contraste. Traduzco «sentidos».
@@ -45,6 +72,17 @@ De αἰσθάνομαι «percibir». Las «cinco sensaciones» (τὰς πέν
 ## Αἰών, -ῶνος, ὁ — Aión, eternidad, tiempo de vida
 
 Primero significa «fuerza vital, tiempo de una vida» (Il. 16.453 ψυχή τε λίπῃ καὶ αἰών; Heráclito B 52: αἰὼν παῖς ἐστι παίζων, «el tiempo de la vida es un niño que juega»). Platón (Timeo 37d) hace de αἰών la eternidad inmóvil, de la que el tiempo (χρόνος) es «imagen móvil». En el helenismo es un dios: Aión de Alejandría (Epifanio, Panarion 51.22: el 6 de enero, la Kore da a luz a Aión), Aión-Plutonio (Zuntz), Aión con cabeza de león en los mitreos (el llamado «leontocéfalo»). Nock, «A Vision of Mandulis Aion» (1934). En los PGM es una de las figuras supremas (I.200 αἰωνοπολοκράτωρ; IV.1115–1166 la στήλη ἀπόκρυφος; VII.510 «padre del Aión palingenético»). En la Liturgia: 520 (τὸν ἀθάνατον Αἰῶνα καὶ δεσπότην τῶν πυρίνων διαδημάτων) y 593 (en la lista de epítetos). Traduzco «Aión» (sin traducir) y en nota «Eternidad».
+
+**Historia de la palabra.**
+*Homero y época arcaica:* «fuerza vital, tiempo de una vida», que se va con la ψυχή al morir (Il. 16.453; 19.27).
+*Época clásica:* Platón la vuelve eternidad inmóvil (Tim. 37d); Aristóteles la explica como ἀεὶ ὤν, «lo que siempre es» (De caelo 279a).
+*Septuaginta:* traduce el hebreo ʿôlām, «tiempo sin límite»: εἰς τὸν αἰῶνα, «para siempre» (Gn 3:22). Es la etapa de mayor frecuencia, casi siempre en esta fórmula.
+*Nuevo Testamento:* «época del mundo»: «este eón» frente al «venidero» (Mt 12:32), los arcontes «de este eón» (1 Co 2:6–8), la doxología εἰς τοὺς αἰῶνας τῶν αἰώνων (Gá 1:5); por el Hijo Dios «hizo los eones» (Heb 1:2).
+*Filón y hermetismo:* en el αἰών nada es pasado ni futuro, sólo presente (Filón, Quod Deus 32). CH XI 2 traza una cadena: Dios hace el Aión, el Aión el cosmos, el cosmos el tiempo y el tiempo la génesis.
+*Plotino:* el tratado Enn. 3.7, «Sobre la eternidad y el tiempo», define el αἰών como la vida del Intelecto, toda junta, plena y sin extensión (3.7.3).
+*Cristianismo antiguo y gnosis:* los «eones» se vuelven seres personales del pleroma valentiniano (Hipólito, Ref. 6.29 ss.).
+
+**Bibliografía.** E. Degani, *Aiōn da Omero ad Aristotele* (Padua, 1961); A.-J. Festugière, «Le sens philosophique du mot αἰών», *La Parola del Passato* 4 (1949); W. Beierwaltes, *Plotin über Ewigkeit und Zeit (Enneade III 7)* (Fráncfort, 1967); G. Zuntz, *Aion, Gott des Römerreichs* (Heidelberg, 1989) y *Aion im Römerreich* (Heidelberg, 1991); ThWNT, s.v. αἰών.
 
 ## ἀκτίς, -ῖνος, ἡ — rayo (de sol)
 
@@ -57,6 +95,16 @@ Desde Homero (ἀκτῖνες ἠελίοιο). En la Liturgia: 537 (se aspira 
 ## ἀνάγκη, ἡ — necesidad, Necesidad, coacción
 
 Deidad cósmica en Parménides (B 8.30), en el mito de Er (Platón, República 617b: el huso de Ἀνάγκη hace girar las esferas) y en los órficos. En el helenismo se asocia a Εἱμαρμένη (destino) y a la astrología: el iniciado busca escapar de la Necesidad astral. En los PGM es «amarga» (πικρὰ ἀνάγκη, VII.302). En la Liturgia: 526 (πικρὰ ἀνάγκη ἀχρεοκόπητος), 606. En 1 Co 7:26 aparece la misma construcción: διὰ τὴν ἐνεστῶσαν ἀνάγκην, «por la necesidad presente». Traduzco «necesidad» con minúscula, pero señalo en nota la personificación posible.
+
+**Historia de la palabra.**
+*Homero:* coacción, la fuerza de las circunstancias: «una dura ἀνάγκη pesará sobre ti», dice Héctor a Andrómaca (Il. 6.458).
+*Época clásica:* la etapa de mayor frecuencia, por el uso lógico (ἀνάγκη, «es necesario»). En el Timeo el mundo nace de la combinación de νοῦς y ἀνάγκη (Tim. 47e–48a).
+*Septuaginta:* cambia de sentido: «angustia, aflicción» (Sal 24:17; Job 15:24).
+*Nuevo Testamento:* además de 1 Co 7:26, la «gran ἀνάγκη sobre la tierra» de los últimos días (Lc 21:23).
+*Plotino:* el alma desciende a la vez por necesidad y por voluntad (Enn. 4.8.5).
+*Imperial y astrológico:* Ἀνάγκη se une a Εἱμαρμένη, la fatalidad de los astros de la que prometen liberar el hermetismo, la gnosis y los ritos como la Liturgia.
+
+**Bibliografía.** H. Schreckenberg, *Ananke. Untersuchungen zur Geschichte des Wortgebrauchs* (Múnich, 1964); B. C. Dietrich, *Death, Fate and the Gods* (Londres, 1965).
 
 ## ἀναγραμματίζω — transponer las letras; leer al derecho y al revés (PGM XIII)
 
@@ -102,6 +150,10 @@ El eje de un carro y el eje del mundo (Platón, Timeo 40b; Arato, Fenómenos 22)
 
 De ἀπο- (completivo) + ἀθανατίζω. Platón, Cármides 156d: los médicos de Zalmoxis, el rey tracio, «de quienes se dice que inmortalizan» (οἳ λέγονται καὶ ἀπαθανατίζειν). Heródoto 4.93–94 usa ἀθανατίζω de los getas, que «se creen inmortales». En época helenística se usa para la heroización y la apoteosis (Diodoro 1.94.2; Dión Casio 45.7.1 sobre César divinizado; Filón). En la Liturgia sólo en 647–648 (participio aoristo pasivo: «habiendo sido inmortalizado en esta hora»). Traduzco «inmortalizado».
 
+**Historia de la palabra.** Además de Platón, es frecuente en Diodoro para la apoteosis de héroes y reyes (1.2.4; 1.94.2), en Luciano, que se burla de los dioses recién inmortalizados (*Asamblea de los dioses* 9), en Clemente (Protr. 4) y en Porfirio (De abst. 2.5). Siempre es una inmortalidad «hecha», concedida, como la del rito de la Liturgia.
+
+**Bibliografía.** Véase ἀθανασία.
+
 ## ἀπαθανατισμός, ὁ — inmortalización (nombre del rito)
 
 Sustantivo de acción del verbo anterior; sólo atestiguado aquí y en muy pocos textos tardíos (Cornuto, Proclo In Remp. I.152). En la Liturgia es el nombre técnico del rito (741, 747, 771). Es el título que el propio texto se da; por eso Betz insiste en que la obra no es una «liturgia» ni es «mitraica», sino un ἀπαθανατισμός. Traduzco «inmortalización» o «rito de inmortalización».
@@ -138,6 +190,10 @@ De ἀποτίθημι «deponer». En 706: μακρὸν εἰς ἀπόθεσ�
 
 De ahí ἀποκατάστασις, el retorno de los astros a su posición inicial y, en Orígenes, la restauración de todas las cosas. En 630: ὅταν ἀποκατασταθῇ σου ἡ ψυχή, «cuando tu alma haya vuelto a su sitio» (tras haberse sentido sacudida, 622–623). Traduzco «se haya restablecido».
 
+**Historia de la palabra.** En la prosa clásica y helenística es «devolver, restablecer» (un territorio, un exiliado, un enfermo). En la Septuaginta Elías «restablecerá el corazón del padre al hijo» (Mal 3:23; 4:5 en otras ediciones). De ahí la pregunta del Nuevo Testamento: Elías «lo restablece todo» (Mc 9:12) y «¿vas a restablecer el reino?» (Hch 1:6). El sustantivo ἀποκατάστασις es también el retorno de los astros a su posición, y en Orígenes la restauración final de todo.
+
+**Bibliografía.** I. Ramelli, *The Christian Doctrine of Apokatastasis* (Leiden, 2013); ThWNT, s.v. ἀποκαθίστημι.
+
 ## ἀπομιμέομαι — imitar, reproducir copiando (PGM XIII)
 
 Compuesto de μιμέομαι con ἀπο-, que subraya la copia a partir de un modelo. La μίμησις es el concepto central de la estética griega: Platón la critica en el arte (*República* 3.392d–398b; 10.595a–608b), y Aristóteles hace de ella el principio de todas las artes, incluida la música, que imita con ritmo y armonía (*Poética* 1447a). En el *Crátilo* Platón define el nombre como «imitación con la voz» de aquello que nombra (423b: ὄνομα ἄρα ἐστίν... μίμημα φωνῇ ἐκείνου ὃ μιμεῖται), aunque distingue esa imitación de la de los animales, que balan o cacarean (423c). En XIII.206, después del relato de la creación por la risa, el oficiante dice κύριε, ἀπομιμοῦμαι ταῖς ζʹ φωναῖς, «Señor, te imito con las siete vocales». Lo que imita no es un nombre sino la voz creadora misma: la escalera de vocales (α ×1... ω ×7) reproduce las siete carcajadas. Es el punto donde la teoría del nombre del *Crátilo* se convierte en práctica ritual.
@@ -162,9 +218,17 @@ Il. 18.487 (Ἄρκτον θ', ἣν καὶ Ἄμαξαν ἐπίκλησιν �
 
 ἀρχι- + ἄγγελος. Es judío en origen (Henoc etíope; 1 Tes 4:16; Judas 9, Miguel). En los PGM es frecuente (I.300; III.150). En 483 el arcángel de Helios-Mitra transmite el rito. Traduzco «arcángel».
 
+**Historia de la palabra.** Es palabra judía: el primer testimonio del corpus es el Libro de los Jubileos. En el Nuevo Testamento aparece dos veces: «la voz del arcángel» en la venida del Señor (1 Ts 4:16) y Miguel (Jds 9). Filón llama «arcángel» al Logos (De conf. 146; Quis rerum 205). Su mayor frecuencia está en los cristianos (Clemente, Orígenes) y, fuera del corpus, en los PGM.
+
+**Bibliografía.** M. Mach, *Entwicklungsstadien des jüdischen Engelglaubens in vorrabbinischer Zeit* (Tubinga, 1992); ThWNT, s.v. ἄγγελος.
+
 ## ἀρχή, ἡ — principio, comienzo, origen, poder
 
 De ἄρχω «comenzar, mandar». Los dos sentidos (inicio y mando) son inseparables. En la filosofía jónica ἀρχή es el principio material del que surge todo (Aristóteles, Met. 983b, sobre Tales; Anaximandro, según Simplicio, habría sido el primero en llamar ἀρχή al ἄπειρον). En Gn 1:1 LXX: ἐν ἀρχῇ ἐποίησεν ὁ θεός; Jn 1:1 ἐν ἀρχῇ ἦν ὁ λόγος. En la Liturgia: 488 (ἀρχὴ τῆς ἐμῆς ἀρχῆς πρώτη), 504 (ἀθάνατος ἀρχή, objeto de la ἐποπτεία), 550 (el tubo es ἀρχή del viento: «fuente, origen») y 742 (el «comienzo» de la oración). Traduzco «principio», salvo en 550 («origen») y 742 («comienzo»).
+
+**Historia de la palabra.** El primer caso del corpus es el «principio» de una disputa (Il. 3.100; 22.116). Aristóteles enumera los sentidos de la palabra (Metaph. 1012b–1013a). En la Septuaginta y el Nuevo Testamento, además de ἐν ἀρχῇ, aparecen las ἀρχαί como potencias cósmicas: «tronos, dominaciones, principados» (Col 1:16), «nuestra lucha es contra los principados» (Ef 6:12). Es el mismo mundo de potencias intermedias de la Liturgia. Para Plotino el Uno es ἀρχή de todo.
+
+**Bibliografía.** ThWNT, s.v. ἀρχή.
 
 ## ἀσθμάομαι (ἀσθμαίνω) — jadear, respirar con dificultad (PGM XIII)
 
@@ -206,6 +270,10 @@ Instrumento de viento de lengüeta (doble, como el oboe), no una flauta en senti
 
 En 497 y 519 (la mano derecha incorruptible) y 559 (el dios vivo e incorruptible). Sab 12:1 τὸ ἄφθαρτόν σου πνεῦμα; 1 Tim 1:17. Traduzco «incorruptible».
 
+**Historia de la palabra.** Es palabra de filósofos: aparece primero en Aristóteles, y Epicuro define al dios como «ser vivo incorruptible y feliz» (Diógenes Laercio 10.123). Pasa al judaísmo helenístico (Sab 12:1) y a Pablo: «los muertos resucitarán incorruptibles» (1 Co 15:52), «la gloria del Dios incorruptible» (Rm 1:23), «al Rey de los siglos, incorruptible» (1 Tm 1:17).
+
+**Bibliografía.** ThWNT, s.v. φθείρω, ἄφθαρτος.
+
 ## ἀχρεοκόπητος, -ον — sin quita de deuda; inexorable
 
 Hápax absoluto (526). χρεοκοπέω significa «cortar, cancelar deudas» (χρέος + κόπτω; Plutarco, De vit. aer. al. 829C). Con ἀ- privativa: «que no admite cancelación de la deuda». La deuda que todos pagan es la muerte (Ps.-Platón, Axíoco 367b; Cicerón, Tusc. 1.93, la vida como préstamo sin plazo fijo). Las propuestas varían: Dieterich «schuldentrückt» [«sustraído a la deuda»] (liberado de la deuda); Preisendanz «ohne Verkürzung» (sin merma); Meyer «relentless»; Betz «unforgiving». Propongo «que no perdona la deuda» en la literal e «inexorable» en la libre. Es una de las palabras más ricas del texto.
@@ -245,6 +313,10 @@ Verbo común desde Homero, de la raíz de γέλως, «risa». En la épica la 
 ## γένεσις, -εως, ἡ — génesis, nacimiento, origen, devenir
 
 De γίγνομαι (raíz *ǵenh₁- «engendrar, nacer»). En Homero, Il. 14.201, Océano es θεῶν γένεσις, «origen de los dioses». En Platón γένεσις es el devenir opuesto a οὐσία, el ser (Timeo 29c: ὅτιπερ πρὸς γένεσιν οὐσία, τοῦτο πρὸς πίστιν ἀλήθεια). En astrología γένεσις es la carta natal, el horóscopo del nacimiento (Vetio Valente, Ptolomeo, Tetrabiblos). En la Septuaginta da título al primer libro (Γένεσις) y en Mt 1:1 abre el evangelio (βίβλος γενέσεως). En la Liturgia condensa todos estos sentidos: la primera palabra de la primera oración es [Γ]ένεσις (487: «génesis primera de mi génesis»); en 501 «nacimiento inmortal»; en 720 «génesis vivificante», contrapuesta a ἀπογενεσία. Merkelbach la interpreta en 545 como nueva carta natal del iniciado. Decisión: recomiendo «génesis», que conserva el término culto y el eco bíblico, en lugar de «origen» (más abstracto) o «nacimiento» (que pierde el sentido cosmológico).
+
+**Historia de la palabra.** Homero (véase arriba) es casi el único uso arcaico. En la época clásica predomina el sentido filosófico, γένεσις como devenir frente a οὐσία (Platón), y el biológico, la generación (Aristóteles). En la Septuaginta, «generaciones, genealogía» (Gn 2:4), y en el Nuevo Testamento, además de Mt 1:1, el enigmático «rueda de la γένεσις» (τὸν τροχὸν τῆς γενέσεως, Sant 3:6), de sabor órfico. En el hermetismo es el mundo del devenir del que el iniciado sale al renacer (CH XIII 1); CH XI 2 la pone al final de la cadena Dios–Aión–cosmos–tiempo–génesis. En Plotino es el mundo sensible, y es frecuentísimo en Filón (De opif. 12) y en los cristianos.
+
+**Bibliografía.** A.-J. Festugière, *La révélation d'Hermès Trismégiste* I–IV (París, 1944–1954); ThWNT, s.v. γίνομαι, γένεσις.
 
 ## γέννα, -ης, ἡ — generación, nacimiento (PGM XIII)
 
@@ -302,13 +374,25 @@ De la raíz de δέρκομαι, «mirar fijamente»: el animal de la mirada pen
 
 De δύναμαι. Aristóteles la opone a ἐνέργεια (potencia/acto). En los PGM es el poder divino que actúa en el rito (Betz: 477, 524, 642, 650). En el NT también designa los milagros. En 477 τῆς ἡμετέρας δυνάμεως ταύτης: «este poder nuestro», el rito como fuerza transmitida. Traduzco «poder» (477, 642) y «fuerza/potencia» (524, 650).
 
+**Historia de la palabra.** En Homero, «fuerza» física (Il. 8.294). Platón pone el Bien por encima del ser «en dignidad y δύναμις» (Rep. 509b). En la Septuaginta, κύριος τῶν δυνάμεων, «Señor de los ejércitos», traduce Sabaot (Sal 23:10). En el Nuevo Testamento se usa para los milagros, para Cristo como «δύναμις de Dios» (1 Co 1:24) y para las potencias cósmicas (Rm 8:38). A Simón el Mago lo llamaban «la δύναμις de Dios llamada Grande» (Hch 8:10), el uso más cercano a los PGM. En el Poimandres los que ascienden «se hacen δυνάμεις» y entran en Dios (CH I 26). Para Plotino el Uno es «δύναμις de todas las cosas» (Enn. 3.8.10; 5.4.1).
+
+**Bibliografía.** ThWNT, s.v. δύναμαι, δύναμις; J. H. Sleeman y G. Pollet, *Lexicon Plotinianum* (Leiden–Lovaina, 1980), s.v.
+
 ## εἶδος, -ους, τό — forma, especie; (en plural) especias
 
 En Platón, «forma, idea». En plural farmacéutico, τὰ εἴδη son los «ingredientes, especias, drogas» (LSJ εἶδος IV; cf. «especias», del latín species). En 480: χυλοὺς βοτανῶν καὶ εἰδῶν. Traduzco «especias».
 
+**Historia de la palabra.** En Homero, «aspecto, figura»: «Paris, de aspecto magnífico» (Il. 3.39). En Platón es la «forma» o «idea» (Fedón 102b; Rep. 596a). En la Septuaginta vuelve a ser el «aspecto»: Raquel es «hermosa de εἶδος» (Gn 29:17). En el Nuevo Testamento, el Espíritu baja «en forma corporal» (Lc 3:22), y «caminamos por fe, no por visión» (2 Co 5:7).
+
+**Bibliografía.** LSJ, s.v.; ThWNT, s.v. εἶδος.
+
 ## ἔκστασις, -εως, ἡ — éxtasis, salida de sí
 
 De ἐξίστημι «sacar de su sitio». Primero significa desplazamiento, después perturbación de la mente (Hipócrates), y en Filón el arrebato profético (Quis rerum 249–265: el profeta en éxtasis, cuando «el intelecto se retira a la llegada del espíritu divino»). Plotino (6.9.11) llama ἔκστασις a la unión con el Uno. En 737: λέγεις ὡς ἐν ἐκστάσει ἀποφοιβώμενος. La definición está en el propio texto (725): οὐκ ἐν σεαυτῷ ἔσει, «no estarás en ti». Traduzco «éxtasis».
+
+**Historia de la palabra.** El primer uso del corpus es médico (el *Corpus hipocrático*). En la Septuaginta es el sopor que Dios hace caer sobre Adán (Gn 2:21) y sobre Abrán (Gn 15:12). En el Nuevo Testamento es «asombro» (Mc 5:42) y la visión en trance de Pedro y de Pablo (Hch 10:10; 22:17). Plotino la usa poco; la vez más célebre es en la última página de las Enéadas (6.9.11: ἔκστασις καὶ ἅπλωσις, «salida de sí y simplificación»).
+
+**Bibliografía.** H. Lewy, *Sobria ebrietas* (Giessen, 1929); E. R. Dodds, *Los griegos y lo irracional* (1951) y *Pagan and Christian in an Age of Anxiety* (Cambridge, 1965); ThWNT, s.v. ἐξίστημι, ἔκστασις.
 
 ## ἐννεάμορφος, -ον — de nueve formas (PGM XIII)
 
@@ -318,6 +402,10 @@ Compuesto raro, de ἐννέα, «nueve», y μορφή, «forma». Designa a la
 
 De ἐπί + ὀπτεύω (ver). En Eleusis la ἐποπτεία era el grado supremo: el ἐπόπτης «el que ha visto», frente al μύστης, el que aún tiene los ojos cerrados (Plutarco, Demetrio 26; Platón, Fedro 250c, μυούμενοί τε καὶ ἐποπτεύοντες). En la Liturgia sólo en 504, y es único en los PGM. Traduzco «contemplar», con nota sobre la ἐποπτεία. Junto con μύω/μυστήριον forma la pareja «cerrar los ojos / ver», que el texto escenifica: 585 cierra los ojos y 624 los abre.
 
+**Historia de la palabra.** En Homero significa «vigilar, supervisar» (Od. 16.140). Sólo después pasa al lenguaje de Eleusis (Platón, Fedro 250c). En el Nuevo Testamento conserva el sentido de «observar»: los paganos observan la conducta de los cristianos (1 Pe 2:12; 3:2). Clemente y los cristianos alejandrinos adoptan la ἐποπτεία para la contemplación cristiana.
+
+**Bibliografía.** C. Riedweg, *Mysterienterminologie bei Platon, Philon und Klemens von Alexandrien* (Berlín, 1987); W. Burkert, *Ancient Mystery Cults* (Cambridge, Mass., 1987).
+
 ## ἐφικτός, -ή, -όν — alcanzable, posible
 
 Adjetivo verbal de ἐφικνέομαι «alcanzar». Hápax en los PGM (529): οὐκ ἔστιν μοι ἐφικτόν, «no me es alcanzable». Traduzco «no me es dado».
@@ -325,6 +413,17 @@ Adjetivo verbal de ἐφικνέομαι «alcanzar». Hápax en los PGM (529): 
 ## ζωή, ἡ — vida
 
 Vida como principio (frente a βίος, el modo de vida). En el Evangelio de Juan, «yo soy la vida» (Jn 11:25; 14:6). En 708 (pap. ζων, corregido ζω<ή>): ζωή μου, «vida mía», como epíteto del dios. Traduzco «vida mía».
+
+**Historia de la palabra.**
+*Homero:* rara, con el sentido de «sustento, hacienda» (Od. 14.96).
+*Época clásica:* «vida» como principio, frente a βίος, «modo de vida». Aristóteles: «la actividad del νοῦς es vida, y el dios es esa actividad» (Metaph. 1072b).
+*Septuaginta:* el árbol de la vida (Gn 2:9); «pongo ante ti la vida y la muerte» (Dt 30:15).
+*Nuevo Testamento:* sobre todo en Juan: en el Logos «estaba la vida» (Jn 1:4), la «vida eterna» (3:16), «yo soy la resurrección y la vida» (11:25; 14:6).
+*Hermetismo:* la pareja Luz y Vida es el nombre del Padre: el hombre fue hecho de ambas y a ellas vuelve (CH I 9, 21).
+*Plotino:* la eternidad es la vida del Intelecto, «toda a la vez» (Enn. 3.7.3).
+*Cristianismo antiguo:* es su etapa más frecuente, sobre todo en los comentarios a Juan.
+
+**Bibliografía.** K. Kerényi, *Dionysos. Urbild des unzerstörbaren Lebens* (1976; trad. esp. *Dioniso*), sobre ζωή y βίος; P. Hadot, «Être, vie, pensée chez Plotin et avant Plotin», en *Les sources de Plotin* (Entretiens Hardt V, 1960); ThWNT, s.v. ζάω, ζωή.
 
 ## ζωογόνος, -ον — engendrador de vida, vivificante
 
@@ -354,6 +453,10 @@ De τίθημι. En astrología es la posición de los astros en un momento dado
 
 De θνῄσκω. Para los griegos, θνητοί y ἄνθρωποι son sinónimos; lo opuesto es ἀθάνατοι, los dioses. La Liturgia insiste en la condición mortal del orante (517: θνητὸς γεννηθεὶς ἐκ θνητῆς ὑστέρας; 530; 542; 606–608; 645). Traduzco «mortal».
 
+**Historia de la palabra.** En Homero, βροτοί y θνητοί son «los hombres» frente a los dioses. En Pablo se vuelve teológico: «que no reine el pecado en vuestro cuerpo mortal» (Rm 6:12), «lo mortal se reviste de inmortalidad» (1 Co 15:53). En el hermetismo el hombre es doble: mortal por el cuerpo e inmortal por el hombre esencial (CH I 15).
+
+**Bibliografía.** Véase ἀθανασία.
+
 ## θύρα, ἡ — puerta
 
 En 584, 625 y 662. Las puertas del sol en Homero (Od. 24.12 Ἠελίοιο πύλαι). Traduzco «puertas».
@@ -381,6 +484,10 @@ En Homero (Il. 5.340) es la sangre de los dioses: ἰχώρ, οἷός πέρ τ
 ## καιρός, -οῦ, ὁ — momento oportuno, ocasión; tiempo (PGM XIII)
 
 No es el tiempo que transcurre (χρόνος) sino el momento justo, la medida. Hesíodo: «el καιρός es lo mejor en todo» (*Trabajos* 694). Lisipo hizo una estatua de Kairos, el joven con un mechón en la frente que hay que agarrar cuando pasa (Posidipo, *Antología Palatina* 16.275). En XIII.187 Tiempo oportuno aparece con un cetro y entrega la realeza al primer dios creado. Smith (n. 95) entiende que es el sol como medida del tiempo. Traduzco «Tiempo oportuno».
+
+**Historia de la palabra.** En la Septuaginta, la gran lista del Eclesiastés: «hay un καιρός para todo» (Ecl 3:1–8). En el Nuevo Testamento, «se ha cumplido el καιρός» (Mc 1:15) y «conocéis el καιρός» (Rm 13:11): el tiempo decisivo. Su mayor frecuencia está en la historiografía helenística (Polibio), con el sentido de «circunstancia, ocasión».
+
+**Bibliografía.** M. Trédé, *Kairos. L'à-propos et l'occasion* (París, 1992); ThWNT, s.v. καιρός.
 
 ## κάνθαρος, ὁ — escarabajo
 
@@ -426,6 +533,16 @@ Palabra jonia, que Heródoto usa en su descripción del cocodrilo del Nilo (2.68
 
 Primero «orden» y «adorno» (de ahí «cosmético»); Pitágoras habría sido el primero en llamar κόσμος al universo por su orden (Aecio II.1.1). En la Liturgia: 498 (ἀφώτιστος καὶ διαυγὴς κόσμος), 569 (ὁ ἄνω κόσμος), 620 (los siete dioses del κόσμος), 625 (ὁ κόσμος τῶν θεῶν) y 776 (en el mundo). Traduzco «mundo», salvo en 620, donde puede ir «cosmos».
 
+**Historia de la palabra.**
+*Homero:* «orden» (οὐ κατὰ κόσμον, «sin orden», Il. 2.214) y «adorno».
+*Época clásica:* Heráclito lo usa ya del mundo (fr. 30 DK). Para Platón cielo y tierra se mantienen unidos por la amistad y el orden, y «por eso llaman κόσμος a este todo» (Gorg. 508a); es el mejor de los seres que han llegado a ser (Tim. 29a).
+*Septuaginta:* «adorno» (Gn 2:1, ὁ κόσμος de cielo y tierra) y, en Sabiduría, el «mundo» filosófico (Sab 7:17).
+*Nuevo Testamento:* en Juan es a la vez lo que Dios ama (Jn 3:16) y lo que se le opone: «no améis el mundo» (1 Jn 2:15). Pervive el sentido de «adorno» (1 Pe 3:3).
+*Hermetismo:* el cosmos es el segundo dios, imagen del primero (CH VIII; XI).
+*Plotino:* contra los gnósticos, que desprecian el mundo, defiende su belleza (Enn. 2.9.4, 16).
+
+**Bibliografía.** W. Kranz, «Kosmos», *Archiv für Begriffsgeschichte* 2 (1955); J. Kerschensteiner, *Kosmos. Quellenkritische Untersuchungen zu den Vorsokratikern* (Múnich, 1962); ThWNT, s.v. κόσμος.
+
 ## κρᾶσις, -εως, ἡ — mezcla, temperamento
 
 De κεράννυμι «mezclar» (de ahí κρατήρ, la vasija donde se mezcla el vino con agua). Empédocles une los cuatro elementos por la mezcla (DK 31 B 22, B 71). La medicina hipocrática y Galeno hablan de la κρᾶσις de los humores: de ahí el «temperamento» (latín temperamentum). Los estoicos distinguen μῖξις, κρᾶσις y σύγχυσις; la κρᾶσις es la mezcla total en la que cada componente conserva sus cualidades (Crisipo, SVF II 471; Alejandro de Afrodisias, De mixtione). En 490–491: τὸ εἰς ἐμὴν κρᾶσιν τῶν ἐν ἐμοὶ κράσεων θεοδώρητον, «el fuego dado por un dios para mi mezcla de las mezclas que hay en mí». Traduzco «mezcla» (con nota sobre «temperamento»). Para un trabajo sobre la voz y el cuerpo, la imagen de un cuerpo hecho de mezclas es muy productiva.
@@ -446,6 +563,10 @@ En griego clásico, «fundar» una ciudad. En la Septuaginta y el Nuevo Testamen
 
 Título de autoridad que en la Septuaginta traduce el tetragrámaton. En los PGM y en la Liturgia es la forma de dirigirse a los dioses (588, 631, 639, 642, 687, 713, 717, 718, 804). Traduzco «Señor».
 
+**Historia de la palabra.** En la época clásica es adjetivo, «el que tiene autoridad sobre algo» (Píndaro, Ol. 1.104). La Septuaginta lo hace sustituto del nombre divino: unos 8 500 casos, casi la mitad de todo el corpus. El Nuevo Testamento lo aplica a Jesús: «Jesucristo es Señor» (Flp 2:11; 1 Co 12:3). La Liturgia hereda este uso de título divino.
+
+**Bibliografía.** W. Bousset, *Kyrios Christos* (Gotinga, 1913); J. A. Fitzmyer, «The Semitic Background of the New Testament Kyrios-Title», en *A Wandering Aramean* (Missoula, 1979); ThWNT, s.v. κύριος.
+
 ## κυρταίνω — curvar(se), encorvarse, arquearse (PGM XIII)
 
 Verbo derivado de κυρτός, «curvo, arqueado», que en Homero se dice de las olas (*Ilíada* 13.799, κύματα κυρτά) y de la espalda encorvada de Tersites (2.218). En la Kosmopoiia la Tierra «se encorva» cuando oye la resonancia (167) y cuando el dios sisea (193). En B «se encorva y se levanta mucho» (536). La Tierra responde al sonido con un movimiento del cuerpo, como un ser vivo.
@@ -465,6 +586,17 @@ El viento que viene de Libia (Africus en latín). Por extensión, la dirección 
 ## λόγος, ὁ — palabra, fórmula, oración
 
 De λέγω «reunir, decir». Su rango va de «palabra» y «razón» al principio cósmico de Heráclito y los estoicos y al Verbo de Jn 1:1. En los PGM es técnico: «la fórmula» que se pronuncia. En la Liturgia: ἔστιν δὲ τοῦ λόγου ἥδε ἡ κλῆσις (485: «la invocación de la fórmula es esta»); λόγος γʹ (586: «tercera oración»); y la sigla Λ = λόγος tras σιγή (573, 623), que indica «(dígase) la fórmula». Traduzco «fórmula» u «oración», nunca «discurso».
+
+**Historia de la palabra.**
+*Homero:* apenas dos veces, y en plural: las «palabras» seductoras con que Calipso retiene a Odiseo (Od. 1.56).
+*Época clásica:* Heráclito abre su libro con un λόγος que «siempre es» y que los hombres no entienden (fr. 1 DK). En Platón y Aristóteles es «discurso, razón, definición, proporción».
+*Época helenística:* los estoicos hacen del λόγος la razón divina que gobierna el cosmos, presente en las cosas como «razones seminales» (λόγοι σπερματικοί).
+*Septuaginta:* traduce dābār: «la palabra del Señor» que viene al profeta (Jr 1:2), por la que «se afirmaron los cielos» (Sal 32:6).
+*Nuevo Testamento:* el Λόγος que era en el principio y se hizo carne (Jn 1:1, 14).
+*Filón y hermetismo:* para Filón el Logos es el «primogénito» de Dios, su «arcángel» e imagen, mediador entre Dios y el mundo (De conf. 146). En CH I 6 la palabra luminosa que sale del Intelecto es «hijo de Dios».
+*Plotino:* el λόγος es la forma que el Intelecto proyecta en el alma y en la materia; del Intelecto procede el λόγος que hace el mundo (Enn. 3.2.2).
+
+**Bibliografía.** C. H. Kahn, *The Art and Thought of Heraclitus* (Cambridge, 1979); D. Winston, *Logos and Mystical Theology in Philo of Alexandria* (Cincinnati, 1985); C. H. Dodd, *The Interpretation of the Fourth Gospel* (Cambridge, 1953); ThWNT, s.v. λέγω, λόγος.
 
 ## μαρμαίρω — centellear, chispear
 
@@ -498,6 +630,15 @@ Dios indo-iranio (védico Mitra, avéstico Miθra, «contrato, alianza»), garan
 
 El sentido primero es «la parte que corresponde». Por extensión, el destino que a cada uno le toca, personificado en las Moiras (Hesíodo, *Teogonía* 904–906). En XIII.178 Destino aparece con una balanza, «mostrando que en ella está lo justo», como la Maat egipcia en el pesaje del corazón (*Libro de los muertos*, cap. 125). Disputa con Hermes la posesión de la justicia y recibe el cetro del mundo.
 
+**Historia de la palabra.**
+*Homero:* la «parte» (ἴση μοῖρα, «la misma parte», Il. 9.318) y la parte de vida asignada, el destino (Il. 24.49).
+*Época clásica:* las tres Moiras hilan en el regazo de Ἀνάγκη en el mito de Er (Pl. Rep. 617c).
+*Época helenística e imperial:* μοῖρα es también el «grado» del zodiaco en astronomía y astrología, y buena parte de los casos helenísticos son de este tipo (Hiparco, Gémino).
+*Septuaginta y Nuevo Testamento:* no aparece en el corpus. La Biblia griega evita la palabra del destino pagano y dice μερίς o κλῆρος para la «porción».
+*Plotino:* la discute al tratar del destino y del alma (Enn. 2.3; 4.3).
+
+**Bibliografía.** W. C. Greene, *Moira: Fate, Good, and Evil in Greek Thought* (Cambridge, Mass., 1944); B. C. Dietrich, *Death, Fate and the Gods* (Londres, 1965).
+
 ## μύκωμα, -ατος, τό — mugido, bramido
 
 De μυκάομαι «mugir» (onomatopeya μυ-). Homero usa μυκάομαι para el bramido del toro, el chirrido de las puertas del Olimpo y el estruendo del escudo (Il. 5.749: αὐτόμαται δὲ πύλαι μύκον οὐρανοῦ, «las puertas del cielo mugieron solas»). La conexión entre puertas que se abren y el mugido aparece en la propia Liturgia. En 657 y 704: μύκωμα μακρὸν κερατοειδῶς, apretando el vientre hasta sacar todo el aire. La abreviatura μμμ de 490 indica el mismo sonido. Merkelbach, con Dionisio de Halicarnaso (Comp. 14), lo interpreta como un sonido nasal (M, N) «como de cuerno». Traduzco «mugido» y en nota «bramido nasal». Merkelbach, comentando XIII.942 (μύκησαι), remite a IV.657, 704 y 712 y entiende que el iniciado debe espirar por la nariz haciendo «Mmm» (Abrasax I, p. 218 [PDF 231]: «der Myste soll durch die Nase ausatmen und dabei “Mmm” machen» [«el iniciado debe espirar por la nariz y hacer “Mmm”»]). Si se acepta, el «mugido» sería un murmullo nasal, cercano al canto con boca cerrada. En XIII.942–945 el mugido aparece en una secuencia respiratoria completa: espirar, aspirar, mugir, gemir, devolver el aire con un siseo (véase el apéndice C).
@@ -506,9 +647,22 @@ De μυκάομαι «mugir» (onomatopeya μυ-). Homero usa μυκάομαι p
 
 De μυέω «iniciar», emparentado con μύω «cerrar (los ojos o la boca)»: el iniciado (μύστης) es el que calla y el que cierra los ojos. En plural, τὰ μυστήρια son los ritos de Eleusis. En la Septuaginta tardía (Dn 2) y en Pablo (1 Co 2:7; Ro 16:25) designa el designio divino revelado. En los PGM puede ser el rito, el texto o una sustancia (PGM XIII.128: el misterio del dios es el escarabajo). En la Liturgia tiene tres usos: el texto que se escribe (476), el rito instituido por el dios (723: ἐποίησας μυστήριον), y el ungüento del escarabajo (746, 794). Traduzco «misterio(s)» y explico en nota cada uso. Para tu proyecto, la etimología (cerrar la boca) enlaza directamente con la σιγή.
 
+**Historia de la palabra.**
+*Época clásica:* los misterios de Samotracia (Heródoto 2.51) y de Eleusis; Platón ironiza sobre los «misterios» de los sofistas (Teeteto 156a).
+*Septuaginta:* el «misterio» que Dios revela a Daniel (Dn 2:18 ss.) y los «misterios de Dios» que los impíos ignoran (Sab 2:22).
+*Nuevo Testamento:* «el misterio del reino» (Mc 4:11), la sabiduría «en misterio» (1 Co 2:7), el misterio revelado a Pablo (Ef 3:3) y «misterio» como nombre de Babilonia (Ap 17:5).
+*Filón y hermetismo:* Filón usa el lenguaje de los misterios para su exégesis (De cher. 48); en CH I 16 es «el misterio oculto hasta hoy».
+*Cristianismo antiguo:* es su etapa más frecuente, con Clemente atacando los misterios paganos (Protréptico 2) y adoptando su vocabulario para la fe.
+
+**Bibliografía.** C. Riedweg, *Mysterienterminologie bei Platon, Philon und Klemens von Alexandrien* (Berlín, 1987); W. Burkert, *Ancient Mystery Cults* (Cambridge, Mass., 1987); ThWNT, s.v. μυστήριον.
+
 ## μύστης, ὁ — iniciado
 
 De μυέω. En 477 el dativo μύσται (sin iota) designa al destinatario; Preisendanz lo leía como vocativo plural («oh iniciados»). En 744: «di lo que sigue como iniciado».
+
+**Historia de la palabra.** El primer testimonio es Heráclito (fr. 14 DK, contra los «noctámbulos, magos, bacantes, ménades y iniciados»). La palabra es rara en todas las etapas. En la Septuaginta sólo aparece una vez, para los ritos cananeos (Sab 12:5). Filón dirige su exégesis a iniciados «de oídos purificados» (De cher. 48–49). Falta en el Nuevo Testamento.
+
+**Bibliografía.** C. Riedweg, *Mysterienterminologie bei Platon, Philon und Klemens von Alexandrien* (Berlín, 1987); W. Burkert, *Ancient Mystery Cults* (Cambridge, Mass., 1987).
 
 ## νέμω — repartir, apacentar; (en voz media) habitar
 
@@ -526,9 +680,23 @@ De νοέω «percibir con la mente». En Parménides, B 8.34 (ταὐτὸν δ
 
 Desde Homero, «mente, intención» (νόος). En Anaxágoras es el principio que ordena el cosmos (DK 59 B 12), y en el *Corpus Hermeticum* es el dios supremo que se revela a Hermes (CH I, *Poimandres*: Ποιμάνδρης, ὁ τῆς αὐθεντίας νοῦς). En XIII.173 la Mente aparece sosteniendo un corazón y se identifica con Hermes. Cf. el νόημα de la Liturgia (508).
 
+**Historia de la palabra.**
+*Homero:* «percepción que capta una situación, intención»: Odiseo conoció el νόος de muchos hombres (Od. 1.3); «no me engañes con tu νόος» (Il. 1.132).
+*Época clásica:* Sócrates se entusiasma y se decepciona con el νοῦς de Anaxágoras (Pl. Fedón 97c). En el Timeo el demiurgo pone «el νοῦς en el alma y el alma en el cuerpo» (30b). El dios de Aristóteles es νοῦς cuya actividad es vida (Metaph. 1072b), y en De anima 3.5 aparece el intelecto «agente».
+*Septuaginta:* rara (Is 40:13, τίς ἔγνω νοῦν κυρίου;).
+*Nuevo Testamento:* sólo Pablo la usa con peso: «nosotros tenemos el νοῦς de Cristo» (1 Co 2:16, sobre Is 40:13), «transformaos por la renovación del νοῦς» (Rm 12:2), orar «con el espíritu» y «con la mente» (1 Co 14:14–15).
+*Filón y hermetismo:* Poimandres es «el νοῦς de la soberanía» (CH I 2); en CH IV 3–4 Dios envía una crátera llena de νοῦς, y quienes se sumergen en ella «se hicieron hombres perfectos».
+*Plotino:* segunda hipóstasis. El Intelecto es a la vez los inteligibles que piensa (Enn. 5.9.5) y procede del Uno (5.1.4 ss.). Es la etapa de mayor frecuencia.
+
+**Bibliografía.** K. von Fritz, «Νόος and νοεῖν in the Homeric Poems», *Classical Philology* 38 (1943), y «Νοῦς, νοεῖν and their derivatives in pre-Socratic philosophy», *CPh* 40–41 (1945–1946); B. Snell, *Die Entdeckung des Geistes* (1946; trad. esp. *El descubrimiento del espíritu*); J. H. Sleeman y G. Pollet, *Lexicon Plotinianum* (Leiden–Lovaina, 1980), s.v.
+
 ## ὄνομα, -ατος, τό — nombre
 
 En la magia el nombre es la cosa: conocer y pronunciar el nombre verdadero da poder sobre la divinidad (PGM XIII; Orígenes, Contra Celso 1.24–25 y 5.45 defiende que los nombres hebreos y egipcios no pueden traducirse porque su eficacia está en su sonido). Jámblico (De myst. 7.4–5) sostiene que los nombres bárbaros no deben traducirse al griego porque perderían su poder. Es el fundamento teórico de tu proyecto: lo que no se traduce, se hace sonar. En la Liturgia: los ἀθάνατα ζῶντα καὶ ἔντιμα ὀνόματα (609–610), el nombre de cada Señor del Polo (677), el ὀκταγράμματον ὄνομα (783) y la sigla de «nombre» en 761. Traduzco «nombre(s)». PGM XIII.38–49 contiene la afirmación más explícita del corpus de que un nombre divino está hecho también de sonidos sin letras: «el primer trazo del nombre es el chasquido», el segundo el siseo, y como no tienen signo alfabético se escriben con imágenes (un cocodrilo con cara de halcón, una serpiente que se muerde la cola) rodeadas de las siete vocales.
+
+**Historia de la palabra.** «Nadie es mi nombre», dice Odiseo al Cíclope (Od. 9.366): el primer juego de poder con un nombre. El Crátilo de Platón discute si los nombres son por naturaleza o por convención (383a). En la Septuaginta, Dios revela su nombre a Moisés (Éx 3:13–15) y «el nombre del Señor» es casi un sustituto de Dios. En el Nuevo Testamento: «el nombre que está sobre todo nombre» (Flp 2:9), «no hay otro nombre» (Hch 4:12). Orígenes (Contra Celso 1.24; 5.45) y el tratado hermético XVI (§ 1–2) sostienen que los nombres divinos pierden su fuerza si se traducen.
+
+**Bibliografía.** W. Heitmüller, *«Im Namen Jesu»* (Gotinga, 1903); J. Dillon, «The Magical Power of Names in Origen and Later Platonism», en *Origeniana Tertia* (Roma, 1985); ThWNT, s.v. ὄνομα.
 
 ## ὅραμα, -ατος, τό — visión, lo visto
 
@@ -542,9 +710,17 @@ Los adverbios en -ιστί indican la lengua en que se habla (ἑλληνιστ�
 
 (Sin asterisco en el análisis; se incluye por su frecuencia.) Bóveda celeste y morada de los dioses. Traduzco «cielo».
 
+**Historia de la palabra.** Homero: el cielo es la parte que le tocó a Zeus en el reparto (Il. 15.192); en Hesíodo, Urano, el hijo y esposo de Gea (Teog. 127). Para Platón «todo el cielo» equivale a «el cosmos» (Tim. 28b), y Aristóteles distingue tres sentidos de la palabra (De caelo 278b). En la Septuaginta (Gn 1:1) y en el Nuevo Testamento abunda el plural οἱ οὐρανοί, calco del hebreo šāmayim: el «reino de los cielos» (Mt 3:2), el «tercer cielo» de Pablo (2 Co 12:2). Plotino le dedica un tratado (Enn. 2.1). En la cosmología de la Liturgia, el cielo se atraviesa al subir.
+
+**Bibliografía.** ThWNT, s.v. οὐρανός.
+
 ## οὐσία, ἡ — sustancia, materia, esencia, bienes
 
 De la forma femenina del participio de εἰμί (οὖσα). En el ático corriente significa «bienes, hacienda». Platón y Aristóteles la convierten en «ser, esencia, sustancia». En los estoicos οὐσία es la materia sin cualidades (ἄποιος ὕλη). En la magia griega οὐσία designa además el material del destinatario de un hechizo (cabellos, uñas, hilos de ropa). En la Liturgia: οὐσία γεώδης (493, «sustancia terrosa», estoico: SVF II 438) y ἡ σου οὐσία (763: la sustancia del escarabajo consagrado). Traduzco «sustancia» en ambos casos.
+
+**Historia de la palabra.** El sentido de «bienes» (Heródoto 1.92) sigue vivo en el Nuevo Testamento: el hijo pródigo pide su parte de la οὐσία (Lc 15:12–13). Es casi la única aparición bíblica: la Septuaginta apenas la usa. Platón pone el Bien «más allá de la οὐσία» (Rep. 509b), y las Categorías de Aristóteles la convierten en la primera categoría. En Plotino es uno de los términos más frecuentes, y en el siglo IV será el centro del debate trinitario (ὁμοούσιος).
+
+**Bibliografía.** ThWNT, s.v. εἰμί, οὐσία; G. W. H. Lampe, *A Patristic Greek Lexicon*, s.v.
 
 ## ὄψις, -εως, ἡ — vista, aspecto, rostro
 
@@ -578,6 +754,19 @@ De πικρός, «amargo, punzante». En el Nuevo Testamento es la amargura del
 
 Etimología: de πνέω «soplar, respirar» (raíz *pneu-, onomatopéyica del soplo), con el sufijo de resultado -μα: «lo soplado, el soplo». Es el término central de la Liturgia (489, 505, 510, 520, 538, 589, 617, 627, 629, 658, 714). En Homero no aparece; πνοή y ἀυτμή cubren el campo del aliento. En el siglo V designa el viento (Esquilo, Heródoto) y la respiración (Hipócrates). La medicina (Diocles, Praxágoras, Erasístrato) hace del πνεῦμα el soplo vital que corre por las arterias. Con los estoicos se vuelve concepto cosmológico: un πνεῦμα ígneo, mezcla de fuego y aire, atraviesa todo el cosmos y lo cohesiona; el alma humana es un fragmento de ese soplo (véanse los textos reunidos en SVF II; Diógenes Laercio 7.156–157: la naturaleza es «fuego artesano» y el alma «soplo ardiente»). En la Septuaginta traduce el hebreo rûaḥ (Gn 1:2 πνεῦμα θεοῦ ἐπεφέρετο ἐπάνω τοῦ ὕδατος; Gn 2:7 usa πνοὴ ζωῆς). En el Nuevo Testamento es el «espíritu santo» (Jn 20:22: ἐνεφύσησεν καὶ λέγει αὐτοῖς· λάβετε πνεῦμα ἅγιον, donde soplar y dar el espíritu coinciden). En el Corpus Hermeticum el πνεῦμα es intermediario entre el cuerpo y el alma (CH X.13, 17) y el aire es su vehículo. En los Oráculos Caldeos el alma asciende en un «vehículo pneumático» (ὄχημα). En los PGM es a la vez el aliento del oficiante y la fuerza divina que lo llena (PGM IV.1115–1121: Aión como «todo el sistema del soplo aéreo, que entra en mí»). Decisión de traducción: el español no tiene una palabra que una «aliento» y «espíritu». Propongo traducir «aliento» donde la acción es física (537–538: inhalar de los rayos; 658: exhalar todo el aliento) y «espíritu» donde es cosmológica (489: πνεῦμα πνεύματος; 510: τὸ ἱερὸν πνεῦμα). Conviene marcar en nota que es la misma palabra. Para tu obra el doble sentido es decisivo: el texto no distingue entre respirar y ser inspirado. Una solución es «soplo», que cubre ambos registros y conserva el gesto corporal.
 
+**Historia de la palabra.**
+*Época arcaica:* ausente de Homero (véase πνοή).
+*Época clásica:* «viento» y «respiración»; en el tratado hipocrático *Sobre los vientos*, el aire interior que causa las enfermedades.
+*Época helenística:* médicos y estoicos (véase arriba). Es el periodo en que el término se vuelve técnico.
+*Septuaginta:* traduce rûaḥ, «viento, aliento, espíritu» (Gn 1:2; el πνεῦμα ζωῆς que entra en los huesos secos, Ez 37:5).
+*Nuevo Testamento:* Jn 3:8 juega con los dos sentidos (τὸ πνεῦμα ὅπου θέλει πνεῖ, «el viento/espíritu sopla donde quiere»). Pablo opone el cuerpo ψυχικόν al πνευματικόν, y el último Adán es πνεῦμα ζῳοποιοῦν (1 Co 15:44–45).
+*Filón y hermetismo:* Filón distingue dos sentidos de «espíritu de Dios», el aire que fluye y la ciencia pura (De gig. 22). En CH I 9 el demiurgo es «dios del fuego y del πνεῦμα».
+*Plotino:* lo usa poco y casi siempre contra los estoicos: un alma hecha de πνεῦμα no explicaría la vida ni el pensamiento (Enn. 4.7.4).
+*Después de Plotino:* Porfirio, Jámblico y Proclo hacen del πνεῦμα el «vehículo» (ὄχημα) del alma.
+*Cristianismo antiguo:* es su etapa más frecuente, la de la teología del Espíritu Santo.
+
+**Bibliografía.** H. Leisegang, *Der heilige Geist* (Leipzig, 1919) y *Pneuma Hagion* (Leipzig, 1922); G. Verbeke, *L'évolution de la doctrine du pneuma du stoïcisme à S. Augustin* (París–Lovaina, 1945); E. R. Dodds, «The astral body in Neoplatonism», apéndice a Proclo, *The Elements of Theology* (Oxford, 2.ª ed. 1963); ThWNT, s.v. πνεῦμα.
+
 ## πνευματόω — llenar de aire, de aliento o de espíritu (PGM XIII)
 
 Verbo raro, derivado de πνεῦμα (véase). En los tratados médicos, πνευμάτωσις es la hinchazón por aire. En XIII.526 (B), cuando nace el Alma, «todo se movió y se llenó de aliento, sin contención» (ἐπνευματώθη ἀκατασχέτως). El mundo empieza a respirar. Es el término que mejor une la Kosmopoiia con el πνεῦμα de la Liturgia.
@@ -585,6 +774,10 @@ Verbo raro, derivado de πνεῦμα (véase). En los tratados médicos, πνε
 ## πνοή, ἡ — soplo, aliento
 
 De πνέω, como πνεῦμα, pero con sufijo de acción (-ή): el acto de soplar más que su resultado. Homérica (Il. 5.697 πνοιὴ Βορέαο, el soplo del Bóreas que reanima a Sarpedón). Gn 2:7 LXX: ἐνεφύσησεν εἰς τὸ πρόσωπον αὐτοῦ πνοὴν ζωῆς, «sopló en su rostro un soplo de vida». En la Liturgia sólo en 641 (ἰσχύει σου ἡ πνοή), aplicado a Helios. Traduzco «aliento» para distinguirlo de πνεῦμα («soplo/espíritu»).
+
+**Historia de la palabra.** Es la palabra homérica para el soplo (Il. 5.697), y en la poesía sigue prefiriéndose a πνεῦμα. En la Septuaginta se reserva para el soplo de vida que Dios da al hombre (Gn 2:7), mientras πνεῦμα traduce rûaḥ; de ahí que en el Nuevo Testamento sea rara: el estruendo «como de un soplo violento» de Pentecostés (Hch 2:2) y Dios que da a todos ζωὴν καὶ πνοήν (Hch 17:25).
+
+**Bibliografía.** LSJ y BDAG, s.v.; ThWNT, s.v. πνέω, πνοή.
 
 ## πολεύω — girar, dar vueltas; rodar en su turno
 
@@ -616,7 +809,11 @@ En los PGM πρᾶξις es el nombre técnico de un procedimiento mágico compl
 
 ## πρόνοια, ἡ — providencia, previsión
 
-De πρό + νοέω: «pensar de antemano». En Heródoto (3.108) ya se habla de la θείου ἡ προνοίη. En Platón (Timeo 30b) el cosmos llegó a ser «ser vivo dotado de alma e intelecto por la πρόνοια del dios». Para los estoicos la πρόνοια es el gobierno racional del mundo, idéntico a Zeus, al λόγος y al alma del mundo (Crisipo en Plutarco, Comm. not. 1077D: Zeus/el cosmos es como un hombre y la providencia como su alma). Filón le dedicó un tratado (De providentia). En PGM LVII.36 Isis es μεγαλόδοξε Πρόνοια. Aquí abre la Liturgia junto a Ψυχή; Betz lo lee como dos epítetos de una sola deidad (el alma del mundo estoica). Traduzco «Providencia».
+De πρό + νοέω: «pensar de antemano». En Heródoto (3.108) ya se habla de la θείου ἡ προνοίη. En Platón (Timeo 30b–c) el cosmos llegó a ser «ser vivo dotado de alma e intelecto por la πρόνοια del dios». Para los estoicos la πρόνοια es el gobierno racional del mundo, idéntico a Zeus, al λόγος y al alma del mundo (Crisipo en Plutarco, Comm. not. 1077D: Zeus/el cosmos es como un hombre y la providencia como su alma). Filón le dedicó un tratado (De providentia). En PGM LVII.36 Isis es μεγαλόδοξε Πρόνοια. Aquí abre la Liturgia junto a Ψυχή; Betz lo lee como dos epítetos de una sola deidad (el alma del mundo estoica). Traduzco «Providencia».
+
+**Historia de la palabra.** Además de Heródoto y Platón (véase arriba), Jenofonte atribuye a Sócrates el primer argumento de la providencia por el diseño del cuerpo humano (Mem. 1.4.6). En la Septuaginta sólo aparece en los libros griegos: «tu πρόνοια, Padre, gobierna» (Sab 14:3; 17:2). En el Nuevo Testamento es previsión humana (Hch 24:2–3; Rm 13:14). Su etapa de mayor uso es la imperial: Filón, Epicteto (Disert. 1.6) y Plotino, que le dedica dos tratados (Enn. 3.2–3).
+
+**Bibliografía.** M. Dragona-Monachou, *The Stoic Arguments for the Existence and the Providence of the Gods* (Atenas, 1976); ThWNT, s.v. νοέω, πρόνοια.
 
 ## πρωτόκτιστος, -ον — creado en primer lugar (PGM XIII)
 
@@ -625,6 +822,10 @@ Compuesto raro, de πρῶτος y κτίζω. Cf. Col 1:15, «primogénito de t
 ## πῦρ, πυρός, τό — fuego
 
 Elemento (Heráclito B 30: el cosmos «es un fuego siempre vivo»; para los estoicos, «fuego artesano»). En la Liturgia es el elemento de la divinidad: 490, 511 (τὸ ἱερὸν πῦρ), 617 (μετὰ πυρὸς καὶ πνεύματος) y la serie de epítetos πυρι- de 590–602. Traduzco «fuego».
+
+**Historia de la palabra.** En el Timeo, junto con la tierra, es lo primero con que el dios hace visible y tangible el mundo (Tim. 31b). En la Septuaginta es la forma de la presencia divina: la zarza «en llama de fuego» (Éx 3:2), «tu Dios es fuego que consume» (Dt 4:24), citado por Heb 12:29. En Pentecostés el Espíritu baja en «lenguas como de fuego» (Hch 2:3). En CH I 9 el demiurgo es dios del fuego y del πνεῦμα, y en los Oráculos caldeos el principio supremo es fuego intelectual. Es el contexto más próximo a los epítetos πυρι- de la Liturgia.
+
+**Bibliografía.** H. Lewy, *Chaldaean Oracles and Theurgy* (El Cairo, 1956; 3.ª ed. París, 2011); R. Majercik, *The Chaldean Oracles* (Leiden, 1989); ThWNT, s.v. πῦρ.
 
 ## πύρινος, -η, -ον — de fuego, ígneo
 
@@ -637,6 +838,10 @@ En 521 (diademas), 584 (puertas), 589 (cerrojos), 637 (corona) y 638 (saludo de 
 ## σιγή, ἡ — silencio
 
 Sustantivo de σιγάω «callar». Se distingue de σιωπή (callar como no hablar) en que σιγή puede ser también la quietud del entorno. En los misterios el silencio era doble: guardar el secreto (ἐχεμυθία) y el silencio ritual del momento sagrado (εὐφημία, «abstente de malas palabras»). En la teología negativa se vuelve la forma más alta de culto: Porfirio (De abst. 2.34) dice que al dios supremo se le ofrece «silencio puro» (διὰ σιγῆς καθαρᾶς); el Corpus Hermeticum describe la visión del bien como «silencio divino» (CH X.5: ἡ γὰρ γνῶσις αὐτοῦ καὶ θεία σιωπή ἐστι) y en CH I.30 el visionario dice que «el cerrar los ojos es la verdadera visión, y mi silencio está preñado del bien» (ἡ τῶν ὀφθαλμῶν μύσις ἀληθινὴ ὅρασις, καὶ ἡ σιωπή μου ἐγκύμων τοῦ ἀγαθοῦ). Ignacio de Antioquía (Magn. 8:2) dice que Cristo es «Palabra salida del silencio» (λόγος ἀπὸ σιγῆς προελθών), y en la gnosis valentiniana Σιγή es un eón, consorte del Abismo (Ireneo, Adv. haer. I.1.1). En la Liturgia σιγή se invoca como una deidad («Silencio, Silencio, Silencio, símbolo del dios vivo... protégeme, Silencio», 558–560), se repite (573, 578, 582, 623) y acompaña un gesto (el dedo sobre la boca). Paradoja que conviene mantener en tu obra: el silencio se nombra en voz alta. Traduzco «Silencio» con mayúscula cuando es invocado.
+
+**Historia de la palabra.** En la épica y la tragedia es el silencio de las asambleas y de los ejércitos (Il. 3.8). En la Biblia griega casi no aparece: dos veces en la Septuaginta y dos en el Nuevo Testamento, entre ellas el «silencio en el cielo como de media hora» (Ap 8:1). La teología del silencio crece en la época imperial: Ignacio (Magn. 8.2), el hermetismo (CH XIII 2, 16, 22), Porfirio (De abst. 2.34) y la Σιγή valentiniana (Hipólito, Ref. 6.29; Clemente, Exc. Theod. 29). Plotino, en cambio, no la usa y dice σιωπή: la naturaleza «calla» al contemplar (Enn. 3.8.4).
+
+**Bibliografía.** O. Casel, *De philosophorum Graecorum silentio mystico* (Giessen, 1919); G. Mensching, *Das heilige Schweigen* (Giessen, 1926); R. Mortley, *From Word to Silence* I–II (Bonn, 1986).
 
 ## σπορά, -ᾶς, ἡ — siembra, simiente, descendencia (PGM XIII)
 
@@ -665,6 +870,10 @@ Diminutivo de στῦλος. En 669: las τέσσαρες στυλίσκοι, lo
 ## σύμβολον, τό — símbolo, contraseña, señal
 
 De συμβάλλω «juntar»: originalmente la mitad de un objeto partido (una tablilla, un hueso) que dos huéspedes guardaban para reconocerse. De ahí «contraseña» y «señal de reconocimiento». En los misterios, los σύμβολα o συνθήματα son las fórmulas que el iniciado pronuncia para probar su condición (Clemente de Alejandría, Protr. 2.21.2, cita el σύνθημα eleusino: «ayuné, bebí el kykeón...»; Firmico Materno, Err. 18). Una lámina órfica de Sicilia occidental usa σύμβολα. En los teúrgos y en Jámblico (De myst. 2.11) los σύμβολα son signos divinos que actúan por sí mismos. En 559 el silencio es σύμβολον θεοῦ ζῶντος ἀφθάρτου: no «representa» al dios; es su contraseña, la prueba de su presencia. Recomiendo traducir «contraseña» o «señal» en una versión y «símbolo» en otra, y discutirlo en nota.
+
+**Historia de la palabra.** El primer caso del corpus es el Himno a Hermes (30), donde la tortuga es «σύμβολον de ganancia»: buen augurio. Heródoto lo usa para la tésera de hospitalidad (6.86), y Platón para la mitad de un hombre partido (Banquete 191d). Aristóteles lo aplica al lenguaje: las palabras son σύμβολα de las afecciones del alma (De interpretatione 1). En la Biblia griega es casi inexistente. En la época imperial florece: en Plutarco, en Clemente (Strom. 5, el modo simbólico de enseñar), en Porfirio y en los Oráculos caldeos, donde los σύμβολα sembrados por el Intelecto paterno sostienen la teúrgia.
+
+**Bibliografía.** W. Müri, *ΣΥΜΒΟΛΟΝ. Wort- und sachgeschichtliche Studie* (Berna, 1931); P. T. Struck, *Birth of the Symbol* (Princeton, 2004).
 
 ## συμμύστης, ὁ — coiniciado
 
@@ -706,6 +915,10 @@ De συνίστημι «presentar a alguien, recomendar» (2 Co 3:1 συστατ
 
 En Homero designa sólo el cadáver; desde el siglo V es el cuerpo vivo (en contraste con la ψυχή; el juego órfico σῶμα/σῆμα, «el cuerpo, tumba del alma», en Platón, Crátilo 400c). En 495: σῶμα τέλειον ἐμοῦ, «mi cuerpo perfecto», el cuerpo como microcosmos hecho de los cuatro elementos (Firmico Materno, Mathesis III, proem.). En 684 (σώματος ὁλοκληρία) y 703 (las estrellas que saltan del cuerpo del dios). Traduzco «cuerpo».
 
+**Historia de la palabra.** El sentido homérico de «cadáver» (Il. 7.79: «devuelvan mi cuerpo a casa») da paso en la época clásica al cuerpo vivo. Es la palabra de este grupo con más casos en el corpus (unos 24 000): médicos, filósofos y Plutarco. Platón cita el juego σῶμα/σῆμα en el Gorgias (493a) y en el Crátilo (400c). En el Nuevo Testamento la Iglesia es «cuerpo de Cristo» (1 Co 12:27), y se espera un σῶμα πνευματικόν (1 Co 15:44). En el hermetismo el hombre es mortal por el cuerpo e inmortal por el hombre esencial (CH I 15); Plotino despierta de su cuerpo para entrar en sí mismo (Enn. 4.8.1).
+
+**Bibliografía.** B. Snell, *El descubrimiento del espíritu*, cap. 1; J. N. Bremmer, *The Early Greek Concept of the Soul* (Princeton, 1983); ThWNT, s.v. σῶμα.
+
 ## τάξις, -εως, ἡ — orden, formación, puesto
 
 Término militar (la formación en línea) y cosmológico (el orden de los astros). En 568: ἐπὶ τὴν ἰδίαν τάξιν τῶν πραγμάτων, «hacia el orden propio de sus asuntos»; y en 692: τῇ τάξει, «en formación». Traduzco «orden».
@@ -718,6 +931,10 @@ De τίκτω «engendrar». Es la forma afectiva y neutra frente a υἱός. E
 
 De τέλος «fin, término» y también «rito de iniciación» (τέλη, τελεταί). En los misterios el τέλειος es el iniciado que ha completado el rito (Platón, Fedro 249c: τελέους ἀεὶ τελετὰς τελούμενος, τέλεος ὄντως μόνος γίγνεται). En Pablo, οἱ τέλειοι (1 Co 2:6) son los «maduros». En 495 el cuerpo es τέλειον: «perfecto» y a la vez «iniciado, consagrado». En la libre podrías usar «cumplido» para conservar la ambigüedad.
 
+**Historia de la palabra.** En Homero, de las víctimas «sin defecto» (Il. 1.66). Aristóteles analiza sus sentidos (Metaph. 1021b). En la Septuaginta, Noé es δίκαιος, τέλειος (Gn 6:9). En el Nuevo Testamento: «sed perfectos como vuestro Padre» (Mt 5:48) y la sabiduría «entre los perfectos» (1 Co 2:6). En el hermetismo, los que se sumergieron en la crátera del νοῦς «se hicieron hombres perfectos» (CH IV 4). En la gnosis, la palabra es casi un título del iniciado.
+
+**Bibliografía.** P. J. du Plessis, *ΤΕΛΕΙΟΣ. The Idea of Perfection in the New Testament* (Kampen, 1959); ThWNT, s.v. τέλος, τέλειος.
+
 ## τελευτάω — acabar, morir
 
 De τελευτή «fin». Eufemismo corriente para morir (Heródoto; Mt 2:19 τελευτήσαντος τοῦ Ἡρῴδου). En 720 (αὐξόμενος καὶ αὐξηθεὶς τελευτῶ) juega con τέλος/τελεῖν: llegar a término es a la vez morir y ser iniciado. Plutarco (fr. 178 Sandbach) dice que morir (τελευτᾶν) y ser iniciado (τελεῖσθαι) se parecen en la palabra y en la cosa. Traduzco «acabo / muero». Recomiendo conservar el doble sentido.
@@ -725,6 +942,10 @@ De τελευτή «fin». Eufemismo corriente para morir (Heródoto; Mt 2:19 τ
 ## τελέω — cumplir, llevar a término, iniciar, consagrar
 
 De τέλος. En la lengua de los misterios significa «iniciar» (τελεῖν τινα, «iniciar a alguien»; τελεσθῆναι, «ser iniciado»). En 762 (ἐγώ σε ἐτέλεσα, al escarabajo) y 786 (αὐτὸν τελεῖν) significa «consagrar». Traduzco «te he consagrado».
+
+**Historia de la palabra.** En Homero, «cumplir» la voluntad de Zeus (Il. 1.5). En Platón ya es verbo de iniciación (Fedón 69c; Fedro 249c). En el Nuevo Testamento conserva el sentido de «cumplir»: «se cumplirá todo lo escrito» (Lc 18:31), τετέλεσται, «está cumplido» (Jn 19:30). Filón emplea el lenguaje de la iniciación para su exégesis (De cher. 48).
+
+**Bibliografía.** C. Zijderveld, *Τελετή. Bijdrage tot de kennis der religieuze terminologie in het Grieksch* (Purmerend, 1934); C. Riedweg, *Mysterienterminologie* (Berlín, 1987).
 
 ## τετραρίζωμα, -ατος, τό — cuádruple raíz
 
@@ -738,9 +959,17 @@ De τρέπω, «girar». Las τροπαὶ ἠελίοιο, «los giros del sol
 
 Diosa del azar y del destino individual (Tyche de las ciudades helenísticas). En 665–672 son siete. Traduzco «Fortunas».
 
+**Historia de la palabra.** Es una oceánide en Hesíodo (Teog. 360). Píndaro invoca a Τύχα «salvadora» (Ol. 12.2). En la época clásica pasa a ser el azar que gobierna los asuntos humanos (Tucídides, Eurípides), y en la helenística la gran diosa de las ciudades y la fuerza que mueve la historia (Polibio). La Septuaginta casi no la usa, y cuando lo hace es pagana: la «mesa servida a la Fortuna» de Is 65:11. Falta en el Nuevo Testamento. Plotino sostiene que el Uno no es lo que es por azar (Enn. 6.8).
+
+**Bibliografía.** S. B. Matheson (ed.), *An Obsession with Fortune: Tyche in Greek and Roman Art* (New Haven, 1994); M. P. Nilsson, *Geschichte der griechischen Religion* II (Múnich, 2.ª ed. 1961).
+
 ## ὕδωρ, ὕδατος, τό — agua
 
 Elemento (Tales). En 492, 506, 513 (el agua abismal del oriente) y 713 (el dios, «señor del agua»). Traduzco «agua».
+
+**Historia de la palabra.** «Lo mejor es el agua», empieza Píndaro (Ol. 1.1), y Aristóteles atribuye a Tales que el agua es el principio (Metaph. 983b). En la Septuaginta el espíritu de Dios se mueve «sobre el agua» (Gn 1:2). En el Nuevo Testamento es el agua del bautismo: «nacer del agua y del espíritu» (Jn 3:5), y el «agua viva» (Jn 4:10). En el Poimandres la naturaleza húmeda surge de la oscuridad (CH I 4–5), como el agua abismal de la Liturgia.
+
+**Bibliografía.** ThWNT, s.v. ὕδωρ.
 
 ## ὑπέκλυτος, -ον — algo desfallecido, aflojado
 
@@ -778,13 +1007,31 @@ De φυλάσσω «guardar». En el NT (Mt 23:5) son las filacterias judías. E
 
 De φύω «crecer, brotar»: lo que crece por sí y su modo de ser. Es el tema de los presocráticos (los tratados Περὶ φύσεως). Heráclito B 123: φύσις κρύπτεσθαι φιλεῖ, «a la naturaleza le gusta ocultarse». En la Liturgia: 502 (ἡ ὑποκειμένη μου φύσις), 533 (φθαρτὴ βροτῶν φύσι, vocativo con -ι) y 606 (θνητὴ φύσις). La invocación de 533 trata a la naturaleza mortal como un interlocutor al que se le ordena esperar. Traduzco «naturaleza».
 
+**Historia de la palabra.** Una sola vez en Homero: Hermes muestra a Odiseo la φύσις, el modo de crecer, de la hierba moly (Od. 10.303). Aristóteles la define como principio interno de movimiento (Phys. 192b). En la Septuaginta sólo aparece en los libros griegos (Sab 7:20; 13:1). En el Nuevo Testamento Pablo opone lo natural a lo «contra naturaleza» (Rm 1:26), y 2 Pe 1:4 promete llegar a ser «partícipes de la naturaleza divina». En el Poimandres la Naturaleza se une amorosamente al Hombre (CH I 14). Plotino imagina a la naturaleza contemplando en silencio (Enn. 3.8.4).
+
+**Bibliografía.** F. Heinimann, *Nomos und Physis* (Basilea, 1945); P. Hadot, *Le voile d'Isis. Essai sur l'histoire de l'idée de nature* (París, 2004; trad. esp. *El velo de Isis*); ThWNT, s.v. φύσις.
+
 ## φωνή, ἡ — voz, sonido articulado, lengua
 
 De la raíz *bʰeh₂- «hablar» (cf. φημί, latín fari). Aristóteles la define como sonido de un ser animado producido con la tráquea y acompañado de una representación (De anima 420b29–33: σημαντικὸς γάρ τις ψόφος ἐστὶν ἡ φωνή, «la voz es un sonido significante»); los animales tienen φωνή, pero sólo el hombre tiene λόγος (Política 1253a10–14). Los estoicos distinguen la φωνή del animal, «aire golpeado por un impulso», de la humana, «articulada» (ἔναρθρος) y salida del pensamiento (Diógenes Laercio 7.55–56). En Agamben (Il linguaggio e la morte; Infanzia e storia) y en Cavarero (A più voci) este umbral entre φωνή y λόγος es el punto de partida: la voz como pura vocalidad, previa o excedente al significado. En la Liturgia, 608: ἢ θνητῆς φωνῆς, «ni por voz mortal». Los nombres verdaderos del dios no han pasado nunca por una φωνή mortal. Traduzco «voz». En PGM XIII el plural φωναί designa las vocales: «el gran nombre con las siete vocales» (ταῖς ἑπτὰ φωναῖς, 39) y «te imito con las siete vocales» (ἀπομιμοῦμαι ταῖς ζʹ φωναῖς, 206). En 138 el dios es invocado «en toda voz y en toda lengua» (πάσῃ φωνῇ καὶ πάσῃ διαλέκτῳ), y el halcón lo saluda «en su propia voz» (157). En PGM VII.776 el undécimo sonido del nombre de la luna es πνεῦμα φωνᾶεν, «aliento sonoro», que Merkelbach entiende como «una vocal» (Abrasax II, p. 107 [PDF 120]).
 
+**Historia de la palabra.** En la Septuaginta, la teofanía de Elías ocurre en «una voz de brisa suave» (1 Re 19:12). En el Nuevo Testamento, la «voz del cielo» en el bautismo de Jesús (Mc 1:11), y las ovejas que conocen la voz del pastor (Jn 10:4). En el Poimandres, de la oscuridad húmeda sale «un grito inarticulado, como voz de fuego» (CH I 4), muy cerca del mundo sonoro de la Liturgia.
+
+**Bibliografía.** H. D. Betz, *The «Mithras Liturgy»* (Tubinga, 2003); ThWNT, s.v. φωνή.
+
 ## φῶς, φωτός, τό — luz
 
 Contracción de φάος. En 590–602 es el campo de los epítetos (φωτὸς κτίστα, φωτοκράτωρ, φωτοδότα...) y en 694 (φῶτα μαρμαίροντα). Jn 1:4–9; CH I.6 (ἐκεῖνο τὸ φῶς ἐγώ). Traduzco «luz».
+
+**Historia de la palabra.** (En Homero, φάος.)
+*Homero:* la luz del día y, por metonimia, la vida: «mientras vive y ve la luz del sol» (Il. 18.61); también la salvación: Áyax «trajo luz a sus compañeros» (Il. 6.6).
+*Época clásica:* el Sol del mito de la República da a las cosas la luz que las hace visibles, como el Bien da la verdad (Rep. 507e–508c).
+*Septuaginta:* γενηθήτω φῶς (Gn 1:3); «en tu luz veremos la luz» (Sal 35:10); el pueblo que andaba en tinieblas vio una gran luz (Is 9:1–2).
+*Nuevo Testamento:* la Luz verdadera que ilumina a todo hombre (Jn 1:4–9), «yo soy la luz del mundo» (Jn 8:12), «Dios es luz» (1 Jn 1:5); en la transfiguración, las vestiduras blancas «como la luz» (Mt 17:2).
+*Filón y hermetismo:* Filón habla de una luz inteligible e invisible, imagen del Logos divino (De opif. 31). El Poimandres empieza con una visión de luz (CH I 4) y enseña que el Padre de todo es luz y vida (CH I 21).
+*Plotino:* el ojo debe volverse luz para ver la belleza (Enn. 1.6.9); «quítalo todo» y queda la luz por la que se ve (5.3.17).
+
+**Bibliografía.** R. Bultmann, «Zur Geschichte der Lichtsymbolik im Altertum», *Philologus* 97 (1948); W. Beierwaltes, *Lux intelligibilis* (Múnich, 1957); ThWNT, s.v. φῶς.
 
 ## χράομαι — usar, servirse de; consultar un oráculo
 
@@ -818,9 +1065,23 @@ De χῶρος «espacio»: «hacer sitio». De ahí «contener» y «comprender
 
 Probablemente de ψύχω «soplar, refrescar». En Homero es el aliento que abandona al moribundo y la sombra del Hades, no el centro de la vida consciente. Con los órficos y pitagóricos pasa a ser el yo inmortal encarnado; Platón la define como principio de automovimiento (Fedro 245c–246a) y la sitúa en el «carro alado». En el Timeo (34b–36d) hay una ψυχή τοῦ παντός, el alma del mundo. Los estoicos la conciben como parte del πνεῦμα. En la Liturgia aparece en 475 (Ψυχή personificada, si se acepta la lectura de Preisendanz), 524 (ψυχικὴ δύναμις), 630 (ἀποκατασταθῇ σου ἡ ψυχή), 710 (νέμε ἐν τῇ ψυχῇ μου) y 725 (ὑπέκλυτος τῇ ψυχῇ). Betz subraya que aquí la ψυχή no es la del platonismo: no es inmortal por sí misma, se debilita, se aparta y debe ser restaurada (522–525, 630). Traduzco «alma», advirtiendo que no tiene el peso metafísico cristiano. En 475, «Ψυχή» con mayúscula = Alma del mundo. En la Kosmopoiia (PGM XIII.191, 522) el Alma nace de la séptima carcajada del dios, una risa que se vuelve llanto («carcajeándose lloró», A) o jadeo («jadeando», B). Con ella «todo se movió y se llenó de aliento» (526). Es la cosmogonía griega en la que el alma tiene un origen más literalmente vocal y respiratorio.
 
+**Historia de la palabra.**
+*Homero:* el aliento que se va al morir (Il. 1.3) y la sombra del Hades, sin entendimiento (Il. 23.104: ψυχὴ καὶ εἴδωλον, ἀτὰρ φρένες οὐκ ἔνι πάμπαν). Pensar y sentir corresponden al θυμός, al νόος y a las φρένες (véase φρήν).
+*Época clásica:* Heráclito le da profundidad: «no hallarías los límites del alma, tan hondo es su λόγος» (fr. 45 DK). Aristóteles la define como forma del cuerpo vivo (De anima 2.1).
+*Septuaginta:* traduce nefeš, «ser vivo, vida, persona»: ἐγένετο ὁ ἄνθρωπος εἰς ψυχὴν ζῶσαν (Gn 2:7).
+*Nuevo Testamento:* es más «vida» que «alma» separable: quien quiera salvar su ψυχή la perderá (Mt 16:25). Pablo la pone por debajo del πνεῦμα (1 Co 15:45, citando Gn 2:7).
+*Filón y hermetismo:* hay almas que habitan el aire, y algunas descienden a los cuerpos (Filón, De gig. 12). CH X describe el ciclo de las almas (X 7 ss.).
+*Plotino:* tercera hipóstasis, tras el Uno y el Intelecto. El tratado sobre el descenso del alma empieza con su experiencia de «despertar a sí mismo» fuera del cuerpo (Enn. 4.8.1).
+
+**Bibliografía.** E. Rohde, *Psyche* (1890–1894; trad. esp. *Psique*, México, FCE); D. B. Claus, *Toward the Soul* (New Haven, 1981); J. N. Bremmer, *The Early Greek Concept of the Soul* (Princeton, 1983); ThWNT, s.v. ψυχή.
+
 ## ψυχικός, -ή, -όν — anímico, del alma
 
 Aristóteles lo usa para lo relativo al alma. En Pablo (1 Co 2:14; 15:44, σῶμα ψυχικόν vs. πνευματικόν) y en la gnosis designa al hombre «psíquico», inferior al «pneumático». En 524 (ψυχικὴ δύναμις) la oposición está implícita: la potencia anímica humana se retira y queda la pneumática (Merkelbach). Traduzco «anímica».
+
+**Historia de la palabra.** Es un adjetivo filosófico (Aristóteles) que se mantiene técnico en la prosa imperial. En el Nuevo Testamento cambia de signo: el ψυχικὸς ἄνθρωπος no capta las cosas del Espíritu (1 Co 2:14), y los ψυχικοί son los que «no tienen espíritu» (Jds 19). Los valentinianos hacen de ello una clasificación de los hombres en pneumáticos, psíquicos y materiales (Clemente, Exc. Theod. 54; Hipólito, Ref. 6.34).
+
+**Bibliografía.** B. A. Pearson, *The Pneumatikos–Psychikos Terminology in 1 Corinthians* (Missoula, 1973); ThWNT, s.v. ψυχή.
 
 ## ὦμος, ὁ — hombro, espalda, paletilla
 
